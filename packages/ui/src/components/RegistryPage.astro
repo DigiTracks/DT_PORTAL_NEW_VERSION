@@ -55,6 +55,8 @@ const crumbNames: Record<string, string> = {
 const crumbLabel = (path: string, label: string) =>
   crumbNames[path] ?? (label.length > 44 ? `${label.slice(0, 42).trimEnd()}…` : label);
 const breadcrumbs = route.breadcrumbs.map((item) => ({ name: crumbLabel(item.path, item.label), item: routeUrl(route.origin, item.path) }));
+const products = productRegistry;
+const publicProducts = toPublicProducts(products);
 const schema = route.indexable
   ? [
       breadcrumbSchema(breadcrumbs),
@@ -70,6 +72,18 @@ const schema = route.indexable
         name: "Digi Tracks",
         url: canonical
       }] : []),
+      ...(route.template === "product-index" ? [{
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        name: "Digi Tracks product catalogue",
+        numberOfItems: publicProducts.length,
+        itemListElement: publicProducts.map((item, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: item.name,
+          url: new URL(item.route, canonical).toString()
+        }))
+      }] : []),
       ...(product && route.template === "product-detail" ? [{
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
@@ -82,8 +96,6 @@ const schema = route.indexable
     ]
   : [];
 const structuredData = schema.length ? JSON.stringify(schema).replace(/</g, "\\u003c") : undefined;
-const products = productRegistry;
-const publicProducts = toPublicProducts(products);
 const demoEligibleProductIds = products.filter(isDemoProduct).map((item) => item.id);
 const leadProductOptions = publicProducts
   .filter((item) => item.availability !== "internal" && item.availability !== "retired")

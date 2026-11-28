@@ -103,13 +103,13 @@ The following table records the current local gate results. The final build, byt
 | Reference preservation | 297 tracked files unchanged and clean at reference HEAD `9a4a9af84a0447926aa96f1cc4b2210232f44ffb` |
 | Workspace typecheck | Pass across shared packages, Worker and six Astro apps |
 | Astro diagnostics | 0 errors, 0 warnings, 0 hints |
-| Root unit tests | 28/28 passed across four files |
-| Lead API tests | 104/104 passed across seven files |
+| Root unit tests | 40/40 passed across seven files (updated after idempotency and service-worker suites) |
+| Lead API tests | 107/107 passed across eight files (updated after the retention suite) |
 | Worker production dry-run build | Pass |
-| Six public production builds | Pass; 869 HTML files at the last verify-estate run. A later local build of `apps/*/dist` emits 872 HTML files (portal 63, sourcecraft 142, hcmfusion 626, learnpmo 30, learn 9, procuresherpa 2); re-run `pnpm verify:estate` to refresh the verified count |
+| Six public production builds | Pass; 872 HTML files across `apps/*/dist` (updated after the SEO indexing enforcement). 869 HTML files at the last verify-estate runes (portal 63, sourcecraft 142, hcmfusion 626, learnpmo 30, learn 9, procuresherpa 2); re-run `pnpm verify:estate` to refresh the verified count |
 | Security-header generation | Pass; six `_headers` files with exact inline-script hashes |
 | Byte budgets | Pass; no failures |
-| Estate verification | Pass; 2,330 routes, 86 indexable pages, 893 redirects, 130 governed assets |
+| Estate verification | Pass; 2,330 routes, 893 redirects, 130 governed assets. Indexable pages 86 at the last verify-estate run, **833 after the SEO indexing enforcement** (content routes indexed, technical routes noindexed) |
 | Full responsive route crawl | Pass; 86 routes, 344 states, 32,656 link references, 688 fragment references, 2,064 CSS references, zero issue groups |
 | General estate browser suite | 39/39 passed, including the full-page visual-system review |
 | Configured enquiry-form suite | 19 passed; one environment-specific case skipped in the safe configuration |

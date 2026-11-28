@@ -4,6 +4,7 @@ import { deliverEmail } from "./email";
 import { getLeadById } from "./leads";
 import type { D1Database, Env, MessageBatch, QueueMessage, ScheduledController, WorkerDependencies } from "./types";
 import { deliverWebhook, type DeliveryResult } from "./webhook";
+import { purgeExpiredRows } from "./retention";
 
 interface ClaimedOutbox {
   id: string;
@@ -269,6 +270,9 @@ export async function consumeMessage(message: QueueMessage, env: Env, dependenci
 
 export async function runScheduledRepair(controller: ScheduledController, env: Env): Promise<void> {
   if (!env.DB || !env.LEAD_QUEUE) return;
+  // Retention enforcement: purge expired idempotency keys and demo grants.
+  // Never let cleanup interfere with delivery repair.
+  await purgeExpiredRows(env.DB, controller.scheduledTime).catch(() => undefined);
   const now = controller.scheduledTime;
   const due = await env.DB
     .prepare<DueOutbox>(

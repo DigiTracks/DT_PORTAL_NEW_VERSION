@@ -191,11 +191,26 @@ const pages: Record<string, PageContent> = {
 };
 
 const content = pages[route.path];
+const faqItems = route.path === "/faq/"
+  ? content.blocks.flatMap((block) => block.kind === "qa" ? block.items : [])
+  : [];
+const faqSchema = faqItems.length
+  ? JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: faqItems.map((item) => ({
+        "@type": "Question",
+        name: item.q,
+        acceptedAnswer: { "@type": "Answer", text: item.a }
+      }))
+    }).replace(/</g, "\\u003c")
+  : undefined;
 
 ---
 
 {content && (
   <>
+    {faqSchema && <script type="application/ld+json" set:html={faqSchema} />}
     <section class="mk-hero">
       <div class="shell mk-hero__inner">
         <p class="t-label">{content.eyebrow}</p>

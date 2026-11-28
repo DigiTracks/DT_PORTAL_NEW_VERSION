@@ -260,15 +260,18 @@ function createSculpture(THREE: ThreeModule, products: readonly SculptureProduct
     color: "#132630",
     metalness: 0.88,
     roughness: 0.26,
-    clearcoat: 0.45,
-    clearcoatRoughness: 0.2,
+    clearcoat: 0.55,
+    clearcoatRoughness: 0.18,
+    envMapIntensity: 1.18,
     flatShading: true,
   }));
   const midMetal = ownMaterial(new MeshPhysicalMaterial({
     color: "#3c5562",
     metalness: 0.82,
     roughness: 0.24,
-    clearcoat: 0.4,
+    clearcoat: 0.45,
+    clearcoatRoughness: 0.28,
+    envMapIntensity: 1.26,
   }));
   const cardGeometry = ownGeometry(new PlaneGeometry(CARD_WIDTH, CARD_HEIGHT));
   const frameGeometry = ownGeometry(new BoxGeometry(CARD_WIDTH + 0.11, CARD_HEIGHT + 0.11, 0.075));
@@ -742,7 +745,7 @@ export default function EcosystemSculpture({ products, className }: EcosystemScu
           texture.needsUpdate = true;
         });
         scene.add(build.group);
-        scene.add(new HemisphereLight(WARM_WHITE, "#06101b", 1.55));
+        scene.add(new HemisphereLight(WARM_WHITE, "#06101b", 1.62));
         const keyLight = new DirectionalLight(WARM_WHITE, 2.8);
         keyLight.position.set(3, 5, 6);
         const rimLight = new DirectionalLight(CYAN, 2.2);
@@ -751,7 +754,10 @@ export default function EcosystemSculpture({ products, className }: EcosystemScu
         fillLight.position.set(4, -1, 2);
         const warmLight = new PointLight(CORAL, 4, 10, 2);
         warmLight.position.set(-2, -2, 4);
-        scene.add(keyLight, rimLight, fillLight, warmLight);
+        // Estate gold up-light keeps the sculpture tied to the site palette.
+        const goldLight = new PointLight("#ffc53d", 2.4, 9, 2);
+        goldLight.position.set(2.6, -2.2, 3.2);
+        scene.add(keyLight, rimLight, fillLight, warmLight, goldLight);
 
         applyAssembly(build, reducedMotion ? ASSEMBLY_SECONDS : 0);
         build.group.rotation.set(BASE_ROTATION.x, BASE_ROTATION.y, BASE_ROTATION.z);
