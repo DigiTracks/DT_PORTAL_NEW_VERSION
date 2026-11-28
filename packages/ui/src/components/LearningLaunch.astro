@@ -216,7 +216,7 @@ if (!platform) throw new Error(`No launch entry for ${route.path}`);
   .ll-hero h1 em { display: block; margin-top: 0.15em; font-family: var(--font-editorial); font-style: italic; font-weight: 400; color: var(--signal); letter-spacing: -0.01em; }
   .ll-hero__lede { margin-top: 1.4rem; max-width: 42ch; font-size: 1.02rem; line-height: 1.55; color: var(--steel); }
   .ll-facts { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; margin: 1.6rem 0 0; padding: 0; list-style: none; }
-  .ll-facts li { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--steel); }
+  .ll-facts li { font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--steel); }
   .ll-facts li::before { content: "•"; margin-right: 0.5rem; color: var(--signal); }
   .ll-hero .button-row { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.8rem; }
   .ll-hero :global(.button--primary) { background: var(--signal); border-color: var(--signal); color: var(--night); }
@@ -235,12 +235,13 @@ if (!platform) throw new Error(`No launch entry for ${route.path}`);
   .ll-about .prose p { margin: 0 0 1rem; max-width: 52ch; font-size: 1rem; line-height: 1.65; }
 
   .ll-free { padding-block: clamp(3rem, 5vw, 4.5rem); background: var(--ll-accent, #f3cf65); color: var(--ink); }
+  .ll-free .t-label { color: var(--ink); }
   .ll-free__head { display: block; }
   .ll-free__head h2 { margin: 0.5rem 0 0; font-family: var(--font-display); font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 500; letter-spacing: -0.03em; }
   .ll-free__link { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 1rem 2rem; margin-top: 1.8rem; padding: clamp(1.4rem, 3vw, 2.2rem); border: 1px solid var(--ink); background: var(--paper-bright); text-decoration: none; color: var(--ink); transition: transform 200ms var(--ease-out), box-shadow 200ms ease; }
-  .ll-free__tag { justify-self: start; padding: 0.3rem 0.55rem; background: var(--night); color: var(--paper-bright); font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 0.14em; text-transform: uppercase; }
+  .ll-free__tag { justify-self: start; padding: 0.3rem 0.55rem; background: var(--night); color: var(--paper-bright); font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; }
   .ll-free__link strong { font-family: var(--font-mono); font-size: clamp(1.05rem, 2.6vw, 1.9rem); font-weight: 500; letter-spacing: -0.01em; word-break: break-word; }
-  .ll-free__cta { display: inline-flex; align-items: center; gap: 0.5rem; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; }
+  .ll-free__cta { display: inline-flex; align-items: center; gap: 0.5rem; font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; }
   .ll-free__link:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
   .ll-free__link:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
   .ll-free__note { margin: 1.2rem 0 0; max-width: 60ch; font-size: 0.9rem; line-height: 1.55; }
@@ -252,7 +253,7 @@ if (!platform) throw new Error(`No launch entry for ${route.path}`);
   .ll-links li { border-bottom: 1px solid rgb(13 27 46 / 14%); }
   .ll-links a { display: grid; grid-template-columns: 3.2rem minmax(0, 1fr) 1.6rem; gap: 0.8rem; align-items: center; padding: 1.2rem 0.2rem; text-decoration: none; color: var(--ink); }
   .ll-links a:hover strong { color: var(--signal-deep, #8a6114); }
-  .ll-links__index { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em; color: var(--ink-muted); }
+  .ll-links__index { font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.1em; color: var(--ink-muted); }
   .ll-links__body { display: flex; flex-direction: column; gap: 0.2rem; }
   .ll-links__body strong { font-family: var(--font-display); font-size: 1.15rem; font-weight: 500; letter-spacing: -0.01em; }
   .ll-links__body small { font-size: 0.88rem; line-height: 1.5; color: var(--ink-muted); }

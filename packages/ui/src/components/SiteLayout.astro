@@ -376,36 +376,38 @@ const previewOrigins = origins.map((item, index) => ({ production: item.origin, 
             {brandSuffix && <span class="brand__suffix">{brandSuffix}</span>}
           </a>
           <h2 class="site-footer__claim">Focused software<br /><em>for specialised work.</em></h2>
-          <a class="site-footer__cta" href={requestHref}>Discuss your workflow<span aria-hidden="true">→</span></a>
+          <a class="site-footer__cta" href={requestHref}>Discuss your workflow<span aria-hidden="true">&rarr;</span></a>
+          <nav class="site-footer__network" aria-label="Digi Tracks network">
+            <span class="t-label">The network</span>
+            {estateLinks.filter((item) => item.label !== "Portal").map((item) => <a href={item.href}>{item.label}</a>)}
+          </nav>
         </div>
-        <div class="site-footer__col">
-          <h2 class="t-label">Products</h2>
-          <a href="https://digitracks.net/products/">All products</a>
-          {flagshipLinks.filter((item) => !["Campus Grid", "Nipuna"].includes(item.label)).map((item) => <a href={item.href}>{item.label}</a>)}
-          {engineeringLinks.map((item) => <a href={item.href}>{item.label}</a>)}
-          <a href="https://digitracks.net/procurement-software/">Procurement ecosystem</a>
-        </div>
-        <div class="site-footer__col">
-          <h2 class="t-label">Explore</h2>
-          {companyLinks.map((item) => <a href={item.href}>{item.label}</a>)}
-        </div>
-        <div class="site-footer__col">
-          <h2 class="t-label">Learning</h2>
-          {learningLinks.map((item) => <a href={item.href}>{item.label}</a>)}
+        <div class="site-footer__cols">
+          <div class="site-footer__col">
+            <h2 class="t-label">Products</h2>
+            <a href="https://digitracks.net/products/">All products</a>
+            {flagshipLinks.filter((item) => !["Campus Grid", "Nipuna"].includes(item.label)).map((item) => <a href={item.href}>{item.label}</a>)}
+            {engineeringLinks.map((item) => <a href={item.href}>{item.label}</a>)}
+            <a href="https://digitracks.net/procurement-software/">Procurement ecosystem</a>
+          </div>
+          <div class="site-footer__col">
+            <h2 class="t-label">Explore</h2>
+            {companyLinks.map((item) => <a href={item.href}>{item.label}</a>)}
+          </div>
+          <div class="site-footer__col">
+            <h2 class="t-label">Learning</h2>
+            {learningLinks.map((item) => <a href={item.href}>{item.label}</a>)}
+          </div>
         </div>
       </div>
       <div class="shell site-footer__legal">
-        <span class="site-footer__copy">© 2026 Digi Tracks</span>
-        <nav class="site-footer__network" aria-label="Digi Tracks network">
-          <span class="t-label">Network</span>
-          {estateLinks.filter((item) => item.label !== "Portal").map((item) => <a href={item.href}>{item.label}</a>)}
-        </nav>
+        <span class="site-footer__copy">&copy; 2026 Digi Tracks</span>
         <nav class="site-footer__policies" aria-label="Legal">
           <a href="https://digitracks.net/privacy/">Privacy</a>
           <a href="https://digitracks.net/terms/">Terms</a>
           <a href="https://digitracks.net/trust/">Trust</a>
         </nav>
-        <a class="site-footer__top-link" href="#top">Back to top<span aria-hidden="true">↑</span></a>
+        <a class="site-footer__top-link" href="#top">Back to top<span aria-hidden="true">&uarr;</span></a>
       </div>
     </footer>
     <script>

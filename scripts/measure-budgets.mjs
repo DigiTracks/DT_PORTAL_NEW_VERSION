@@ -181,11 +181,25 @@ try {
       const context = await browser.newContext({ viewport });
       const page = await context.newPage();
       for (const sample of samples.values()) {
-        await page.goto(`${servers[origin.app].origin}${pageUrl(path.join(root, sample.file), origin.dist)}`, { waitUntil: "domcontentloaded" });
-        await page.evaluate(() => document.fonts.ready);
-        const requested = await page.evaluate(() => performance.getEntriesByType("resource")
-          .map((entry) => entry.name)
-          .filter((name) => /\.(woff2?|ttf|otf)(?:$|[?#])/i.test(name)));
+        const settle = async () => {
+          await page.goto(`${servers[origin.app].origin}${pageUrl(path.join(root, sample.file), origin.dist)}`, { waitUntil: "domcontentloaded" });
+          // Redirect stubs navigate again via meta refresh; let the document settle.
+          await page.waitForLoadState("load").catch(() => {});
+        };
+        const readFonts = async () => {
+          await page.evaluate(() => document.fonts.ready);
+          return await page.evaluate(() => performance.getEntriesByType("resource")
+            .map((entry) => entry.name)
+            .filter((name) => /\.(woff2?|ttf|otf)(?:$|[?#])/i.test(name)));
+        };
+        await settle();
+        let requested;
+        try {
+          requested = await readFonts();
+        } catch {
+          await page.waitForLoadState("load").catch(() => {});
+          requested = await readFonts();
+        }
         const fonts = fontsByClass.get(sample.bodyClass) ?? new Set();
         for (const name of requested) {
           const asset = resolveAsset(origin.dist, new URL(name).pathname);
