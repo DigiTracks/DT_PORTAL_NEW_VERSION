@@ -2,7 +2,7 @@
 
 **Status:** implementation baseline
 
-**Date:** 2026-11-27
+**Date:** 2026-11-30
 
 **Scope:** six public origins and all classified additional routes
 
@@ -24,17 +24,17 @@
 
 | Origin | Preserved sitemap mappings | Currently indexable | Known issue to address |
 |---|---:|---:|---|
-| `digitracks.net` | 58 | 59 | MIND ONE Complete, edition comparison and Services beyond the baseline |
-| `learn.digitracks.net` | 6 | 6 | Cross-origin handoffs and ProcureSherpa Learning identity |
-| `sourcecraft.digitracks.net` | 139 | 5 | Slash/no-slash duplicates and generic social metadata; preserve the working noindex favourites route |
+| `digitracks.net` | 58 | 62 | Four additional public routes beyond the baseline; product pages now carry product-specific evaluation copy |
+| `learn.digitracks.net` | 6 | 8 | Hand-authored privacy and terms pages are now linked and self-canonical |
+| `sourcecraft.digitracks.net` | 139 | 5 | Terms remain rights-blocked; `/compare/` and `/dashboard/` are noindex workspaces |
 | `procuresherpa.digitracks.net` | 1 | 1 | Approximately 506 deterministic hash routes outside sitemap |
-| `learnpmo.digitracks.net` | 12 | 12 | Application-shell soft 404s |
-| `hcmfusion.digitracks.net` | 168 | 3 | Robots conflict, additional public routes, cache/header issues |
-| **Total** | **384** | **86** | Preserve mappings; gate indexing |
+| `learnpmo.digitracks.net` | 12 | 12 | Public guides carry unique field notes and link all twelve guides |
+| `hcmfusion.digitracks.net` | 168 | 2 | Preserved rights-reserved routes remain noindex; only home and gap register are public |
+| **Total** | **384** | **90** | Preserve mappings; gate indexing |
 
-All 384 advertised URLs were observed returning 200 with self-canonical HTML during the research baseline. That observation does not prove current or future indexing. The generated registry currently marks **86 pages indexable**.
+All 384 advertised URLs were observed returning 200 with self-canonical HTML during the research baseline. That observation does not prove current or future indexing. The generated registry currently marks **90 pages indexable**.
 
-The current generated summary records 37 catalogue entries, 27 source products, 13 source flagships, 10 request-only routes, two pre-launch routes, 20 nested products, 2,330 route records and 1,246 governed content records. Content records are not indexable-page counts and are distinct from the 130 governed asset records.
+The current generated summary records 37 catalogue entries, 27 source products, 13 source flagships, 10 request-only routes, two pre-launch routes, 20 nested products, 2,318 route records, 1,247 governed content records and 834 generated redirect rules. The built estate contains 845 HTML files and 880 governed assets; content records are not indexable-page counts.
 
 A route is indexable only when it is `public-seo` and `contentStatus: "approved"`. Rights-blocked HCM content and in-review SourceCraft content remain reachable but emit `noindex, follow`; they are omitted from sitemaps and omit canonical, `og:url` and social images while retaining basic social metadata. Additional routes are classified as `public-seo`, `public-utility`, `private`, `administrative` or `retired` and do not enter a sitemap automatically.
 
@@ -101,7 +101,7 @@ Utility/noindex pages still receive accurate titles and descriptions where usefu
 - Provide meaningful alt text describing the card's actual content.
 - No external image dependency is required at crawl time.
 
-The generated estate has **86 local 1200×630 social cards for its 86 indexable pages**. Cards are deterministic, use owner-supplied lockups, local fonts, verified labels and origin-specific themes, and are generated without external network requests. Portal, Learn, SourceCraft, ProcureSherpa, LearnPMO and HCM Fusion have distinct card compositions. The social-card inventory records per-card hashes and generator/registry hashes; its 130 governed asset records comprise 86 cards, 42 source assets and two font records.
+The generated estate has **836 local 1200×630 social cards across 845 HTML pages**, including cards for preserved noindex routes. Cards are deterministic, use owner-supplied lockups, local fonts, verified labels and origin-specific themes, and are generated without external network requests. Portal, Learn, SourceCraft, ProcureSherpa, LearnPMO and HCM Fusion have distinct card compositions. The social-card inventory records per-card hashes and generator/registry hashes; its 880 governed asset records comprise 836 cards, 42 source assets and two font records.
 
 ## 7. Structured data
 
@@ -298,7 +298,7 @@ No local script may claim that a host is accepted, indexed or ranking without ev
 | Performance | Template budgets and Lighthouse target investigated/met |
 | Privacy | No PII/secrets in analytics or logs |
 
-The current generated summary covers 2,330 route records, 384 baseline mappings, 86 indexable pages and 1,246 governed content records. The social-card inventory covers 86 origin-aware cards and 130 governed asset records. Final local estate verification passed with 893 redirects and 869 HTML files. The responsive crawl passed all 86 routes across 344 viewport states with zero broken links, fragment failures, stylesheet failures or issue groups. The general browser suite passed 39/39 tests, including the current visual-system review, and all six origins met the unchanged Lighthouse performance threshold at 98–100. LCP ranged from 1,004.8ms to 2,026.7ms and CLS from 0 to 0.004510.
+The current generated summary covers 2,318 route records, 384 baseline mappings, 90 indexable pages and 1,247 governed content records. The social-card inventory covers 836 origin-aware cards and 880 governed asset records. Final local estate verification passed with 834 redirects and 845 HTML files. The responsive route crawl exercises all 90 indexable routes across four viewport states; the general browser, lead-form and analytics suites are run by `pnpm test:e2e`, `pnpm test:lead-form` and `pnpm test:analytics`. Lighthouse timings are recorded by `pnpm audit:performance` rather than asserted from an earlier run.
 
 These are current local automated results, not proof of search-engine acceptance, indexing, rankings, content quality, deployed production behavior, field Core Web Vitals or measured INP. The local audit server intentionally serves uncompressed responses; gzip budget values are offline measurements rather than confirmed production compression. Search Console verification, sitemap submission, indexing decisions and field-performance validation remain owner actions.
 

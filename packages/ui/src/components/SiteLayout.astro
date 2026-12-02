@@ -39,7 +39,7 @@ const {
   pageStyles,
   navItems = [{ label: "Products", href: "/products/" }, { label: "Solutions", href: "/solutions/" }, { label: "Industries", href: "/industries/" }, { label: "Learning", href: "https://learn.digitracks.net/" }],
   requestLabel = "Start a conversation",
-  requestHref = `${origin}contact/?intent=consultation`,
+  requestHref = `${origin.replace(/\/+$/, "")}/contact/?intent=consultation`,
   requestCtaId,
   brandSuffix,
   originId = "portal",
@@ -65,6 +65,16 @@ const headerCtaId =
         : "request-conversation");
 
 const isPortal = originId === "portal";
+const siteNames: Record<string, string> = {
+  portal: "Digi Tracks",
+  learn: "Digi Tracks Learning",
+  sourcecraft: "SourceCraft",
+  procuresherpa: "ProcureSherpa Learning",
+  learnpmo: "LearnPMO",
+  hcmfusion: "HCM Fusion"
+};
+const siteName = siteNames[originId] ?? "Digi Tracks";
+const indexableRobots = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
 const headerOnDark = false;
 const footerOnDark = true;
 const themeColors: Record<string, string> = {
@@ -80,11 +90,11 @@ const estateLinks = [
   { label: "Learn", href: "https://learn.digitracks.net/" },
   { label: "SourceCraft", href: "https://sourcecraft.digitracks.net/" },
   { label: "ProcureSherpa", href: "https://procuresherpa.digitracks.net/" },
-  { label: "LearnPMO", href: "https://learnpmo.digitracks.net/" },
+  { label: "LearnPMO", href: "https://learnpmo.digitracks.net/dashboard/" },
   { label: "HCM Fusion", href: "https://hcmfusion.digitracks.net/" }
 ];
 const flagshipLinks = [
-  { label: "MIND ONE", href: "https://digitracks.net/products/mindone/", note: "Interview practice - Basic and Professional editions" },
+  { label: "MIND ONE", href: "https://digitracks.net/products/mindone/", note: "Interview practice - Basic and Complete editions" },
   { label: "Vedik", href: "https://digitracks.net/products/vedik/", note: "Education ecosystem" },
   { label: "Campus Grid", href: "https://digitracks.net/products/campus-grid/", note: "Placement within the Vedik portfolio" },
   { label: "Nipuna", href: "https://digitracks.net/products/nipuna/", note: "Local-first recruiting" }
@@ -108,7 +118,7 @@ type ResourceGroup = { label: string; links: ResourceLink[] };
 const learningLinks = [
   { label: "Learn", href: "https://learn.digitracks.net/" },
   { label: "Source Craft", href: "https://sourcecraft.digitracks.net/" },
-  { label: "LearnPMO", href: "https://learnpmo.digitracks.net/" },
+  { label: "LearnPMO", href: "https://learnpmo.digitracks.net/dashboard/" },
   { label: "HCM Fusion", href: "https://hcmfusion.digitracks.net/" },
   { label: "ProcureSherpa Learning", href: "https://procuresherpa.digitracks.net/" }
 ];
@@ -127,7 +137,7 @@ const companyLinks = [
   { label: "About Digi Tracks", href: "https://digitracks.net/about/" },
   { label: "Services", href: "https://digitracks.net/services/" },
   { label: "Solutions", href: "https://digitracks.net/solutions/" },
-  { label: "Industries", href: "https://digitracks.net/solutions/#industry-paths" },
+  { label: "Industries", href: "https://digitracks.net/industries/" },
   { label: "Resources", href: "https://digitracks.net/resources/" },
   { label: "Contact", href: "https://digitracks.net/contact/" }
 ];
@@ -149,7 +159,7 @@ const previewOrigins = origins.map((item, index) => ({ production: item.origin, 
     <meta name="description" content={description} />
     <meta name="page-type" content="software" />
     <meta name="site-kind" content="software" />
-    <meta name="robots" content={indexable && !redirectTo ? "index, follow" : "noindex, follow"} />
+    <meta name="robots" content={indexable && !redirectTo ? indexableRobots : "noindex, follow"} />
     <meta name="theme-color" content={themeColors[originId] ?? themeColors.portal} />
     {redirectTo && <meta http-equiv="refresh" content={`0;url=${redirectTo}`} />}
     {manifestHref && <link rel="manifest" href={manifestHref} />}
@@ -241,13 +251,14 @@ const previewOrigins = origins.map((item, index) => ({ production: item.origin, 
     {indexable && absoluteSocialImage && <meta property="og:image:alt" content={title} />}
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_GB" />
-    <meta property="og:site_name" content="Digi Tracks" />
+    <meta property="og:site_name" content={siteName} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta name="twitter:card" content={indexable && absoluteSocialImage ? "summary_large_image" : "summary"} />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     {indexable && absoluteSocialImage && <meta name="twitter:image" content={absoluteSocialImage} />}
+    {indexable && absoluteSocialImage && <meta name="twitter:image:alt" content={title} />}
     {structuredData && <script type="application/ld+json" set:html={structuredData} />}
     {pageStyles && <style set:html={pageStyles} />}
     <title>{title}</title>
@@ -404,8 +415,8 @@ const previewOrigins = origins.map((item, index) => ({ production: item.origin, 
       <div class="shell site-footer__legal">
         <span class="site-footer__copy">&copy; 2026 Digi Tracks</span>
         <nav class="site-footer__policies" aria-label="Legal">
-          <a href="https://digitracks.net/privacy/">Privacy</a>
-          <a href="https://digitracks.net/terms/">Terms</a>
+          <a href={originId === "learn" ? "/privacy/" : "https://digitracks.net/privacy/"}>Privacy</a>
+          <a href={originId === "learn" ? "/terms/" : "https://digitracks.net/terms/"}>Terms</a>
           <a href="https://digitracks.net/trust/">Trust</a>
         </nav>
         <a class="site-footer__top-link" href="#top">Back to top<span aria-hidden="true">&uarr;</span></a>

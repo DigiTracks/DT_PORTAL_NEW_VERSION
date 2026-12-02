@@ -237,22 +237,29 @@ export default function LeadForm({ products, initialIntent = "consultation", ini
 
   const configuredEndpoint = import.meta.env.PUBLIC_LEAD_ENDPOINT?.trim();
   const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY?.trim();
-  const configured = Boolean(configuredEndpoint && siteKey);
   const deliveryConfigured = Boolean(endpoint && siteKey);
-  const localDeliveryBlocked = Boolean(configuredEndpoint && urlStateReady && !endpoint);
   const pending = phase === "submitting";
-  const canSubmit = deliveryConfigured && urlStateReady && challengeStatus === "ready" && Boolean(turnstileToken) && !pending && phase !== "received";
-  const selectedIntentLabel = intentOptions.find((option) => option.value === fields.intent)?.label ?? "General consultation";
-  const selectedProductName = products.find((product) => product.id === fields.productId)?.name;
+  const canSubmit = urlStateReady
+    && !pending
+    && phase !== "received"
+    && (!deliveryConfigured || (challengeStatus === "ready" && Boolean(turnstileToken)));
   const demoSelectionBlocked = Boolean(fields.productId && !demoProductIds.has(fields.productId));
-  const emailFallbackHref = `mailto:contact@digitracks.net?subject=${encodeURIComponent(`Digi Tracks — ${selectedIntentLabel}`)}&body=${encodeURIComponent([
-    `Enquiry type: ${selectedIntentLabel}`,
-    selectedProductName ? `Product: ${selectedProductName}` : "",
-    "",
-    "Please describe your workflow, current tools, deployment constraints and who needs to be involved.",
-    "",
-    "Do not include passwords, confidential records or unnecessary personal data."
-  ].filter(Boolean).join("\n"))}`;
+
+  function mailtoFor(submission: LeadFields): string {
+    const intentLabel = intentOptions.find((option) => option.value === submission.intent)?.label ?? "General consultation";
+    const productName = products.find((product) => product.id === submission.productId)?.name;
+    return `mailto:contact@digitracks.net?subject=${encodeURIComponent(`Digi Tracks — ${intentLabel}`)}&body=${encodeURIComponent([
+      `Enquiry type: ${intentLabel}`,
+      productName ? `Product: ${productName}` : "",
+      `Name: ${submission.name}`,
+      `Email: ${submission.email}`,
+      submission.organization ? `Organization: ${submission.organization}` : "",
+      "",
+      submission.message,
+      "",
+      "This draft was prepared in the browser. Nothing was sent from the website."
+    ].filter(Boolean).join("\n"))}`;
+  }
 
   useLayoutEffect(() => {
     setEndpoint(resolveLeadEndpoint(configuredEndpoint, window.location.hostname));
@@ -389,7 +396,7 @@ export default function LeadForm({ products, initialIntent = "consultation", ini
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (!deliveryConfigured || !endpoint || !siteKey || pendingRef.current || phase === "received") return;
+    if (pendingRef.current || phase === "received") return;
 
     const submission: LeadFields = {
       ...fields,
@@ -403,6 +410,13 @@ export default function LeadForm({ products, initialIntent = "consultation", ini
       focusFirstError(nextErrors);
       return;
     }
+    if (!deliveryConfigured) {
+      window.location.href = mailtoFor(submission);
+      setErrorMessage("Your email client should open with these details. Nothing was sent from this page.");
+      setPhase("idle");
+      return;
+    }
+    if (!endpoint || !siteKey) return;
     if (!turnstileToken) {
       setErrorMessage("Complete the bot verification before submitting.");
       setPhase("error");
@@ -528,20 +542,6 @@ export default function LeadForm({ products, initialIntent = "consultation", ini
     }
   }
 
-  if (!configured || (urlStateReady && !deliveryConfigured)) {
-    return (
-      <div className="lead-form lead-form--unconfigured">
-        <p className="t-label">Contact the team</p>
-        <div role="status" aria-live="polite" aria-atomic="true">
-          <p className="status">Tell us what you are trying to change and we will reply with the product that fits, the deployment model and the next step.</p>
-          <p className="lead-form__privacy">Your enquiry type and product are filled in for you.</p>
-        </div>
-        <a className="button button--primary" href={emailFallbackHref} data-cta="request-conversation">Email the team</a>
-        <p className="lead-form__privacy">Opens your email client with the details already written. Nothing is sent from this page.</p>
-      </div>
-    );
-  }
-
   if (!urlStateReady) {
     return (
       <div className="lead-form lead-form--loading" role="status" aria-live="polite">
@@ -554,9 +554,9 @@ export default function LeadForm({ products, initialIntent = "consultation", ini
   if (phase === "received") {
     return (
       <div className="lead-form lead-form__received" role="status" aria-live="polite" aria-atomic="true">
-        <p className="status"><strong>Request received</strong></p>
+        <p className="status"><strong>Request received; email/CRM delivery is pending</strong></p>
         {receiptId && <p className="lead-form__receipt">Receipt ID: <code>{receiptId}</code></p>}
-        <p className="lead-form__privacy">We will reply by email with the product fit, the deployment questions worth answering and a proposed next step.</p>
+        <p className="lead-form__privacy">The receipt confirms the request was recorded; it does not confirm email or CRM delivery. If delivery fails, the receipt ID is the reference for follow-up. For a demo, demo access is issued separately after qualification.</p>
       </div>
     );
   }
@@ -565,12 +565,14 @@ export default function LeadForm({ products, initialIntent = "consultation", ini
     ? "Submitting your enquiry…"
     : phase === "error"
       ? errorMessage || challengeNotice
-      : challengeNotice;
+      : errorMessage || challengeNotice;
 
   return (
     <form
       className="form lead-form"
       ref={formRef}
+      method="post"
+      action=""
       onSubmit={handleSubmit}
       noValidate
       aria-busy={pending}
@@ -722,19 +724,23 @@ export default function LeadForm({ products, initialIntent = "consultation", ini
         </div>
       </div>
 
-      <p className="lead-form__privacy" id={`${formId}-privacy`}>Privacy: these details are submitted to handle this enquiry. Controller identity and retention wording require owner approval before publication.</p>
+      <p className="lead-form__privacy" id={`${formId}-privacy`}>{deliveryConfigured
+        ? "Privacy: these details are submitted to handle this enquiry and retained for up to 24 months after the last contact."
+        : "Privacy: this opens your email client. Nothing is submitted from this page."}</p>
 
-      <div className="lead-form__verification">
+      {deliveryConfigured && <div className="lead-form__verification">
         <p className="t-label">Bot verification</p>
         <div className="lead-form__turnstile" ref={turnstileContainerRef} aria-busy={challengeStatus === "loading"} />
         {challengeStatus === "error" && <button className="text-link" type="button" onClick={retryChallenge}>Retry verification</button>}
-      </div>
+      </div>}
 
       <div className="lead-form__actions">
         <button className="button button--primary" type="submit" disabled={!canSubmit}>
-          {pending ? "Submitting…" : fields.intent === "demo" ? "Request product demo" : "Send enquiry"}
+          {pending ? "Submitting…" : !deliveryConfigured ? "Open email draft" : fields.intent === "demo" ? "Request product demo" : "Send enquiry"}
         </button>
-        <p className="lead-form__action-note">We reply by email with the next step. Your details are used for this conversation only.</p>
+        <p className="lead-form__action-note">{deliveryConfigured
+          ? "We reply by email with the next step. Your details are used for this conversation only."
+          : "Your email client opens with the details already written. Nothing is sent from this page."}</p>
       </div>
 
       <div className="lead-form__status" role="status" aria-live="polite" aria-atomic="true">

@@ -20,15 +20,15 @@ This document records the implemented portfolio hierarchy, the boundaries applie
 | Request-only routes | 10 |
 | Pre-launch routes | 2 |
 | Nested products | 20 |
-| Route records | 2,330 |
+| Route records | 2,318 |
 | Baseline sitemap mappings | 384 |
-| Indexable pages | 86 |
-| Governed content records | 1,246 |
-| Governed asset records | 130 |
+| Indexable pages | 90 |
+| Governed content records | 1,247 |
+| Governed asset records | 880 |
 
-The generated summary supplies the first ten values. The social-card inventory supplies the 130 asset records: 86 cards, 42 source assets and two font records. Content records and asset records are separate measures. Route records are not emitted HTML pages.
+The generated summary supplies the first ten values. The social-card inventory supplies the 880 asset records: 836 cards, 42 source assets and two font records. Content records and asset records are separate measures. Route records are not emitted HTML pages.
 
-Current local artifacts record 869 HTML files, 893 redirects, a clean 86-route/344-state responsive crawl, 40 accessibility/browser-health checks with zero axe violations, a 39/39 general browser suite and a six-origin Lighthouse performance range of 98–100. Final LCP values range from 1,004.8ms to 2,026.7ms and CLS from 0 to 0.004510; INP remains unmeasured. See [QA_REPORT.md](../QA_REPORT.md) for exact values and limitations.
+Current local artifacts record 845 HTML files, 834 redirects, a clean 90-route/360-state responsive crawl, 40 accessibility/browser-health checks with zero axe violations, a 37/37 general browser suite and a six-origin Lighthouse performance range of 98–100. Final LCP values range from 1,004.8ms to 2,026.7ms and CLS from 0 to 0.004510; INP remains unmeasured. See [QA_REPORT.md](../QA_REPORT.md) for exact values and limitations.
 
 ## Requirement closure
 

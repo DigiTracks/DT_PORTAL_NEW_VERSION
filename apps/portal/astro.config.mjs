@@ -11,5 +11,5 @@ export default defineConfig({
     ssr: { noExternal: [/^@digitracks\//, /^@fontsource-variable\//] },
     optimizeDeps: { force: true }
   },
-  build: { format: "file" }
+  build: { format: "directory" }
 });

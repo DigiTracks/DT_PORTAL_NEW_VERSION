@@ -63,15 +63,15 @@ describe("sourcecraft service worker", () => {
   it("serves library.json from the network when online, updating the cache", async () => {
     const fresh = new Response(JSON.stringify({ version: 2 }), { status: 200 });
     const worker = await loadWorker({ fetch: async () => fresh.clone() });
-    worker.stores.set("sourcecraft-shell-v3", new Map([["/data/library.json", new Response(JSON.stringify({ version: 1 }))]]));
+    worker.stores.set("sourcecraft-shell-v4", new Map([["/data/library.json", new Response(JSON.stringify({ version: 1 }))]]));
     const response = await worker.run("fetch", new Request(`${origin}/data/library.json`));
     expect(await response!.json()).toEqual({ version: 2 });
-    expect(await (worker.stores.get("sourcecraft-shell-v3")!.get("/data/library.json"))!.json()).toEqual({ version: 2 });
+    expect(await (worker.stores.get("sourcecraft-shell-v4")!.get("/data/library.json"))!.json()).toEqual({ version: 2 });
   });
 
   it("falls back to the cached library.json when offline", async () => {
     const worker = await loadWorker({ fetch: async () => { throw new TypeError("offline"); } });
-    worker.stores.set("sourcecraft-shell-v3", new Map([["/data/library.json", new Response(JSON.stringify({ version: 1 }))]]));
+    worker.stores.set("sourcecraft-shell-v4", new Map([["/data/library.json", new Response(JSON.stringify({ version: 1 }))]]));
     const response = await worker.run("fetch", new Request(`${origin}/data/library.json`));
     expect(await response!.json()).toEqual({ version: 1 });
   });
@@ -79,7 +79,7 @@ describe("sourcecraft service worker", () => {
   it("keeps /_astro/ assets cache-first (no network when cached)", async () => {
     let networkCalls = 0;
     const worker = await loadWorker({ fetch: async () => { networkCalls += 1; return new Response("net"); } });
-    worker.stores.set("sourcecraft-shell-v3", new Map([["/_astro/app.js", new Response("cached")]]));
+    worker.stores.set("sourcecraft-shell-v4", new Map([["/_astro/app.js", new Response("cached")]]));
     const response = await worker.run("fetch", new Request(`${origin}/_astro/app.js`));
     expect(await response!.text()).toBe("cached");
     expect(networkCalls).toBe(0);

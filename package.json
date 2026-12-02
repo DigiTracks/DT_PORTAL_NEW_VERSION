@@ -27,6 +27,7 @@
     "audit:routes": "node scripts/audit-routes.mjs",
     "verify:preservation": "node scripts/verify-preservation.mjs",
     "verify:estate": "node scripts/verify-estate.mjs",
+    "ci:seo": "pnpm build && pnpm verify:estate",
     "verify": "pnpm verify:preservation && pnpm typecheck && pnpm test && pnpm test:api && pnpm build && pnpm budget && pnpm audit:routes && pnpm verify:estate && pnpm audit:a11y && pnpm test:e2e && pnpm test:lead-form && pnpm test:analytics && pnpm verify:estate"
   },
   "devDependencies": {

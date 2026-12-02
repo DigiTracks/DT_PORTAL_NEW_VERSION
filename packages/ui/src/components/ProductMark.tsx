@@ -25,11 +25,10 @@ export default function ProductMark({ product, size = 42, className }: ProductMa
       <span
         className={["product-mark", "product-mark--official", className].filter(Boolean).join(" ")}
         style={{ "--mark-size": `${size}px` } as CSSProperties}
-        aria-hidden="true"
       >
         <img
           src={product.logo}
-          alt=""
+          alt={`${product.name} logo`}
           width={size}
           height={size}
           loading="lazy"

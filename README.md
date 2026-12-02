@@ -2,7 +2,7 @@
 
 Independent static-first replacement for the six public Digi Tracks origins. The project lives only in `/data/HomeWorks/digitracks-nextgen-portal`; the existing portal and production platform remain untouched and are not runtime dependencies.
 
-**Status:** implemented and verified locally on 27 November 2026; current measured results are recorded in [QA_REPORT.md](QA_REPORT.md). Repository publication is separate from deployment or cutover, and production delivery still requires owner-supplied infrastructure, content permissions and credentials. See [IMPLEMENTATION_NOTES.md](IMPLEMENTATION_NOTES.md) for the current route/product inventory and operating boundaries.
+**Status:** implemented and verified locally on 29 November 2026; current measured results are recorded in [QA_REPORT.md](QA_REPORT.md). Repository publication is separate from deployment or cutover, and production delivery still requires owner-supplied infrastructure, content permissions and credentials. See [IMPLEMENTATION_NOTES.md](IMPLEMENTATION_NOTES.md) for the current route/product inventory and operating boundaries.
 
 ## What is included
 
@@ -28,7 +28,7 @@ Application parity, rights-reserved editorial migration, live email/CRM delivery
 
 ## Current generated baseline
 
-`inventories/generated-registry-summary.json` records the following as generated on 2026-11-26:
+`inventories/generated-registry-summary.json` records the following as generated on 2026-11-30:
 
 | Measure | Count |
 |---|---:|
@@ -38,12 +38,12 @@ Application parity, rights-reserved editorial migration, live email/CRM delivery
 | Request-only routes | 10 |
 | Pre-launch routes | 2 |
 | Nested products | 20 |
-| Route records | 2,330 |
+| Route records | 2,318 |
 | Baseline sitemap mappings | 384 |
-| Indexable pages | 86 |
-| Governed content records | 1,246 |
+| Indexable pages | 90 |
+| Governed content records | 1,247 |
 
-These measures are intentionally different. Route records include utility/private boundaries, aliases, redirects and hash routes; they are not emitted pages. The 1,246 governed content records are distinct from the 130 governed asset records in the social-card inventory. `available` is a registry availability label, not independent proof of production readiness or commercial entitlement.
+These measures are intentionally different. Route records include utility/private boundaries, aliases, redirects and hash routes; they are not emitted pages. The 1,247 governed content records are distinct from the 880 social-card asset records retained in the inventory for provenance. `available` is a registry availability label, not independent proof of production readiness or commercial entitlement.
 
 ## Product and portfolio boundaries
 
@@ -95,7 +95,7 @@ pnpm --filter './apps/*' --filter '!@digitracks/lead-api' --parallel dev
 
 Local navigation is loopback-only: links to the six published Digi Tracks origins are rewritten in the browser to the matching `127.0.0.1` preview while preserving path, query and fragment. The guard recognizes `localhost`, the full `127.0.0.0/8` range, `::1` and IPv4-mapped loopback IPv6; it also rewrites HTTP and protocol-relative production links. Path, query and hash are assigned onto a loopback URL rather than reparsed as a relative URL, so a double-slash pathname cannot replace the local authority. Published HTML keeps its production canonicals and cross-origin links; the rewrite applies only when the page itself is opened on loopback.
 
-The enquiry form remains disabled until a lead endpoint and Turnstile site key are configured. In that state it collects no details and offers a contextual `mailto:contact@digitracks.net` fallback; nothing is sent from the page. A loopback page (`localhost`, `127.0.0.0/8`, `::1` or IPv4-mapped loopback IPv6) also refuses a configured non-loopback endpoint: it renders an explicit local-delivery-blocked state, loads no bot-verification script and sends no production request. Published pages accept only non-loopback HTTPS endpoints. Malformed, credentialed and non-HTTP endpoints fail closed. Static reading and local tools do not require the lead Worker.
+The enquiry form does not submit until a lead endpoint and Turnstile site key are configured. In that state it offers a contextual `mailto:contact@digitracks.net` draft and states that nothing is sent from the page. A loopback page (`localhost`, `127.0.0.0/8`, `::1` or IPv4-mapped loopback IPv6) also refuses a configured non-loopback endpoint: it keeps the mailto-only state, loads no bot-verification script and sends no production request. Published pages accept only non-loopback HTTPS endpoints. Malformed, credentialed and non-HTTP endpoints fail closed. Static reading and local tools do not require the lead Worker.
 
 ### Build and preview
 
@@ -145,17 +145,18 @@ Secrets and signing/admin tokens belong in Cloudflare secret storage or gitignor
 pnpm verify             # preservation, types, tests, build, budgets, route crawl, estate validation, axe, e2e, form and analytics journeys
 pnpm audit:performance  # six-origin simulated mobile Lighthouse matrix
 pnpm verify:estate      # route/asset/redirect/SEO/header validation
+pnpm ci:seo             # local-only SEO gate: build + estate validation (no GitHub Actions minutes)
 pnpm budget             # HTML, initial JS/CSS and real font-transfer budgets
 pnpm test:api           # Worker validation, delivery, webhook, demo and analytics tests
 pnpm test:lead-form     # shared form and CTA/form event browser journeys
 pnpm test:analytics     # SourceCraft and ProcureSherpa export-event browser journeys
 ```
 
-`pnpm verify` reads `/data/HomeWorks/DT-Portal-main` solely to prove that reference repository is unchanged. It is therefore machine-specific; normal development and builds are not. The performance audit is separate from `pnpm verify` and must be run explicitly.
+`pnpm verify` reads `/data/HomeWorks/DT-Portal-main` solely to prove that reference repository is unchanged. It is therefore machine-specific; normal development and builds are not. The same checks can be run locally with `pnpm ci:seo` and the browser suites; no GitHub Actions or cloud minutes are required. The performance audit is separate from `pnpm verify` and must be run explicitly.
 
 The local audit server intentionally serves uncompressed responses. Budget gzip figures are offline gzip-level-9 measurements, not confirmed deployment compression; production response compression remains unconfigured and unverified. Automated checks are evidence, not proof of WCAG conformance, field Core Web Vitals, measured INP, production behavior, customer outcomes, commercial entitlement, inbox delivery, CRM receipt or search-engine acceptance.
 
-Current local verification passed on 27 November 2026: 2,330 route records, 384 preserved baseline mappings, 86 indexable pages, 893 redirects, 869 HTML files, 37 catalogue entries and 130 governed assets. The responsive crawl covered 86 routes and 344 viewport states with no issue groups; 40 accessibility/browser-health checks recorded zero axe violations; the general browser suite passed 39/39; configured lead delivery passed 19 tests plus the separate production-endpoint refusal guard; analytics passed 2/2. The final Lighthouse matrix scored 98–100 across all six origins, with LCP from 1,004.8ms to 2,026.7ms and CLS from 0 to 0.004510; INP remains unmeasured. Exact values, commands and limitations are in [QA_REPORT.md](QA_REPORT.md).
+Local verification passed on 30 November 2026: 2,318 route records, 384 preserved baseline mappings, 90 indexable pages, 834 redirects, 845 HTML files, 37 catalogue entries and 880 governed assets. The responsive crawl covered 90 routes and 360 viewport states with no broken links, fragments or stylesheet failures; 40 accessibility/browser-health checks recorded zero axe violations; the general browser suite passed 37/37; configured lead delivery passed 19 tests plus the separate production-endpoint refusal guard; analytics passed 2/2. The last recorded Lighthouse matrix remains the earlier six-origin run at 98–100, with LCP from 1,004.8ms to 2,026.7ms and CLS from 0 to 0.004510; INP remains unmeasured. Exact values, commands and limitations are in [QA_REPORT.md](QA_REPORT.md).
 
 ## Regeneration
 

@@ -4,23 +4,23 @@
  * the same record in the confident language a buyer expects.
  */
 const SALES_LABELS: Record<string, string> = {
-  "Available": "Available now",
-  "Ready to Deploy": "Available now",
-  "Production Ready": "Available now",
-  "Pre-launch / request only": "Available now",
-  "Pre-launch / free access by request": "Free · available now",
-  "Showcase demo / production evaluation": "Available",
-  "Production evaluation / sample-data demonstration available": "Available",
-  "Production evaluation / startup and schema verification required": "Available",
-  "Local workflow checks reported / production verification pending": "Available",
-  "Conditional controlled single-institution pilot": "Available",
-  "Conditional pilot / safety and deployment evaluation required": "Available",
-  "Public evaluation release / not production-hardened": "Available",
-  "Public preview / release scope varies": "Available",
-  "Public documentation / request implementation access": "Enterprise deployment",
-  "Request access / implementation scope under evaluation": "Enterprise deployment",
-  "Vendor-stated / deployment assessment": "Enterprise deployment",
-  "Portfolio / product-level readiness varies": "Available across the portfolio"
+  "Available": "Available",
+  "Ready to Deploy": "Ready to deploy",
+  "Production Ready": "Production ready",
+  "Pre-launch / request only": "Pre-launch · request access",
+  "Pre-launch / free access by request": "Pre-launch · free access by request",
+  "Showcase demo / production evaluation": "Demo available",
+  "Production evaluation / sample-data demonstration available": "Evaluation available",
+  "Production evaluation / startup and schema verification required": "Evaluation; schema verification required",
+  "Local workflow checks reported / production verification pending": "Local evaluation only",
+  "Conditional controlled single-institution pilot": "Pilot by agreement",
+  "Conditional pilot / safety and deployment evaluation required": "Pilot; evaluation required",
+  "Public evaluation release / not production-hardened": "Public evaluation",
+  "Public preview / release scope varies": "Public preview",
+  "Public documentation / request implementation access": "Request implementation access",
+  "Request access / implementation scope under evaluation": "Request access",
+  "Vendor-stated / deployment assessment": "Deployment assessment required",
+  "Portfolio / product-level readiness varies": "Readiness varies by product"
 };
 
 export function salesStatus(status: string): string {
@@ -28,9 +28,9 @@ export function salesStatus(status: string): string {
 }
 
 export function salesAvailability(availability: string): string {
-  if (availability === "request-only") return "Enterprise deployment";
-  if (availability === "internal") return "Enterprise deployment";
+  if (availability === "request-only") return "Request access";
+  if (availability === "internal") return "Internal only";
   if (availability === "retired") return "Retired";
-  if (availability === "unknown") return "Talk to sales";
-  return "Available now";
+  if (availability === "unknown") return "Not confirmed";
+  return "Available";
 }

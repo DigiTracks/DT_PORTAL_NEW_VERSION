@@ -34,6 +34,9 @@
   "analytics_engine_datasets": [
     { "binding": "ANALYTICS", "dataset": "digitracks_lead_events" }
   ],
+  "routes": [
+    { "pattern": "digitracks.net/api/*", "zone_name": "digitracks.net" }
+  ],
   "triggers": {
     "crons": ["*/5 * * * *"]
   }

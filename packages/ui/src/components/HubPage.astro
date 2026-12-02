@@ -18,7 +18,38 @@ const deployments = [...new Set(tools.map((tool) => tool.deployment))];
 const platforms = [...new Set(tools.flatMap((tool) => [...tool.platforms]))];
 const categories = [...new Set(tools.map((tool) => tool.category))];
 
-const steps = [
+const hubCopy: Record<string, { steps: { title: string; body: string }[]; note: { title: string; body: string[] } }> = {
+  "developer-tools": {
+    steps: [
+      { title: "Name the engineering decision", body: "Start with the decision that is slow today: a risky change, an unclear repository, a delivery gap or evidence that has to survive an audit. The tool follows the decision, not the other way round." },
+      { title: "Test it on real code", body: "A developer tool is only credible on a real repository, a real pull request or a real security question. Every product here can be exercised against a representative sample before a licence is discussed." },
+      { title: "Keep the source boundary", body: "Orion and Recon run from a package manager, Orion Hunter is self-hosted and OpsPilot is a desktop application. Code and project data stay in the environment unless an integration is deliberately configured." }
+    ],
+    note: {
+      title: "Four tools, four operating boundaries.",
+      body: [
+        "The developer group is deliberately not sold as one platform. Orion reads code structure, Orion Hunter reasons about security findings, Recon supports engineering delivery and OpsPilot runs project operations. Each has its own release cycle, licence and support route.",
+        "That separation matters when a security team needs local analysis but a delivery team wants a desktop workspace. The hub lets both teams compare the operating model before they compare feature lists, and it keeps a single tool from being presented as a complete replacement for the others."
+      ]
+    }
+  },
+  "field-operations": {
+    steps: [
+      { title: "Start at the site, not the suite", body: "Construction and Transportation are separate products for different field teams. Begin with the work that is losing time: a schedule, a site inspection, a route, a driver handover or a maintenance queue." },
+      { title: "Check the field constraints", body: "Both tools are self-hosted and both support web and mobile use. Confirm connectivity, device policy, photo capture and the records that must remain available when a crew is offline before a pilot is scoped." },
+      { title: "Scope the handover", body: "Site and fleet data often meet at a project, a subcontractor or a delivery. Decide which product owns the record, which one reads it and what happens when the two systems disagree." }
+    ],
+    note: {
+      title: "Built for the places where the record is made.",
+      body: [
+        "Construction Management and Transportation Management are not editions of one another. One coordinates project schedules, site progress, materials, workforce, safety and quality; the other coordinates vehicles, routes, drivers, maintenance, loads and freight billing.",
+        "The shared boundary is the field record: a photo, a daily log, a delivery note or a maintenance event. The hub makes that boundary visible so a buyer can see where the two products overlap, where they do not, and which one should own the operational record."
+      ]
+    }
+  }
+};
+const copy = hubCopy[hub.id];
+const steps = copy?.steps ?? [
   { title: "Shortlist by work", body: "Start from the job the team needs to do, not from the product name. Every tool below states the work it covers and the audience it is built for." },
   { title: "Check the deployment", body: "Each tool lists how it ships and what it runs on. Nothing in this hub assumes a hosted platform or a shared tenancy." },
   { title: "Connect or stay separate", body: "Tools in the same hub can exchange data where the workflow needs it. Where they cannot, the boundary is stated before the rollout rather than discovered after it." }
@@ -65,6 +96,8 @@ const steps = [
     </ol>
   </div>
 </section>
+
+{copy && <section class="section" aria-labelledby="hub-note-title"><div class="shell prose"><p class="t-label">Operating context</p><h2 id="hub-note-title">{copy.note.title}</h2>{copy.note.body.map((paragraph) => <p>{paragraph}</p>)}</div></section>}
 
 <section class="hub-register" aria-labelledby="hub-register-title">
   <div class="shell">

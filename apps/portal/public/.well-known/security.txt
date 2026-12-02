@@ -1,0 +1,6 @@
+Contact: mailto:security@digitracks.net
+Contact: https://digitracks.net/trust/
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://digitracks.net/.well-known/security.txt
+Policy: https://digitracks.net/trust/

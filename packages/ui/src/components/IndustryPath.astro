@@ -15,7 +15,7 @@ const details = {
     discipline: "Education & Academics",
     headline: ["Run the institution.", "Prepare the candidate."],
     context: "One education conversation can contain two very different jobs: operating an institution and preparing an individual for a competency-based interview. This path keeps them separate.",
-    questions: ["Which institutional records and approvals need to move?", "Is the candidate evaluating MIND ONE Basic or MIND ONE Professional?", "What sample-data and production boundaries must be tested?"],
+    questions: ["Which institutional records and approvals need to move?", "Is the candidate evaluating MIND ONE Basic or MIND ONE Complete?", "What sample-data and production boundaries must be tested?"],
     model: "Two coordinated paths, with no implied integration"
   },
   healthcare: {
@@ -149,13 +149,13 @@ const contactHref = "/contact/?intent=consultation";
         return <article class="industry-product-card">
           <div class="industry-product-card__head"><ProductMark product={product} size={58} /><a href={`${product.route}/`} aria-label={`Inspect product: ${product.name}`}>Inspect product <span aria-hidden="true">↗</span></a></div>
           <p class="t-label">{product.category} / {salesAvailability(product.availability)}</p>
-          <h3>{variants.length ? product.name.replace(/\s+(Basic|Professional)$/, "") : product.name}</h3>
+          <h3>{variants.length ? product.name.replace(/\s+(Basic|Complete)$/, "") : product.name}</h3>
           <p>{product.summary}.</p>
           <p class="industry-product-card__audience"><strong>Who benefits</strong>{product.audience}.</p>
           <p class="industry-product-card__evidence"><strong>Deployment</strong>{product.deployment}. Integration and rollout are scoped with your team.</p>
           {variants.length > 0 && (
             <nav class="industry-product-card__variants" aria-label={`${product.name} editions`}>
-              {variants.map((variant) => <a href={`${variant.route}/`}>{variant.name.match(/(Basic|Professional)$/)?.[0] ?? variant.name}<span aria-hidden="true">↗</span></a>)}
+              {variants.map((variant) => <a href={`${variant.route}/`}>{variant.name.match(/(Basic|Complete)$/)?.[0] ?? variant.name}<span aria-hidden="true">↗</span></a>)}
             </nav>
           )}
           <Button href={href} variant="secondary" ctaId={demoEligible ? "request-product-demo" : "request-product-interest"}>{demoEligible ? "Request a product demo" : "Talk to the product team"}</Button>

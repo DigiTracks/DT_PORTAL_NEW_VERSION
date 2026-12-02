@@ -171,7 +171,7 @@ function assertSecurityHeaders(headers, failures) {
     ["x-frame-options", "DENY"],
     ["cross-origin-opener-policy", "same-origin"],
     ["cross-origin-resource-policy", "same-origin"],
-    ["strict-transport-security", "max-age=31536000"]
+    ["strict-transport-security", "max-age=31536000; includeSubDomains"]
   ];
   for (const [name, value] of required) {
     if (headers[name] !== value) failures.push(`${name}: expected ${value}, received ${headers[name] ?? "missing"}`);

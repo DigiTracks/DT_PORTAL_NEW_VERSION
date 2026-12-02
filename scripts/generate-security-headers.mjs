@@ -16,9 +16,13 @@ function inlineScriptHashes(files) {
   const hashes = new Set();
   for (const file of files) {
     const html = fs.readFileSync(file, "utf8");
-    for (const match of html.matchAll(/<script\b(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi)) {
-      if (!match[1].trim()) continue;
-      hashes.add(`'sha256-${crypto.createHash("sha256").update(match[1]).digest("base64")}'`);
+    for (const match of html.matchAll(/<script\b(?![^>]*\bsrc=)([^>]*)>([\s\S]*?)<\/script>/gi)) {
+      if (!match[2].trim()) continue;
+      const type = /\btype\s*=\s*["']([^"']+)["']/i.exec(match[1])?.[1]?.toLowerCase();
+      // JSON-LD and other data blocks are not executable, so their per-page
+      // contents must not consume CSP hash space.
+      if (type && !["module", "text/javascript", "application/javascript"].includes(type)) continue;
+      hashes.add(`'sha256-${crypto.createHash("sha256").update(match[2]).digest("base64")}'`);
     }
   }
   return [...hashes].sort();
@@ -47,6 +51,9 @@ for (const origin of origins) {
     "media-src 'self'",
     "upgrade-insecure-requests"
   ].join("; ");
+  if (Buffer.byteLength(csp) > 2_000) {
+    throw new Error(`CSP for ${origin.id} is ${Buffer.byteLength(csp)} bytes; Cloudflare Pages headers must stay under 2,000 bytes per line`);
+  }
   const headers = [
     "/*",
     "  X-Content-Type-Options: nosniff",
@@ -55,7 +62,7 @@ for (const origin of origins) {
     "  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()",
     "  Cross-Origin-Opener-Policy: same-origin",
     "  Cross-Origin-Resource-Policy: same-origin",
-    "  Strict-Transport-Security: max-age=31536000",
+    "  Strict-Transport-Security: max-age=31536000; includeSubDomains",
     `  Content-Security-Policy: ${csp}`,
     "",
     "/_astro/*",

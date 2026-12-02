@@ -57,9 +57,42 @@ const crumbLabel = (path: string, label: string) =>
 const breadcrumbs = route.breadcrumbs.map((item) => ({ name: crumbLabel(item.path, item.label), item: routeUrl(route.origin, item.path) }));
 const products = productRegistry;
 const publicProducts = toPublicProducts(products);
+const schemaSiteNames: Record<string, string> = {
+  portal: "Digi Tracks",
+  learn: "Digi Tracks Learning",
+  sourcecraft: "SourceCraft",
+  procuresherpa: "ProcureSherpa Learning",
+  learnpmo: "LearnPMO",
+  hcmfusion: "HCM Fusion"
+};
+const schemaSiteName = schemaSiteNames[route.origin] ?? "Digi Tracks";
 const schema = route.indexable
   ? [
       breadcrumbSchema(breadcrumbs),
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        name: route.title,
+        description: route.description,
+        url: canonical,
+        inLanguage: "en-GB",
+        isPartOf: { "@type": "WebSite", name: schemaSiteName, url: new URL("/", canonical).toString() },
+        author: { "@type": "Organization", name: "Digi Tracks", url: "https://digitracks.net/" },
+        publisher: { "@type": "Organization", name: "Digi Tracks", url: "https://digitracks.net/" }
+      },
+      ...(route.origin === "learnpmo" ? [{
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        name: titleWithoutSite,
+        description: route.description,
+        url: canonical,
+        learningResourceType: "Guide",
+        educationalLevel: "Professional",
+        inLanguage: "en-GB",
+        isAccessibleForFree: true,
+        author: { "@type": "Organization", name: "Digi Tracks", url: "https://digitracks.net/" },
+        provider: { "@type": "Organization", name: "Digi Tracks", url: "https://digitracks.net/" }
+      }] : []),
       ...(route.template === "home" ? [{
         "@context": "https://schema.org",
         "@type": "Organization",
@@ -91,7 +124,8 @@ const schema = route.indexable
         description: product.summary,
         url: canonical,
         applicationCategory: product.category,
-        operatingSystem: product.platforms.join(", ") || undefined
+        operatingSystem: product.platforms.join(", ") || undefined,
+        featureList: product.capabilities
       }] : [])
     ]
   : [];
@@ -130,6 +164,99 @@ const relatedProducts = product
       .slice(0, 4)
   : [];
 const nestedProducts = product ? products.filter((item) => item.parentId === product.id) : [];
+const productHash = product ? [...product.id].reduce((hash, character) => (hash * 31 + character.charCodeAt(0)) >>> 0, 0) : 0;
+const productPlatforms = product?.platforms.join(", ") || "platforms confirmed at onboarding";
+const productLicence = product
+  ? product.licenseModel === "open-source"
+    ? "open source"
+    : product.licenseModel === "source-available"
+      ? "source available"
+      : "quoted for the agreed scope"
+  : "quoted for the agreed scope";
+const productCapabilityFirst = product?.capabilities[0] ?? "the primary workflow";
+const productCapabilitySecond = product?.capabilities[1] ?? "the exception path";
+const productCapabilityLast = product?.capabilities.at(-1) ?? "the surrounding controls";
+const productEvaluationLeads = product
+  ? [
+      `The first question for ${product.name} is not how many features it lists, but whether ${productCapabilityFirst.toLowerCase()} survives the exceptions in a real ${product.audience.toLowerCase()} week. Put ${productCapabilitySecond.toLowerCase()} and ${productCapabilityLast.toLowerCase()} on the table, then ask what the product does when a record is incomplete or the approval path changes.`,
+      `A useful ${product.name} trial starts with ${productCapabilityFirst.toLowerCase()}, not a tour. Give the team a live ${product.audience.toLowerCase()} case with a disputed record, a late approval and one exception, then check whether ${productCapabilitySecond.toLowerCase()} holds up.`,
+      `Test ${product.name} where the work is least tidy: ${productCapabilityFirst.toLowerCase()} with a missing field, ${productCapabilitySecond.toLowerCase()} after a reversal, and a handover that crosses teams. The answer should separate what is native, what is configured and what sits outside the product.`,
+      `${product.audience} teams should judge ${product.name} on ${productCapabilityFirst.toLowerCase()} and ${productCapabilitySecond.toLowerCase()}, not on the breadth of the list. Run one case end to end, including the correction and the report someone rebuilds by hand, then compare the result with the licence terms.`
+    ]
+  : [];
+const productEvaluationChecks = product
+  ? [
+      `Ask for the deployment model (${product.deployment}), the supported platforms (${productPlatforms}) and the licence boundary in writing. A pilot that ignores those three will not tell you whether ${product.name} can be operated.`,
+      `Before a pilot, confirm ${product.deployment}, ${productPlatforms} and a ${productLicence} licence in writing. Then test one exception path, because that is where the product's real operating cost appears.`,
+      `The commercial test is separate from the demo: record the deployment (${product.deployment}), the platforms (${productPlatforms}) and the licence position (${productLicence}). If any of those is still open, the pilot is not ready to start.`,
+      `Put the deployment (${product.deployment}) and platform scope (${productPlatforms}) in the pilot note before anyone signs. Add the ${productLicence} licence position and the support route, then test the workflow that currently causes the most manual rework.`
+    ]
+  : [];
+const productEvaluationLead = product ? productEvaluationLeads[productHash % productEvaluationLeads.length] : "";
+const productEvaluationCheck = product ? productEvaluationChecks[productHash % productEvaluationChecks.length] : "";
+const productCapabilityIntro = product
+  ? `The ${product.capabilities.length} capabilities recorded for ${product.name} are the scope to verify. They describe what the product covers, not a claim that every item is switched on in every deployment.`
+  : "";
+const productCtaCopy = product
+  ? [
+      `Bring one ${product.audience.toLowerCase()} workflow to the ${product.name} walkthrough. We will follow it through the product, name the deployment constraints and confirm what a pilot would cover.`,
+      `Show us the ${product.name} workflow that creates the most manual work. The walkthrough will cover the exceptions, the deployment model and the licence boundary, not just the happy path.`,
+      `Use the walkthrough to test ${product.name} against your own process. Bring the current tool, the data that has to move and the approval that has to survive the change.`,
+      `Walk ${product.name} through a real ${product.audience.toLowerCase()} case. We will confirm the deployment, the platforms and the first milestone, then say plainly where the product stops.`
+    ][productHash % 4]
+  : "";
+const productContextNotes: Record<string, { title: string; body: string[] }> = {
+  mindone: {
+    title: "Where the Basic edition stops.",
+    body: [
+      "Basic is the entry edition, and its boundary is deliberate. Practice runs in memory: a candidate works through résumé-grounded questions, speaks or types an answer, reads the answer-specific coaching and leaves with a debrief and a drill sheet. There is no durable profile, saved history or progress tracking in this edition.",
+      "Access is request-only while released quotas and entitlement rules are confirmed, so the page describes the documented workflow rather than a general-availability promise. The useful evaluation is whether the coaching changes the next answer: test one competency question, review the rewrite, then run the drill again."
+    ]
+  },
+  "mindone-pro": {
+    title: "What Complete adds, and what it does not.",
+    body: [
+      "Complete adds the durable layer: local profiles, saved sessions, résumé and job-description comparison, learning goals, progress tracking, role-development maps, opportunity research, app lock and diagnostics. The edition is still request-only and still pre-launch.",
+      "Durable local history does not establish billing, released entitlement, unmetered hosted AI or a launch date. Evaluate it by returning to a saved session a week later: the history, goals and comparison should make the next practice block more specific, not merely longer."
+    ]
+  },
+  orbitra: {
+    title: "The service desk record, end to end.",
+    body: [
+      "Orbitra owns the service desk record from intake to closure. A ticket can arrive through a support channel, inherit an SLA and routing rule, move through incident resolution and end as a knowledge-base article or a self-service answer.",
+      "The module is self-hosted on infrastructure you control, so the operating question is not only whether the queue works but who administers the routing rules, the escalation path and the SLA calendar when the team changes. Test it with a priority dispute and a reopened incident, then inspect the resolution history."
+    ]
+  },
+  nexora: {
+    title: "The foundation the other modules depend on.",
+    body: [
+      "Nexora is the foundation layer: identity, roles, organisational entities, versioned configuration and audit logging. The other Unify modules depend on those records, so an evaluation should start with the permission model and the audit trail rather than the dashboard.",
+      "Confirm who can change a role, how an organisational move is recorded and what an administrator can see after a configuration rollback. A clean audit log is the point of the module, not a reporting extra. Test one permission change and one rollback before judging the rest of the suite."
+    ]
+  },
+  tenderguard: {
+    title: "An evaluation workspace, not a tender portal.",
+    body: [
+      "TenderGuard checks mandatory requirements against cited clauses, tests commercial arithmetic, scores responsiveness against predeclared criteria and packages the result as a sealed SHA-256 evaluation pack. It does not publish the tender or replace the buyer's approval process.",
+      "The useful test is a tender with one ambiguous mandatory requirement and one arithmetic discrepancy. The review should show the clause, the calculation and the reviewer's disposition, not just a red flag. Run that case before comparing the module with a generic bid-management suite."
+    ]
+  },
+  contractleak: {
+    title: "Verification over the payment record.",
+    body: [
+      "ContractLeak starts from the EPC contract and compares what is being paid with what was bought. Six rule families cover variations, milestone acceptance, retention and guarantees, insurance and rate cards, advance recovery, and the session identity attached to every disposition.",
+      "It is a verification layer, not a payment system. Test it with a variation approved verbally and a milestone certified late, then check whether the audit trail explains both. The result should point to the contract clause and the payment evidence, not merely flag a mismatch."
+    ]
+  },
+  procureleak: {
+    title: "From invoice back to the purchase record.",
+    body: [
+      "ProcureLeak begins with the invoice and works back through the purchase order, receipt and contract price. Duplicate and near-duplicate invoices, price variances, quantity overbilling and overpayment candidates are surfaced with the evidence that produced them, and each disposition is written to an append-only trail.",
+      "The module is self-hosted and does not replace the finance system. Test it with a partial delivery and a bank-detail change, because those are the cases where a simple duplicate check stops being enough. The reviewer should be able to see which document supported the disposition."
+    ]
+  }
+};
+const productContextNote = product ? productContextNotes[product.id] : undefined;
 const compactProductTitle = product ? !product.name.includes(" ") && product.name.length > 12 : false;
 const productTitleMarkup = product ? product.name.replace(/([a-z])([A-Z])/g, "$1<wbr>$2") : "";
 const solutions = solutionRegistry;
@@ -143,7 +270,6 @@ const isProcurementEcosystem = route.template === "procurement-ecosystem";
 const isServices = route.template === "services";
 const isProductIndex = route.template === "product-index";
 const isSolutionIndex = route.template === "solution-index" || route.template === "industry-index";
-const isIndustryRedirect = route.path === "/industries/";
 const isHub = route.template === "capability-hub";
 const marketingPaths = ["/about/", "/engineering/", "/faq/", "/trust/", "/pricing/", "/offline-first-software/"];
 const isMarketingPage = route.template === "marketing" && marketingPaths.includes(route.path);
@@ -195,7 +321,6 @@ const pageStyles = [
   socialImage={route.socialImage}
   structuredData={structuredData}
   pageStyles={pageStyles}
-  redirectTo={isIndustryRedirect ? "/solutions/#industry-paths" : undefined}
   requestHref={contactHref}
   requestLabel={requestLabel}
   bodyClass={`page-${route.template}${isFlagshipPage ? " page-flagship-product" : ""}${isVedikEcosystem ? " page-vedik-ecosystem" : ""}`}
@@ -256,17 +381,32 @@ const pageStyles = [
         </div>
       </section>
       <section class="section section--ruled" aria-labelledby="capabilities-title">
-        <div class="shell"><div class="section-head"><div><p class="t-label">Capabilities</p><h2 id="capabilities-title">{product.capabilities.length} capabilities in scope.</h2></div><p>Every capability below is part of the licensed product, confirmed against your deployment.</p></div>
+        <div class="shell"><div class="section-head"><div><p class="t-label">Capabilities</p><h2 id="capabilities-title">{product.capabilities.length} capabilities in scope.</h2></div><p>{productCapabilityIntro}</p></div>
           {product.capabilities.length ? <ul class="index-list index-list--simple">{product.capabilities.map((capability) => <li><strong>{capability}</strong></li>)}</ul> : <p>Capability details are confirmed during onboarding.</p>}
         </div>
       </section>
+      <section class="section section--ruled" aria-labelledby="evaluation-title">
+        <div class="shell">
+          <div class="section-head">
+            <div><p class="t-label">Evaluation brief</p><h2 id="evaluation-title">What to establish before you commit.</h2></div>
+            <p>{product.category} record / {product.audience}</p>
+          </div>
+          <div class="prose" style="max-width: 78ch;">
+            <p>{productEvaluationLead}</p>
+            <p>{productEvaluationCheck}</p>
+            {product.evidenceNote && <p><strong>Evidence boundary.</strong> {product.evidenceNote}</p>}
+            <p>The recorded scope covers {product.capabilities.length} capabilities: {product.capabilities.join("; ")}.</p>
+          </div>
+        </div>
+      </section>
+      {productContextNote && <section class="section section--ruled" aria-labelledby="product-context-title"><div class="shell prose"><p class="t-label">Operating note</p><h2 id="product-context-title">{productContextNote.title}</h2>{productContextNote.body.map((paragraph) => <p>{paragraph}</p>)}</div></section>}
       {relatedProducts.length > 0 && <section class="section section--ruled" aria-labelledby="related-title"><div class="shell"><div class="section-head"><div><p class="t-label">Related</p><h2 id="related-title">Compare nearby tools.</h2></div></div><ul class="index-list">{relatedProducts.map((item) => <li><a href={`${item.route}/`}><strong>{item.name}</strong><span>{item.summary}</span><small>View</small></a></li>)}</ul></div></section>}
       <section class="product-cta on-night" aria-labelledby="product-cta-title">
         <div class="shell product-cta__inner">
           <div>
             <p class="t-label">Next step</p>
             <h2 id="product-cta-title">See {product.name} on your workflow.</h2>
-            <p>Book a demo or a scoping call. We walk the product through your own process, deployment constraints and integration questions, then confirm licensing.</p>
+            <p>{productCtaCopy}</p>
           </div>
           <div class="button-row">
             <Button href={contactHref} ctaId={productSupportsDemo ? "request-product-demo" : "request-product-interest"}>{productSupportsDemo ? "Book a demo" : "Talk to the product team"}</Button>
@@ -277,15 +417,6 @@ const pageStyles = [
     </>
   ) : isProductIndex ? (
     <ProductCatalogue products={publicProducts} demoEligibleProductIds={demoEligibleProductIds} contactHref={contactHref} client:visible />
-  ) : isIndustryRedirect ? (
-    <section class="section" style="padding-block: clamp(4rem, 8vw, 7rem);">
-      <div class="shell" style="display:grid; gap:1.1rem; justify-items:start; max-width:54rem;">
-        <p class="t-label">Industry paths</p>
-        <h1 id="page-title" style="margin:0; font-family:var(--font-display); font-size:clamp(2.2rem,4.5vw,3.6rem); letter-spacing:-0.04em; line-height:1;">Industry paths now live inside Solutions.</h1>
-        <p style="margin:0; max-width:52ch; color:var(--ink-muted); line-height:1.65;">The sector paths joined the capability families on one hub. You are being redirected there now.</p>
-        <a class="button button--primary" href="/solutions/#industry-paths">Open the solutions hub</a>
-      </div>
-    </section>
   ) : isSolutionIndex ? (
     <SolutionsIndex route={route} solutions={solutions} products={publicProducts} variant={route.template === "industry-index" ? "industries" : "solutions"} />
   ) : isHub && hub ? (
@@ -309,6 +440,16 @@ const pageStyles = [
             <li><span>03</span><div><strong>Migration</strong><p>Move records and history across without losing the audit trail.</p></div></li>
             <li><span>04</span><div><strong>Support</strong><p>An issue in production, with a named route to the team.</p></div></li>
           </ul>
+        </div>
+      </section>
+      <section class="section section--ruled contact-process" aria-labelledby="contact-process-title">
+        <div class="shell prose">
+          <p class="t-label">What happens next</p>
+          <h2 id="contact-process-title">A person reads it, then routes it.</h2>
+          <p>Every enquiry is read by a person in the product team that owns the answer. We do not use an auto-responder to pretend a conversation has started, and we do not add your address to a marketing list.</p>
+          <p>If the question is about a specific product, include the workflow, the current tool and the deployment constraint that matters. That is enough for us to identify the right owner and reply with a useful next step.</p>
+          <p>For a migration, tell us what has to move and what must remain auditable. For support, name the affected route and the last change you made. For procurement, send the security questionnaire or the deadline you are working to.</p>
+          <p>We reply by email with the product fit, the questions still worth answering and a proposed next step. If we are not the right fit, we will say so rather than keep the thread open.</p>
         </div>
       </section>
       <section class="section contact-section" aria-labelledby="enquiry-title"><div class="shell contact-layout"><div class="prose"><p class="t-label">Before you enquire</p><h2 id="enquiry-title">A few details make the first reply better.</h2><p>Include the workflow, current tools, deployment constraints and who needs to be involved. A name, a work email and the product you are considering are enough to start.</p><p>We reply by email with the product fit, the deployment questions worth answering and a proposed next step. Your details are used for that conversation only.</p></div><div class="panel panel__body"><LeadForm products={leadProductOptions} client:load /></div></div></section>

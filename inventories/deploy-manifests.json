@@ -1,7 +1,7 @@
 {
   "format": "cloudflare-pages-redirects-v1",
-  "generatedAt": "2026-11-27T17:23:01.195Z",
-  "ruleCount": 893,
+  "generatedAt": "2026-12-02T19:25:17.349Z",
+  "ruleCount": 852,
   "origins": [
     {
       "id": "portal",
@@ -13,18 +13,6 @@
           "origin": "portal",
           "from": "/about",
           "to": "https://digitracks.net/about/",
-          "permanent": true
-        },
-        {
-          "origin": "portal",
-          "from": "/api/lead",
-          "to": "https://digitracks.net/api/lead/",
-          "permanent": true
-        },
-        {
-          "origin": "portal",
-          "from": "/api/send-email",
-          "to": "https://digitracks.net/api/send-email/",
           "permanent": true
         },
         {
@@ -323,20 +311,14 @@
         },
         {
           "origin": "portal",
-          "from": "/robots.txt",
-          "to": "https://digitracks.net/robots.txt/",
+          "from": "/resources",
+          "to": "https://digitracks.net/resources/",
           "permanent": true
         },
         {
           "origin": "portal",
           "from": "/services",
           "to": "https://digitracks.net/services/",
-          "permanent": true
-        },
-        {
-          "origin": "portal",
-          "from": "/sitemap.xml",
-          "to": "https://digitracks.net/sitemap.xml/",
           "permanent": true
         },
         {
@@ -392,6 +374,24 @@
           "from": "/trust",
           "to": "https://digitracks.net/trust/",
           "permanent": true
+        },
+        {
+          "origin": "portal",
+          "from": "/favicon.ico/",
+          "to": "https://digitracks.net/favicon.ico",
+          "permanent": true
+        },
+        {
+          "origin": "portal",
+          "from": "/sitemap.xml/",
+          "to": "https://digitracks.net/sitemap.xml",
+          "permanent": true
+        },
+        {
+          "origin": "portal",
+          "from": "/robots.txt/",
+          "to": "https://digitracks.net/robots.txt",
+          "permanent": true
         }
       ]
     },
@@ -421,26 +421,44 @@
         },
         {
           "origin": "learn",
+          "from": "/privacy",
+          "to": "https://learn.digitracks.net/privacy/",
+          "permanent": true
+        },
+        {
+          "origin": "learn",
           "from": "/procuresherpa",
           "to": "https://learn.digitracks.net/procuresherpa/",
           "permanent": true
         },
         {
           "origin": "learn",
-          "from": "/robots.txt",
-          "to": "https://learn.digitracks.net/robots.txt/",
-          "permanent": true
-        },
-        {
-          "origin": "learn",
-          "from": "/sitemap.xml",
-          "to": "https://learn.digitracks.net/sitemap.xml/",
-          "permanent": true
-        },
-        {
-          "origin": "learn",
           "from": "/sourcecraft",
           "to": "https://learn.digitracks.net/sourcecraft/",
+          "permanent": true
+        },
+        {
+          "origin": "learn",
+          "from": "/terms",
+          "to": "https://learn.digitracks.net/terms/",
+          "permanent": true
+        },
+        {
+          "origin": "learn",
+          "from": "/favicon.ico/",
+          "to": "https://learn.digitracks.net/favicon.ico",
+          "permanent": true
+        },
+        {
+          "origin": "learn",
+          "from": "/sitemap.xml/",
+          "to": "https://learn.digitracks.net/sitemap.xml",
+          "permanent": true
+        },
+        {
+          "origin": "learn",
+          "from": "/robots.txt/",
+          "to": "https://learn.digitracks.net/robots.txt",
           "permanent": true
         }
       ]
@@ -471,12 +489,6 @@
         },
         {
           "origin": "sourcecraft",
-          "from": "/data/library.json",
-          "to": "https://sourcecraft.digitracks.net/data/library.json/",
-          "permanent": true
-        },
-        {
-          "origin": "sourcecraft",
           "from": "/explore",
           "to": "https://sourcecraft.digitracks.net/explore/",
           "permanent": true
@@ -491,18 +503,6 @@
           "origin": "sourcecraft",
           "from": "/learn",
           "to": "https://sourcecraft.digitracks.net/learn/",
-          "permanent": true
-        },
-        {
-          "origin": "sourcecraft",
-          "from": "/library.json",
-          "to": "https://sourcecraft.digitracks.net/library.json/",
-          "permanent": true
-        },
-        {
-          "origin": "sourcecraft",
-          "from": "/manifest.webmanifest",
-          "to": "https://sourcecraft.digitracks.net/manifest.webmanifest/",
           "permanent": true
         },
         {
@@ -573,26 +573,8 @@
         },
         {
           "origin": "sourcecraft",
-          "from": "/robots.txt",
-          "to": "https://sourcecraft.digitracks.net/robots.txt/",
-          "permanent": true
-        },
-        {
-          "origin": "sourcecraft",
-          "from": "/sitemap.xml",
-          "to": "https://sourcecraft.digitracks.net/sitemap.xml/",
-          "permanent": true
-        },
-        {
-          "origin": "sourcecraft",
           "from": "/sources",
           "to": "https://sourcecraft.digitracks.net/sources/",
-          "permanent": true
-        },
-        {
-          "origin": "sourcecraft",
-          "from": "/sw.js",
-          "to": "https://sourcecraft.digitracks.net/sw.js/",
           "permanent": true
         },
         {
@@ -1326,6 +1308,24 @@
           "from": "/terms/zopa",
           "to": "https://sourcecraft.digitracks.net/terms/zopa/",
           "permanent": true
+        },
+        {
+          "origin": "sourcecraft",
+          "from": "/favicon.ico/",
+          "to": "https://sourcecraft.digitracks.net/favicon.ico",
+          "permanent": true
+        },
+        {
+          "origin": "sourcecraft",
+          "from": "/sitemap.xml/",
+          "to": "https://sourcecraft.digitracks.net/sitemap.xml",
+          "permanent": true
+        },
+        {
+          "origin": "sourcecraft",
+          "from": "/robots.txt/",
+          "to": "https://sourcecraft.digitracks.net/robots.txt",
+          "permanent": true
         }
       ]
     },
@@ -1337,14 +1337,20 @@
       "rules": [
         {
           "origin": "procuresherpa",
-          "from": "/robots.txt/",
-          "to": "https://procuresherpa.digitracks.net/robots.txt",
+          "from": "/favicon.ico/",
+          "to": "https://procuresherpa.digitracks.net/favicon.ico",
           "permanent": true
         },
         {
           "origin": "procuresherpa",
           "from": "/sitemap.xml/",
           "to": "https://procuresherpa.digitracks.net/sitemap.xml",
+          "permanent": true
+        },
+        {
+          "origin": "procuresherpa",
+          "from": "/robots.txt/",
+          "to": "https://procuresherpa.digitracks.net/robots.txt",
           "permanent": true
         }
       ]
@@ -1359,18 +1365,6 @@
           "origin": "learnpmo",
           "from": "/",
           "to": "https://learnpmo.digitracks.net/dashboard/",
-          "permanent": true
-        },
-        {
-          "origin": "learnpmo",
-          "from": "/account",
-          "to": "https://learnpmo.digitracks.net/account/",
-          "permanent": true
-        },
-        {
-          "origin": "learnpmo",
-          "from": "/api",
-          "to": "https://learnpmo.digitracks.net/api/",
           "permanent": true
         },
         {
@@ -1417,12 +1411,6 @@
         },
         {
           "origin": "learnpmo",
-          "from": "/definitely-not-a-real-route-audit",
-          "to": "https://learnpmo.digitracks.net/definitely-not-a-real-route-audit/",
-          "permanent": true
-        },
-        {
-          "origin": "learnpmo",
           "from": "/dependencies",
           "to": "https://learnpmo.digitracks.net/dependencies/",
           "permanent": true
@@ -1437,12 +1425,6 @@
           "origin": "learnpmo",
           "from": "/exams",
           "to": "https://learnpmo.digitracks.net/exams/",
-          "permanent": true
-        },
-        {
-          "origin": "learnpmo",
-          "from": "/favicon.ico",
-          "to": "https://learnpmo.digitracks.net/favicon.ico/",
           "permanent": true
         },
         {
@@ -1473,12 +1455,6 @@
           "origin": "learnpmo",
           "from": "/lessons-learned",
           "to": "https://learnpmo.digitracks.net/lessons-learned/",
-          "permanent": true
-        },
-        {
-          "origin": "learnpmo",
-          "from": "/manifest.webmanifest",
-          "to": "https://learnpmo.digitracks.net/manifest.webmanifest/",
           "permanent": true
         },
         {
@@ -1531,12 +1507,6 @@
         },
         {
           "origin": "learnpmo",
-          "from": "/robots.txt",
-          "to": "https://learnpmo.digitracks.net/robots.txt/",
-          "permanent": true
-        },
-        {
-          "origin": "learnpmo",
           "from": "/scope",
           "to": "https://learnpmo.digitracks.net/scope/",
           "permanent": true
@@ -1545,24 +1515,6 @@
           "origin": "learnpmo",
           "from": "/search",
           "to": "https://learnpmo.digitracks.net/search/",
-          "permanent": true
-        },
-        {
-          "origin": "learnpmo",
-          "from": "/settings",
-          "to": "https://learnpmo.digitracks.net/settings/",
-          "permanent": true
-        },
-        {
-          "origin": "learnpmo",
-          "from": "/site.webmanifest",
-          "to": "https://learnpmo.digitracks.net/site.webmanifest/",
-          "permanent": true
-        },
-        {
-          "origin": "learnpmo",
-          "from": "/sitemap.xml",
-          "to": "https://learnpmo.digitracks.net/sitemap.xml/",
           "permanent": true
         },
         {
@@ -1582,6 +1534,24 @@
           "from": "/timesheets",
           "to": "https://learnpmo.digitracks.net/timesheets/",
           "permanent": true
+        },
+        {
+          "origin": "learnpmo",
+          "from": "/favicon.ico/",
+          "to": "https://learnpmo.digitracks.net/favicon.ico",
+          "permanent": true
+        },
+        {
+          "origin": "learnpmo",
+          "from": "/sitemap.xml/",
+          "to": "https://learnpmo.digitracks.net/sitemap.xml",
+          "permanent": true
+        },
+        {
+          "origin": "learnpmo",
+          "from": "/robots.txt/",
+          "to": "https://learnpmo.digitracks.net/robots.txt",
+          "permanent": true
         }
       ]
     },
@@ -1591,24 +1561,6 @@
       "trailingSlash": true,
       "file": "apps/hcmfusion/public/_redirects",
       "rules": [
-        {
-          "origin": "hcmfusion",
-          "from": "/admin",
-          "to": "https://hcmfusion.digitracks.net/admin/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/analytics",
-          "to": "https://hcmfusion.digitracks.net/analytics/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/api",
-          "to": "https://hcmfusion.digitracks.net/api/",
-          "permanent": true
-        },
         {
           "origin": "hcmfusion",
           "from": "/certifications",
@@ -2063,12 +2015,6 @@
           "origin": "hcmfusion",
           "from": "/concepts/payroll-tru",
           "to": "https://hcmfusion.digitracks.net/concepts/payroll-tru/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/evidence",
-          "to": "https://hcmfusion.digitracks.net/evidence/",
           "permanent": true
         },
         {
@@ -4299,168 +4245,6 @@
         },
         {
           "origin": "hcmfusion",
-          "from": "/export/module/absence.html",
-          "to": "https://hcmfusion.digitracks.net/export/module/absence.html/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/absence.md",
-          "to": "https://hcmfusion.digitracks.net/export/module/absence.md/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/absence.txt",
-          "to": "https://hcmfusion.digitracks.net/export/module/absence.txt/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/compensation.html",
-          "to": "https://hcmfusion.digitracks.net/export/module/compensation.html/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/compensation.md",
-          "to": "https://hcmfusion.digitracks.net/export/module/compensation.md/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/compensation.txt",
-          "to": "https://hcmfusion.digitracks.net/export/module/compensation.txt/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/core-hr.html",
-          "to": "https://hcmfusion.digitracks.net/export/module/core-hr.html/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/core-hr.md",
-          "to": "https://hcmfusion.digitracks.net/export/module/core-hr.md/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/core-hr.txt",
-          "to": "https://hcmfusion.digitracks.net/export/module/core-hr.txt/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/learning.html",
-          "to": "https://hcmfusion.digitracks.net/export/module/learning.html/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/learning.md",
-          "to": "https://hcmfusion.digitracks.net/export/module/learning.md/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/learning.txt",
-          "to": "https://hcmfusion.digitracks.net/export/module/learning.txt/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/otl.html",
-          "to": "https://hcmfusion.digitracks.net/export/module/otl.html/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/otl.md",
-          "to": "https://hcmfusion.digitracks.net/export/module/otl.md/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/otl.txt",
-          "to": "https://hcmfusion.digitracks.net/export/module/otl.txt/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/payroll.html",
-          "to": "https://hcmfusion.digitracks.net/export/module/payroll.html/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/payroll.md",
-          "to": "https://hcmfusion.digitracks.net/export/module/payroll.md/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/payroll.txt",
-          "to": "https://hcmfusion.digitracks.net/export/module/payroll.txt/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/recruiting.html",
-          "to": "https://hcmfusion.digitracks.net/export/module/recruiting.html/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/recruiting.md",
-          "to": "https://hcmfusion.digitracks.net/export/module/recruiting.md/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/recruiting.txt",
-          "to": "https://hcmfusion.digitracks.net/export/module/recruiting.txt/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/talent.html",
-          "to": "https://hcmfusion.digitracks.net/export/module/talent.html/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/talent.md",
-          "to": "https://hcmfusion.digitracks.net/export/module/talent.md/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/talent.txt",
-          "to": "https://hcmfusion.digitracks.net/export/module/talent.txt/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/workforce-monitoring.html",
-          "to": "https://hcmfusion.digitracks.net/export/module/workforce-monitoring.html/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/workforce-monitoring.md",
-          "to": "https://hcmfusion.digitracks.net/export/module/workforce-monitoring.md/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/export/module/workforce-monitoring.txt",
-          "to": "https://hcmfusion.digitracks.net/export/module/workforce-monitoring.txt/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
           "from": "/glossary",
           "to": "https://hcmfusion.digitracks.net/glossary/",
           "permanent": true
@@ -5001,18 +4785,6 @@
         },
         {
           "origin": "hcmfusion",
-          "from": "/learn/recall",
-          "to": "https://hcmfusion.digitracks.net/learn/recall/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/learn/saved",
-          "to": "https://hcmfusion.digitracks.net/learn/saved/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
           "from": "/learn/sops/create-career-site",
           "to": "https://hcmfusion.digitracks.net/learn/sops/create-career-site/",
           "permanent": true
@@ -5027,18 +4799,6 @@
           "origin": "hcmfusion",
           "from": "/learn/sops/diagnose-missing-time-in-consumer",
           "to": "https://hcmfusion.digitracks.net/learn/sops/diagnose-missing-time-in-consumer/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/learn/tutor",
-          "to": "https://hcmfusion.digitracks.net/learn/tutor/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/login",
-          "to": "https://hcmfusion.digitracks.net/login/",
           "permanent": true
         },
         {
@@ -5361,32 +5121,8 @@
         },
         {
           "origin": "hcmfusion",
-          "from": "/profile",
-          "to": "https://hcmfusion.digitracks.net/profile/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/progress",
-          "to": "https://hcmfusion.digitracks.net/progress/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
           "from": "/resources",
           "to": "https://hcmfusion.digitracks.net/resources/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/robots.txt",
-          "to": "https://hcmfusion.digitracks.net/robots.txt/",
-          "permanent": true
-        },
-        {
-          "origin": "hcmfusion",
-          "from": "/sitemap.xml",
-          "to": "https://hcmfusion.digitracks.net/sitemap.xml/",
           "permanent": true
         },
         {
@@ -5405,6 +5141,24 @@
           "origin": "hcmfusion",
           "from": "/sources/releases",
           "to": "https://hcmfusion.digitracks.net/sources/releases/",
+          "permanent": true
+        },
+        {
+          "origin": "hcmfusion",
+          "from": "/favicon.ico/",
+          "to": "https://hcmfusion.digitracks.net/favicon.ico",
+          "permanent": true
+        },
+        {
+          "origin": "hcmfusion",
+          "from": "/sitemap.xml/",
+          "to": "https://hcmfusion.digitracks.net/sitemap.xml",
+          "permanent": true
+        },
+        {
+          "origin": "hcmfusion",
+          "from": "/robots.txt/",
+          "to": "https://hcmfusion.digitracks.net/robots.txt",
           "permanent": true
         }
       ]

@@ -481,7 +481,10 @@ export default function EcosystemSculpture({ products, className }: EcosystemScu
 
     const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
     const pointerQuery = window.matchMedia("(hover: hover) and (pointer: fine)");
-    if (motionQuery.matches || !pointerQuery.matches) return;
+    if (motionQuery.matches || !pointerQuery.matches) {
+      setState("fallback");
+      return;
+    }
 
     const canRender = () => !disposed && !failed && pageVisible && intersecting && canvasVisible;
 

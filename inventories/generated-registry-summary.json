@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27",
+  "generatedAt": "2026-11-30",
   "referenceSourceSha256": "e2434c5316cb83039dce1b3c48f1bebac916e66729c00aee2021c26665dc7b2b",
   "catalogueEntries": 37,
   "sourceProducts": 27,
@@ -7,8 +7,8 @@
   "requestOnlyRoutes": 10,
   "prelaunchRoutes": 2,
   "nestedProducts": 20,
-  "routes": 2330,
+  "routes": 2318,
   "baselineSitemapRoutes": 384,
-  "indexableRoutes": 86,
-  "governedContent": 1246
+  "indexableRoutes": 90,
+  "governedContent": 1247
 }

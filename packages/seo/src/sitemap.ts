@@ -6,7 +6,7 @@ function escapeXml(value: string): string {
 
 export function buildSitemapXml(routes: readonly RouteRecord[], origin: OriginConfig, lastmod: Readonly<Record<string, string>> = {}): string {
   const urls = routes
-    .filter((route) => route.origin === origin.id && route.indexable)
+    .filter((route) => route.origin === origin.id && route.indexable && !route.redirectTo)
     .map((route) => {
       const date = lastmod[route.id];
       const lastmodLine = date ? `    <lastmod>${escapeXml(date)}</lastmod>\n` : "";
@@ -14,11 +14,6 @@ export function buildSitemapXml(routes: readonly RouteRecord[], origin: OriginCo
     });
 
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`;
-}
-
-export function buildSitemapIndexXml(origins: readonly OriginConfig[]): string {
-  const entries = origins.map((origin) => `  <sitemap>\n    <loc>${escapeXml(`${origin.origin}/sitemap.xml`)}</loc>\n  </sitemap>`);
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.join("\n")}\n</sitemapindex>\n`;
 }
 
 export function buildRobotsTxt(origin: OriginConfig): string {

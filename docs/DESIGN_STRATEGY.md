@@ -166,7 +166,7 @@ The orbit uses one animation-frame loop, caps pixel ratio at 1.5, pauses when hi
 
 Social cards are original 1200×630 compositions using owner-supplied lockups, local fonts, verified labels and origin-specific geometric motifs. They are deterministic, generated locally and recorded with source/output hashes plus generator and route-registry hashes.
 
-The current social-card inventory records 86 cards, 42 source assets and two font records: 130 governed asset records. This is separate from the 1,246 governed content records in the generated registry summary.
+The current social-card inventory records 836 cards, 42 source assets and two font records: 880 governed asset records. This is separate from the 1,247 governed content records in the generated registry summary.
 
 SourceCraft and LearnPMO install manifests use origin-specific theme/background colors and approved icons. Only SourceCraft registers a service worker, with an origin-bound cache namespace. No manifest or service worker is shared across origins.
 

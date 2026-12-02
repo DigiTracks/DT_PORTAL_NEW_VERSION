@@ -153,9 +153,19 @@ export async function decodeLazyImages(page, { timeoutMs = 3_000 } = {}) {
     const failures = [];
     for (const image of images) {
       const src = image.currentSrc || image.src;
+      const previousLoading = image.loading;
       let timeoutId;
       try {
+        image.loading = "eager";
         image.scrollIntoView({ block: "center" });
+        if (!image.complete) {
+          await new Promise((resolve) => {
+            const finish = () => resolve(undefined);
+            image.addEventListener("load", finish, { once: true });
+            image.addEventListener("error", finish, { once: true });
+            setTimeout(finish, decodeTimeoutMs);
+          });
+        }
         const outcome = await Promise.race([
           image.decode().then(() => "decoded").catch((error) => ({ type: "decode-error", error: String(error) })),
           new Promise((resolve) => {
@@ -167,6 +177,7 @@ export async function decodeLazyImages(page, { timeoutMs = 3_000 } = {}) {
         failures.push({ type: "decode-error", src, error: String(error) });
       } finally {
         clearTimeout(timeoutId);
+        image.loading = previousLoading;
       }
     }
     window.scrollTo(0, 0);
@@ -238,7 +249,11 @@ async function main() {
   const chromePath = ["/usr/bin/google-chrome", "/usr/bin/chromium", "/usr/bin/chromium-browser"].find((candidate) => fs.existsSync(candidate));
   if (!chromePath) throw new Error("A system Chromium executable is required");
   const routes = routeRegistry.filter((route) => route.indexable);
-  if (routes.length !== 86) throw new Error(`Expected 86 indexable routes, found ${routes.length}`);
+  // Approved authored index set: 62 portal (including /resources/ and /trust/), 8 learn
+  // (including hand-authored /privacy/ and /terms/), 5 SourceCraft public index pages,
+  // 1 ProcureSherpa, 12 LearnPMO and 2 HCM Fusion. SourceCraft /compare/ and /dashboard/
+  // are app workspaces and must remain noindex.
+  if (routes.length !== 90) throw new Error(`Expected 90 indexable routes, found ${routes.length}`);
   const servers = await Promise.all(Object.keys(ports).map(startServer));
   const browser = await chromium.launch({ executablePath: chromePath, headless: true, args: ["--no-sandbox", "--disable-dev-shm-usage"] });
   const page = await browser.newPage();

@@ -1,7 +1,6 @@
 ---
 import type { RouteRecord } from "@digitracks/seo";
 import Button from "./Button.astro";
-import SourceCraftExplorer from "./SourceCraftExplorer.tsx";
 
 interface Props {
   routes: readonly RouteRecord[];
@@ -19,7 +18,7 @@ const featuredTerms = [
   return route ? [route] : [];
 });
 const requestHref = "https://digitracks.net/contact/?intent=consultation&origin=sourcecraft";
-const indexRecords = routes.map(({ path, title, description, contentStatus }) => ({ path, title, description, contentStatus }));
+const approvedCount = terms.filter((route) => route.contentStatus === "approved").length;
 ---
 
 <section class="source-hero" aria-labelledby="source-title">
@@ -29,7 +28,7 @@ const indexRecords = routes.map(({ path, title, description, contentStatus }) =>
       <h1 id="source-title">Name the work.<br><em>Sharpen the decision.</em></h1>
       <p class="source-hero__lede">Search the public procurement index, keep a local reading list and see exactly which material is approved for publication.</p>
       <div class="button-row">
-        <Button href="#source-index" ctaId="search-sourcecraft">Search the index</Button>
+        <Button href="/explore/" ctaId="search-sourcecraft">Search the index</Button>
         <Button href="/about/" variant="secondary">Read the licensing boundary</Button>
       </div>
     </div>
@@ -56,10 +55,19 @@ const indexRecords = routes.map(({ path, title, description, contentStatus }) =>
 <section class="section source-index" id="source-index" aria-labelledby="source-index-title">
   <div class="shell">
     <div class="section-head">
-      <div><p class="t-label">The working index</p><h2 id="source-index-title">Find a term. Keep the useful ones.</h2></div>
-      <p>The application code has a separate licence from the editorial material. This index exposes identifiers and review status, not unreviewed definitions.</p>
+      <div><p class="t-label">The working index</p><h2 id="source-index-title">Three ways into the reference.</h2></div>
+      <p>The application code has a separate licence from the editorial material. The index exposes identifiers and review status, not unreviewed definitions.</p>
     </div>
-    <SourceCraftExplorer routes={indexRecords} client:visible />
+    <ul class="index-list">
+      <li><a href="/explore/"><strong>Explore every term</strong><span>Search {String(terms.length)} procurement and contract identifiers, filter by review status and keep a local reading list.</span><small>Open the index</small></a></li>
+      <li><a href="/learn/"><strong>Check your recall</strong><span>Use knowledge checks and flashcards drawn only from records cleared for public study.</span><small>Start a knowledge check</small></a></li>
+      <li><a href="/sources/"><strong>Trace the source</strong><span>See provenance, rights position and editorial status before you rely on a definition.</span><small>Read the source register</small></a></li>
+    </ul>
+    <div class="prose" style="margin-top: clamp(2rem, 4vw, 3rem); max-width: 72ch;">
+      <h2>What this page is for</h2>
+      <p>SourceCraft is a working vocabulary for procurement, contracts and supplier decisions. It is not a dictionary that invents a definition when the evidence is missing. Each record starts with an identifier, a source position and a review status. {approvedCount === 0 ? `None of the ${terms.length} term identifiers currently carry approval for publication.` : `Only ${approvedCount} of the ${terms.length} term identifiers currently carry approval for publication.`} The rest remain visible as preserved routes with <code>noindex</code>.</p>
+      <p>Start with the decision in front of you: naming a contract term, comparing regional usage or checking a total-cost model. Open the identifier, read the status and follow the source note. If the status is pending or blocked, treat the page as a pointer to authorised material rather than as advice. The full search interface lives on the <a href="/explore/">explore page</a>, so this home page stays a short, stable entry point.</p>
+    </div>
   </div>
 </section>
 

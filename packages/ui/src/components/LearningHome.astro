@@ -19,7 +19,7 @@ const platforms = [
     mark: "PM",
     name: "LearnPMO",
     label: "Project delivery",
-    href: "https://learnpmo.digitracks.net/",
+    href: "https://learnpmo.digitracks.net/dashboard/",
     domain: "learnpmo.digitracks.net",
     icon: "/brand/platform-learnpmo.webp",
     lede: "Lessons, mock exams and industry practice for project, programme and portfolio delivery."
@@ -67,7 +67,7 @@ const requestHref = "https://digitracks.net/contact/?intent=consultation&origin=
       {platforms.map((platform, index) => (
         <a class={`learning-stage__card learning-stage__card--${index + 1}`} href={platform.path} data-live>
           <span class="learning-stage__index">{String(index + 1).padStart(2, "0")} / {platform.mark}</span>
-          <img src={platform.icon} alt="" width="44" height="44" loading="lazy" />
+          <img src={platform.icon} alt={`${platform.name} platform mark`} width="44" height="44" loading="lazy" />
           <strong>{platform.name}</strong>
           <small>{platform.label}</small>
           <span class="learning-stage__go">Open<span aria-hidden="true">↗</span></span>
@@ -79,6 +79,7 @@ const requestHref = "https://digitracks.net/contact/?intent=consultation&origin=
     <span>04 live platforms</span><span>Direct links</span><span>Opens the live site</span>
   </div>
 </section>
+<div class="shell learning-hero__note"><p>No account is needed to read this page or open a platform. Progress, notes and calculations are kept by the platform on your device; this directory does not collect them.</p><p>Each platform page explains what the service covers, where it runs and what it does not claim, so you can choose without creating an account first.</p></div>
 
 <section class="section learning-paths" id="learning-paths" aria-labelledby="paths-title">
   <div class="shell">
@@ -90,7 +91,7 @@ const requestHref = "https://digitracks.net/contact/?intent=consultation&origin=
       {platforms.map((platform, index) => <li>
         <a href={platform.path} data-live>
           <span class="learning-path-grid__number">{String(index + 1).padStart(2, "0")}</span>
-          <img class="learning-path-grid__icon" src={platform.icon} alt="" width="56" height="56" loading="lazy" />
+          <img class="learning-path-grid__icon" src={platform.icon} alt={`${platform.name} platform mark`} width="56" height="56" loading="lazy" />
           <div class="learning-path-grid__copy">
             <p class="t-label">{platform.label}</p>
             <h3>{platform.name}</h3>

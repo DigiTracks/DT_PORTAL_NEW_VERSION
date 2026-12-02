@@ -90,7 +90,8 @@ const pages: Record<string, PageContent> = {
       ] },
       { kind: "prose", label: "How they are built", title: "Local first, evidence always.", body: [
         "The engineering tools run where the work is: on a developer machine or inside your own infrastructure. Code and project data stay in your environment unless an integration is explicitly configured.",
-        "Licensing is per product. Orion and Recon install from a package manager, Orion Hunter is self-hosted on infrastructure you control, and OpsPilot is a desktop application. Support and upgrade terms are agreed per product."
+        "Licensing is per product. Orion and Recon install from a package manager, Orion Hunter is self-hosted on infrastructure you control, and OpsPilot is a desktop application. Support and upgrade terms are agreed per product.",
+        "The tools do not require a shared cloud account, and the pilot can run on a representative repository or project before a wider licence is agreed."
       ] },
       { kind: "steps", label: "Rollout", title: "From trial to team standard.", items: [
         { title: "Technical demo", body: "A working session on your repository or a representative sample, not a slide deck." },
@@ -118,7 +119,7 @@ const pages: Record<string, PageContent> = {
         { q: "What does licensing look like?", a: "Licensing is per product, sized to users or sites, with support and upgrade terms agreed in writing. There is no mandatory platform licence across the catalogue." },
         { q: "How long does implementation take?", a: "The scope sets the timeline. A single-team rollout is typically weeks, not quarters; multi-site and migrated deployments are planned with your team and confirmed in the statement of work." },
         { q: "What support is included?", a: "Every licence includes a named support route and an agreed response commitment. Extended cover is available per product." },
-        { q: "Can we buy through procurement?", a: "Yes. We can complete security questionnaires, provide a security pack and work within your procurement process." }
+        { q: "Can we buy through procurement?", a: "Yes. We can complete security questionnaires, provide a security pack and work within your procurement process. Name the deadline, the security review and the approver in your first message." }
       ] }
     ],
     close: { label: "Still deciding?", title: "Ask the awkward question.", body: "Send the requirement, the constraint or the doubt. A specific answer is more useful than a brochure.", cta: "Ask Digi Tracks", href: contactHref }
@@ -136,11 +137,14 @@ const pages: Record<string, PageContent> = {
         { index: "01", title: "Deployment choice", body: "Desktop, self-hosted or web. Teams that must keep data on-premises can, without a separate product." },
         { index: "02", title: "Data handling", body: "A written data handling addendum per product: what is stored, where, for how long and who can reach it." },
         { index: "03", title: "Access control", body: "Role-based access, local authentication or your identity provider where the deployment supports it." },
-        { index: "04", title: "Disclosure", body: "A named security contact and a documented route for reporting a vulnerability." }
+        { index: "04", title: "Disclosure", body: "Report a vulnerability to security@digitracks.net or use the published /.well-known/security.txt route. We acknowledge reports and agree a disclosure timeline in writing." }
       ] },
       { kind: "prose", label: "What we do not claim", title: "No borrowed badges.", body: [
         "We do not display certifications we do not hold, uptime figures we have not measured, or customer logos we cannot publish. Where a control is provided by your infrastructure, we say so.",
-        "If your review needs a specific artefact, ask for it. Security questionnaires, architecture notes and data-flow diagrams are shared under NDA."
+        "If your review needs a specific artefact, ask for it. Security questionnaires, architecture notes and data-flow diagrams are shared under NDA.",
+        "A deployment diagram is not a certification. We distinguish controls the product provides from controls your infrastructure, identity provider or network team provides, so your reviewer can see the boundary.",
+        "Incident contact and disclosure are written down rather than implied. If you need a named security contact for a procurement record, ask before contract signature and we will confirm the route in writing.",
+        "We will not describe a product as compliant with a framework unless the evidence supports that exact claim. Where a control is partly customer-operated, the response says which part."
       ] }
     ],
     close: { label: "Security review", title: "Give your reviewers the detail.", body: "Tell us the framework, the questionnaire or the control you need evidenced. We will send the pack and answer follow-ups directly.", cta: "Request the security pack", href: contactHref }
@@ -161,7 +165,11 @@ const pages: Record<string, PageContent> = {
       ] },
       { kind: "prose", label: "What shapes the quote", title: "No hidden multipliers.", body: [
         "Users or sites, deployment model, integrations, migration volume and support level. Each is listed in the proposal with the assumption behind it, so finance can see exactly what changes the number.",
-        "Multi-product purchases are quoted together where the scope overlaps. Support and upgrades are itemised, not bundled into an opaque annual figure."
+        "Multi-product purchases are quoted together where the scope overlaps. Support and upgrades are itemised, not bundled into an opaque annual figure.",
+        "Travel, third-party licences and customer-side infrastructure are not included unless the proposal says so. If a line is optional, it is marked optional; it is not folded into a total that only becomes visible after approval.",
+        "Compare proposals on the same scope: user or site count, deployment model, migration volume and support response. A lower licence line with an open-ended implementation estimate is not a lower cost.",
+        "A proposal is valid for the assumptions printed on it. If the user count or deployment model changes, ask for the revised line rather than accepting a verbal estimate.",
+        "The proposal also states what is excluded, so the approved scope and the invoice can be compared line by line."
       ] }
     ],
     close: { label: "Next step", title: "Get a number you can defend.", body: "Share the product, the user count and the deployment constraint. The proposal will show the licence, the implementation and the support line separately.", cta: "Request a scoped proposal", href: contactHref }
@@ -183,7 +191,10 @@ const pages: Record<string, PageContent> = {
       ] },
       { kind: "prose", label: "Where it matters", title: "Built for interrupted days.", body: [
         "Vedik School, ProcureSherpa, Orion, Recon and OpsPilot are designed to keep working without a live connection. Web-only products are labelled as such on their product page.",
-        "If your environment cannot rely on the network, tell us at scoping. Deployment model and sync behaviour are agreed before rollout, not discovered after."
+        "If your environment cannot rely on the network, tell us at scoping. Deployment model and sync behaviour are agreed before rollout, not discovered after.",
+        "Offline-first is not the same as never connected. Decide which records must reconcile, how long a device may stay offline and what happens when two people edit the same record. Those rules belong in the rollout plan.",
+        "Test the recovery path before go-live: disconnect a device, complete real work, reconnect and inspect the result. A demo that only works on a stable connection has not tested the design.",
+        "The operating model also needs an owner: who checks the sync queue, who resolves a conflict and how a failed device is recovered. Offline capability without that ownership becomes hidden risk."
       ] }
     ],
     close: { label: "Next step", title: "Design for the worst connection.", body: "Describe the site, the device and what must keep working during an outage. We will match the deployment to it.", cta: "Talk to us", href: contactHref }

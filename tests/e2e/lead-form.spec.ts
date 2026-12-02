@@ -145,8 +145,9 @@ test("loopback previews refuse production delivery and bot verification", async 
   });
   await page.route(externalPattern, (route) => route.abort("blockedbyclient"));
   await page.goto("/contact/?intent=consultation");
-  await expect(page.getByText("Delivery is disabled for this local preview.", { exact: false })).toBeVisible();
-  await expect(page.locator("[data-lead-form]")).toHaveCount(0);
+  await expect(page.getByText("Nothing is submitted from this page.", { exact: false })).toBeVisible();
+  await expect(page.locator("[data-lead-form]")).toHaveCount(1);
+  await expect(page.getByRole("button", { name: "Open email draft" })).toBeVisible();
   await expect(page.locator('script[data-digitracks-turnstile="true"]')).toHaveCount(0);
   expect(externalRequests).toEqual([]);
   await expectAccessible(page, "blocked production delivery configuration");
@@ -156,7 +157,7 @@ test("product CTA carries intent and catalogue product into the shared form", as
   const analytics = await captureAnalytics(page);
   await installTurnstileStub(page);
   await page.goto("/products/unify/");
-  await page.getByRole("link", { name: "Request full demo access" }).click();
+  await page.getByRole("link", { name: "Book a full demo" }).click();
   await expect(page).toHaveURL(/\/contact\/\?intent=demo&product=unify$/);
   await expect(page.getByLabel("What do you need?")).toHaveValue("demo");
   await expect(page.getByLabel("Product", { exact: false })).toHaveValue("unify");

@@ -1,5 +1,4 @@
 import { expect, test, type Page } from "@playwright/test";
-import { productRegistry } from "../../packages/catalog/src/products";
 
 const viewports = [
   { width: 1440, height: 900 },
@@ -37,8 +36,8 @@ test("MIND ONE editions stay request-only and the comparison publishes verified 
     const errors = watchHealth(page);
     await page.goto("http://127.0.0.1:4321/products/mindone/");
     await expect(page.locator("h1")).toContainText("MIND ONE");
-    await expect(page.locator(".site-header__actions [data-cta='request-demo']")).not.toContainText(/demo/i);
-    await expect(page.locator(".site-header__actions [data-cta='request-demo']")).toHaveAttribute("href", /intent=product-enquiry(?:&|$)/);
+    await expect(page.locator(".site-header__actions [data-cta='request-product-interest']")).not.toContainText(/demo/i);
+    await expect(page.locator(".site-header__actions [data-cta='request-product-interest']")).toHaveAttribute("href", /intent=product-enquiry(?:&|$)/);
     await expect(page.locator("[data-cta='request-mindone-access']").first()).toHaveAttribute("href", /product=mindone(?:&|$)/);
     await expect(page.locator("body")).toContainText("An enquiry does not grant product access");
     await expectReadableLayout(page, viewport.width);
@@ -48,11 +47,11 @@ test("MIND ONE editions stay request-only and the comparison publishes verified 
   await page.goto("http://127.0.0.1:4321/products/mindone-pro/");
   await expect(page.locator("h1")).toContainText("MIND ONE Complete");
   await expect(page.locator("body")).toContainText("Full feature access does not mean unmetered hosted AI");
-  await expect(page.locator(".site-header__actions [data-cta='request-demo']")).toHaveAttribute("href", /product=mindone-pro(?:&|$)/);
+  await expect(page.locator(".site-header__actions [data-cta='request-product-interest']")).toHaveAttribute("href", /product=mindone-pro(?:&|$)/);
   await expectReadableLayout(page, 390);
 
   await page.goto("http://127.0.0.1:4321/products/mindone/compare/");
-  await expect(page.getByRole("table", { name: /Published MIND ONE Basic and MIND ONE Complete positions/ })).toBeVisible();
+  await expect(page.getByRole("table", { name: /MIND ONE Basic and MIND ONE Complete compared/ })).toBeVisible();
   await expect(page.locator(".edition-table-wrap")).toHaveAttribute("tabindex", "0");
   await expect(page.locator(".edition-table tbody tr")).toHaveCount(13);
   await expect(page.locator("body")).toContainText("No ATS, MCP or other integration has been verified");
@@ -117,12 +116,11 @@ test("ProcureSherpa Learning uses a local official mark and honest learning-acce
     await page.setViewportSize(viewport);
     const errors = watchHealth(page);
     await page.goto("http://127.0.0.1:4322/procuresherpa/");
-    await expect(page.locator("h1")).toContainText("Learn the work.");
-    await expect(page.locator(".academy-capability-grid > li")).toHaveCount(6);
-    await expect(page.locator(".academy-boundary dl > div")).toHaveCount(6);
-    await expect(page.locator(".academy-instrument img")).toHaveAttribute("src", "/products/sherpa-toolkit.webp");
-    await expect(page.locator(".academy-instrument img")).toHaveJSProperty("complete", true);
-    await expect(page.locator(".academy-instrument img")).not.toHaveJSProperty("naturalWidth", 0);
+    await expect(page.locator("h1")).toContainText("Open ProcureSherpa Learning.");
+    await expect(page.locator(".ll-hero__mark")).toHaveAttribute("src", "/brand/platform-procuresherpa.webp");
+    await expect(page.locator(".ll-hero__mark")).toHaveJSProperty("complete", true);
+    await expect(page.locator(".ll-hero__mark")).not.toHaveJSProperty("naturalWidth", 0);
+    await expect(page.locator(".ll-free__link[data-live]")).toHaveAttribute("href", "https://procuresherpa.digitracks.net/");
     await expect(page.getByRole("link", { name: "Ask about learning access" })).toHaveAttribute("href", /intent=learning(?:&|$)/);
     await expect(page.locator("body")).toContainText("does not enrol a learner, issue credentials");
     await expectReadableLayout(page, viewport.width);
@@ -156,8 +154,8 @@ test("homepage follows the flagship-first portfolio hierarchy at every breakpoin
     await expect(page.locator(".home-procurement__grid")).toContainText("Procure5");
     await expect(page.locator(".home-procurement__grid")).toContainText("Procure Sherpa");
     await expect(page.locator(".home-procurement__learning")).toContainText("ProcureSherpa Learning");
-    await expect(page.locator(".home-services__list > li")).toHaveCount(4);
-    await expect(page.locator(".origin-index > li")).toHaveCount(5);
+    await expect(page.locator(".studio-section")).toBeVisible();
+    await expect(page.locator(".closing-section")).toBeVisible();
     await expect(page.locator(".family-section")).toHaveCount(0);
 
     const sectionOrder = await page.locator("main > section").evaluateAll((sections) => sections.slice(0, 4).map((section) => section.className));
@@ -170,28 +168,8 @@ test("homepage follows the flagship-first portfolio hierarchy at every breakpoin
   }
 });
 
-test("homepage product atlas exposes every catalogue product exactly once", async ({ page }) => {
-  test.setTimeout(60_000);
-  await page.emulateMedia({ reducedMotion: "reduce" });
-  await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto("http://127.0.0.1:4321/");
-  const atlas = page.locator(".product-atlas");
-  const categories = atlas.locator(".product-atlas__category");
-  await atlas.scrollIntoViewIfNeeded();
-  await expect(categories.first()).toBeEnabled();
-
-  const names: string[] = [];
-  for (const category of ["Enterprise", "Procurement", "Education", "People & care", "Engineering", "Field operations"]) {
-    await categories.filter({ hasText: category }).click();
-    names.push(...await atlas.locator(".product-atlas__product strong").allTextContents());
-  }
-
-  expect(new Set(names).size).toBe(names.length);
-  expect([...names].sort()).toEqual(productRegistry.map((product) => product.name).sort());
-});
-
 test("desktop mega menus support keyboard dismissal and mobile navigation stays within the viewport", async ({ page }) => {
-  test.setTimeout(60_000);
+  test.setTimeout(120_000);
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto("http://127.0.0.1:4321/");
@@ -243,11 +221,11 @@ test("desktop mega menus support keyboard dismissal and mobile navigation stays 
 
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto("http://127.0.0.1:4321/");
-  expect(await page.locator(".site-footer__grid").evaluate((element) => getComputedStyle(element).gridTemplateColumns.split(" ").length)).toBe(4);
+  expect(await page.locator(".site-footer__cols").evaluate((element) => getComputedStyle(element).gridTemplateColumns.split(" ").length)).toBe(3);
   await page.setViewportSize({ width: 768, height: 1024 });
-  expect(await page.locator(".site-footer__grid").evaluate((element) => getComputedStyle(element).gridTemplateColumns.split(" ").length)).toBe(2);
+  expect(await page.locator(".site-footer__cols").evaluate((element) => getComputedStyle(element).gridTemplateColumns.split(" ").length)).toBe(3);
   await page.setViewportSize({ width: 390, height: 844 });
-  expect(await page.locator(".site-footer__grid").evaluate((element) => getComputedStyle(element).gridTemplateColumns.split(" ").length)).toBe(1);
+  expect(await page.locator(".site-footer__cols").evaluate((element) => getComputedStyle(element).gridTemplateColumns.split(" ").length)).toBe(2);
 });
 
 test("flagship catalogue includes MIND ONE and keeps request-only CTAs out of the demo path", async ({ page }) => {

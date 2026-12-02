@@ -86,7 +86,6 @@
 /terms/three-way-match https://sourcecraft.digitracks.net/terms/three-way-match/ 301
 /terms/walk-away-point https://sourcecraft.digitracks.net/terms/walk-away-point/ 301
 /terms/working-capital https://sourcecraft.digitracks.net/terms/working-capital/ 301
-/manifest.webmanifest https://sourcecraft.digitracks.net/manifest.webmanifest/ 301
 /terms/cost-avoidance https://sourcecraft.digitracks.net/terms/cost-avoidance/ 301
 /terms/kraljic-matrix https://sourcecraft.digitracks.net/terms/kraljic-matrix/ 301
 /terms/maverick-spend https://sourcecraft.digitracks.net/terms/maverick-spend/ 301
@@ -105,7 +104,6 @@
 /terms/benchmarking https://sourcecraft.digitracks.net/terms/benchmarking/ 301
 /terms/data-quality https://sourcecraft.digitracks.net/terms/data-quality/ 301
 /terms/greenwashing https://sourcecraft.digitracks.net/terms/greenwashing/ 301
-/data/library.json https://sourcecraft.digitracks.net/data/library.json/ 301
 /terms/audit-trail https://sourcecraft.digitracks.net/terms/audit-trail/ 301
 /terms/landed-cost https://sourcecraft.digitracks.net/terms/landed-cost/ 301
 /terms/retendering https://sourcecraft.digitracks.net/terms/retendering/ 301
@@ -126,14 +124,14 @@
 /regions/GLOBAL https://sourcecraft.digitracks.net/regions/GLOBAL/ 301
 /terms/warranty https://sourcecraft.digitracks.net/terms/warranty/ 301
 /regions/US-CA https://sourcecraft.digitracks.net/regions/US-CA/ 301
-/library.json https://sourcecraft.digitracks.net/library.json/ 301
-/sitemap.xml https://sourcecraft.digitracks.net/sitemap.xml/ 301
+/favicon.ico/ https://sourcecraft.digitracks.net/favicon.ico 301
+/sitemap.xml/ https://sourcecraft.digitracks.net/sitemap.xml 301
+/robots.txt/ https://sourcecraft.digitracks.net/robots.txt 301
 /terms/batna https://sourcecraft.digitracks.net/terms/batna/ 301
 /favourites https://sourcecraft.digitracks.net/favourites/ 301
 /regions/GB https://sourcecraft.digitracks.net/regions/GB/ 301
 /regions/IN https://sourcecraft.digitracks.net/regions/IN/ 301
 /regions/US https://sourcecraft.digitracks.net/regions/US/ 301
-/robots.txt https://sourcecraft.digitracks.net/robots.txt/ 301
 /terms/zopa https://sourcecraft.digitracks.net/terms/zopa/ 301
 /dashboard https://sourcecraft.digitracks.net/dashboard/ 301
 /compare https://sourcecraft.digitracks.net/compare/ 301
@@ -143,4 +141,3 @@
 /sources https://sourcecraft.digitracks.net/sources/ 301
 /about https://sourcecraft.digitracks.net/about/ 301
 /learn https://sourcecraft.digitracks.net/learn/ 301
-/sw.js https://sourcecraft.digitracks.net/sw.js/ 301

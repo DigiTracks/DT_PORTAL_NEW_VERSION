@@ -1,16 +1,17 @@
 {
-  "checkedAt": "2026-11-27T17:23:37.395Z",
+  "checkedAt": "2026-12-02T19:26:13.752Z",
   "counts": {
     "origins": 6,
-    "routes": 2330,
-    "htmlFiles": 872,
-    "indexablePages": 89,
-    "noindexPages": 782,
+    "routes": 2318,
+    "htmlFiles": 845,
+    "indexablePages": 90,
+    "noindexPages": 754,
     "redirectDocuments": 1,
-    "socialImages": 89,
-    "redirects": 893
+    "socialImages": 90,
+    "redirects": 852,
+    "minIndexableWords": 301
   },
-  "assets": 133,
+  "assets": 880,
   "errors": [],
   "warnings": []
 }

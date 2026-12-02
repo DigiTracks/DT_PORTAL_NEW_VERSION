@@ -20,12 +20,12 @@
   "counts": {
     "sitemapUrls": 384,
     "sitemapHttp200": 384,
-    "routeRecords": 1443,
+    "routeRecords": 1442,
     "routeRecordsByOrigin": {
       "https://digitracks.net": 62,
       "https://hcmfusion.digitracks.net": 639,
       "https://learn.digitracks.net": 8,
-      "https://learnpmo.digitracks.net": 39,
+      "https://learnpmo.digitracks.net": 38,
       "https://procuresherpa.digitracks.net": 543,
       "https://sourcecraft.digitracks.net": 151,
       "https://stats.digitracks.net": 1
@@ -35,7 +35,7 @@
       "private": 17,
       "public-seo": 1324,
       "public-utility": 91,
-      "retired": 10
+      "retired": 9
     },
     "metadata": {
       "digitracks.net": {
@@ -23642,39 +23642,6 @@
     },
     {
       "origin": "https://learnpmo.digitracks.net",
-      "path": "/definitely-not-a-real-route-audit",
-      "url": "https://learnpmo.digitracks.net/definitely-not-a-real-route-audit",
-      "routeClass": "retired",
-      "template": "defect-probe",
-      "scope": "in-scope",
-      "sitemapMember": false,
-      "indexability": "non-public-or-pending-policy",
-      "currentStatus": 200,
-      "statusScope": "safe-GET document response; no forms or state-changing requests",
-      "evidenceStatus": "fresh_measured",
-      "measuredAt": "2026-11-25T00:31:19Z",
-      "source": {
-        "type": "targeted-read-only-probe",
-        "url": "https://learnpmo.digitracks.net/definitely-not-a-real-route-audit",
-        "observedAt": "2026-11-25T00:31:19Z"
-      },
-      "measurement": {
-        "httpStatus": 200,
-        "location": "",
-        "contentType": "text/html; charset=utf-8",
-        "responseBytes": 68096,
-        "title": "Project Management 360 — Version 2.0",
-        "canonical": "https://learnpmo.digitracks.net/definitely-not-a-real-route-audit",
-        "robotsMeta": "index, follow",
-        "h1Count": 0,
-        "jsonLdBlocks": 0,
-        "ogImage": false,
-        "twitterImage": false
-      },
-      "defectProbe": true
-    },
-    {
-      "origin": "https://learnpmo.digitracks.net",
       "path": "/dependencies",
       "url": "https://learnpmo.digitracks.net/dependencies",
       "routeClass": "public-utility",
@@ -39163,7 +39130,7 @@
       "template": "sourcecraft-index",
       "scope": "in-scope",
       "sitemapMember": true,
-      "indexability": "indexable-per-sitemap",
+      "indexability": "noindex",
       "currentStatus": 200,
       "statusScope": "safe-GET document response; no forms or state-changing requests",
       "evidenceStatus": "fresh_measured",
@@ -39195,7 +39162,7 @@
       "template": "sourcecraft-index",
       "scope": "in-scope",
       "sitemapMember": true,
-      "indexability": "indexable-per-sitemap",
+      "indexability": "noindex",
       "currentStatus": 200,
       "statusScope": "safe-GET document response; no forms or state-changing requests",
       "evidenceStatus": "fresh_measured",

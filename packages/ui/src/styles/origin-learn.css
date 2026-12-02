@@ -104,7 +104,7 @@ body.page-learning-entry {
 
 .learning-stage__core small {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8rem;
   letter-spacing: 0.1em;
 }
 
@@ -145,7 +145,7 @@ body.page-learning-entry {
 .learning-stage__index,
 .learning-stage__card small {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -178,7 +178,7 @@ body.page-learning-entry {
   padding-top: 0.55rem;
   border-top: 1px solid rgb(18 38 63 / 22%);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -313,7 +313,7 @@ body.page-learning-entry {
   border-top: 1px solid rgb(18 38 63 / 16%);
   color: var(--p-muted);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   letter-spacing: 0.02em;
 }
 
@@ -331,7 +331,7 @@ body.page-learning-entry {
   margin: 1.6rem 0 0;
   color: var(--p-muted);
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   letter-spacing: 0.02em;
   line-height: 1.9;
 }
@@ -464,6 +464,10 @@ body.page-learning-entry {
 .m-enter .learning-entry__copy {
   animation: origin-enter 700ms var(--ease-out) both;
 }@media (max-width: 74.999rem){
+  .learning-hero {
+    padding-top: 1.55rem;
+  }
+
   .learning-hero__grid {
     grid-template-columns: minmax(0, 1fr) minmax(20rem, 0.75fr);
     gap: 2.5rem;

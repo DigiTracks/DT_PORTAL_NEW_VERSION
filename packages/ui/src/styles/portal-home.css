@@ -1033,6 +1033,10 @@ html.m-enter .hero-home__visual {
 
 @media (max-width: 74.999rem) {
 
+  .hero--home {
+    padding-block: 1.4rem 1.1rem;
+  }
+
   .hero-home__grid {
     grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
   }
@@ -2291,7 +2295,7 @@ html.m-enter .hero-home__visual {
   border-radius: 999px;
   color: rgb(214 225 240 / 88%);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   letter-spacing: 0.06em;
   text-decoration: none;
   text-transform: uppercase;
@@ -2377,8 +2381,8 @@ html.m-enter .hero-home__visual {
   background: rgb(252 251 248 / 7%);
   color: rgb(198 212 230 / 88%);
   font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 .home-duo .duo-product h3 {
@@ -2456,7 +2460,7 @@ html.m-enter .hero-home__visual {
   background: rgb(252 251 248 / 6%);
   color: rgb(226 236 250 / 92%);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   letter-spacing: 0.06em;
   text-decoration: none;
   transition: border-color 200ms ease, background 200ms ease, transform 200ms var(--ease-out);

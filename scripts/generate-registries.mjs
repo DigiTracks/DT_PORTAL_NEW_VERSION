@@ -343,9 +343,34 @@ const productCorrections = {
   }
 };
 
+const audienceCorrections = {
+  chronos: "Clinic administrators, reception teams, practitioners and billing coordinators",
+  glowra: "Salon, spa and wellness operators, reception teams and studio managers",
+  unify: "Operations leaders, department owners and business systems administrators running modular ERP",
+  construction: "Builders, contractors, project managers and site supervisors",
+  transportation: "Fleet operators, freight carriers, dispatchers and logistics managers",
+  "quote-simulator": "Service and equipment sellers, sales engineers and commercial teams",
+  procure5: "Procurement, finance, audit and contract teams running integrity checks",
+  nexora: "Platform administrators, identity and access managers and ERP operations teams",
+  arventa: "Sales leaders, revenue operations teams and marketing managers",
+  monexa: "Finance controllers, accounts teams and budget owners",
+  planora: "Project managers, delivery leads and resource planners",
+  logistra: "Warehouse, inventory and logistics operations teams",
+  procura: "Procurement, purchasing and supplier management teams",
+  orbitra: "Support desk managers, service agents and knowledge-base owners",
+  workzen: "HR managers, payroll teams and people operations administrators",
+  connexa: "Sales teams, customer success managers and CRM administrators",
+  procureleak: "Accounts-payable, finance controls and procurement audit teams",
+  tenderguard: "Tender evaluation committees, procurement assurance and compliance teams",
+  contractleak: "EPC contract administrators, commercial managers and project controls teams",
+  procuredecision: "Sourcing managers, category buyers and award committees",
+  procureoutcomes: "Benefits realisation, finance and procurement performance teams"
+};
+
 for (const product of products) {
   const correction = productCorrections[product.id];
   if (correction) Object.assign(product, correction);
+  if (audienceCorrections[product.id]) product.audience = audienceCorrections[product.id];
 }
 
 const mindOneRecord = {
@@ -525,23 +550,112 @@ const absoluteUrl = (origin, routePath) => {
   return url.toString();
 };
 const learnpmoTitles = {
-  assessments: "Practice assessments", cohort: "Cohort practice", controls: "Project controls", dashboard: "Practice workspace",
-  documents: "Document templates", exams: "Mock project management exams", industries: "Industry practice", lessons: "Project management lessons",
-  plan: "Study plan", pmo: "PMO practice", portfolio: "Portfolio management practice", programme: "Programme management practice"
+  assessments: "Practice assessments for project delivery", cohort: "Cohort practice for project teams", controls: "Project controls for delivery teams", dashboard: "Practice workspace for PM delivery",
+  documents: "Project document templates and logs", exams: "Mock project management exams", industries: "Industry practice for project teams", lessons: "Project management lessons and labs",
+  plan: "Study plan for PM certification", pmo: "PMO practice, governance and controls", portfolio: "Portfolio management practice", programme: "Programme management practice"
+};
+const learnpmoDescriptions = {
+  assessments: "Practise scenario-based project assessments with clear attempt rules, review notes and local progress.",
+  cohort: "See how a facilitated cohort works, what participants share and which records stay inside the authorised workspace.",
+  controls: "Learn how project controls connect owners, evidence and decision points without turning a checklist into a guarantee.",
+  dashboard: "Use the LearnPMO practice workspace to reach lessons, exams, templates and progress without exposing private records.",
+  documents: "Find project document templates for charters, registers and logs, with guidance on owners, versions and approval.",
+  exams: "Prepare for mock project management exams with a clear attempt policy, worked reasoning and private results.",
+  industries: "Apply project methods to different industry contexts while recording the assumptions and regulatory constraints.",
+  lessons: "Follow project management lessons from charter to closure, with practical artefacts and local progress.",
+  plan: "Build a study plan around the exam outcome, available time and evidence of what you can already do.",
+  pmo: "Understand the PMO's coordination role: standard decisions, exception reporting and proportionate governance.",
+  portfolio: "Learn portfolio practice for comparing initiatives, making trade-offs and revisiting priorities as capacity changes.",
+  programme: "See how programmes connect projects to a shared outcome, manage dependencies and track benefits."
+};
+const sourcecraftDescriptions = {
+  "/": "SourceCraft is a public procurement reference: search term identifiers, keep a local reading list and check review status before relying on any definition.",
+  "/about/": "Read how SourceCraft separates MIT-licensed application code from rights-reserved term text, and why unapproved definitions are not republished.",
+  "/compare/": "Compare procurement terms side by side on their identifiers, review status and source position without treating unreviewed text as advice.",
+  "/dashboard/": "Keep a local SourceCraft reading list and recent searches in your browser, with no account or server-side profile required.",
+  "/explore/": "Explore the full SourceCraft index of procurement and contract terms, filter by review status and save useful identifiers locally in your browser.",
+  "/learn/": "Check procurement vocabulary with knowledge checks and flashcards, using only records that are cleared for public study.",
+  "/sources/": "See the source register behind SourceCraft: provenance, rights position and editorial status for every public reference record."
+};
+const portalTitles = {
+  "/about/": "About Digi Tracks | Independent software studio",
+  "/developer-tools/": "Local-first developer & security tools | Digi Tracks",
+  "/engineering/": "Engineering principles | Digi Tracks",
+  "/faq/": "Frequently asked questions | Digi Tracks",
+  "/field-operations/": "Construction & fleet software | Digi Tracks",
+  "/industries/": "Operational software by industry | Digi Tracks",
+  "/offline-first-software/": "Offline-first software | Digi Tracks",
+  "/pricing/": "Pricing and buying | Digi Tracks",
+  "/privacy/": "Privacy and data policy | Digi Tracks",
+  "/products/": "Products | Operational software by Digi Tracks",
+  "/resources/": "Resources | Digi Tracks software guides",
+  "/solutions/": "Solutions | Industry software by Digi Tracks",
+  "/solutions/beauty-wellness/": "Salon, spa & wellness software | Digi Tracks",
+  "/solutions/business-operations/": "Modular ERP for business operations | Digi Tracks",
+  "/solutions/education/": "Education ERP for schools & colleges | Digi Tracks",
+  "/solutions/healthcare/": "Clinic & practice management | Digi Tracks",
+  "/solutions/procurement/": "Procurement software | Digi Tracks",
+  "/solutions/recruitment/": "Offline recruitment software | Digi Tracks",
+  "/terms/": "Website terms of use | Digi Tracks",
+  "/trust/": "Trust, security & data ownership | Digi Tracks"
+};
+const portalDescriptions = {
+  "/about/": "Digi Tracks is an independent studio building focused operational software, with separate products, deployment models and licence boundaries.",
+  "/contact/": "Talk to Digi Tracks about a product demo, scoped deployment, migration or support. Tell us the workflow and constraints first.",
+  "/developer-tools/": "Explore local-first code intelligence, security reasoning, delivery evidence and project operations tools from Digi Tracks.",
+  "/engineering/": "See how Digi Tracks scopes, builds, tests and ships software with local-first defaults, explicit evidence and reversible changes.",
+  "/faq/": "Answers to the buying questions that come first: demos, deployment, licensing, data ownership, support and implementation scope.",
+  "/field-operations/": "Compare construction, fleet and field operations software for planning, site tracking, freight, carriers and maintenance.",
+  "/industries/": "Browse Digi Tracks software by industry: education, healthcare, beauty and wellness, business operations, procurement and recruitment.",
+  "/offline-first-software/": "Understand how Digi Tracks offline-first software keeps working without a connection and syncs only when a network is available.",
+  "/pricing/": "Read how Digi Tracks prices products, what a quote covers and which deployment, support and licence choices affect the total.",
+  "/privacy/": "Read what Digi Tracks collects, how local-first products handle data and how to exercise your privacy choices.",
+  "/products/": "Browse 37 Digi Tracks catalogue entries with clear product summaries, licence models, deployment options and access boundaries.",
+  "/solutions/": "Find Digi Tracks software by the work you do, from education and healthcare to procurement and recruitment.",
+  "/solutions/beauty-wellness/": "Compare salon, spa and wellness studio software for bookings, client records, billing and front-desk operations.",
+  "/solutions/business-operations/": "Explore modular ERP software for finance, sales, inventory, service, projects, HR and operations.",
+  "/solutions/education/": "Compare education ERP software for admissions, academics, fees, examinations and campus placement.",
+  "/solutions/healthcare/": "Compare clinic and practice management software for appointments, patient records, billing and specialty workflows.",
+  "/solutions/procurement/": "Compare procurement software for sourcing, RFQs, purchase orders, supplier control, contract compliance and leakage.",
+  "/solutions/recruitment/": "Explore offline recruitment software for résumé screening, candidate pipelines and local-first hiring workflows.",
+  "/terms/": "Read the terms that govern Digi Tracks websites, product evaluations, quotations and acceptable use.",
+  "/trust/": "Review Digi Tracks security, data ownership, deployment boundaries and the evidence available before a purchase."
 };
 
+function productDescription(product) {
+  const base = product.summary.replace(/\s+/g, " ").trim().replace(/[.!?]+$/, "");
+  let suffix = " Review capabilities, deployment and licence detail, then request a scoped walkthrough with the Digi Tracks team.";
+  if (base.length + suffix.length > 155) suffix = " See capabilities, deployment and licence detail before you request a walkthrough.";
+  if (base.length + suffix.length > 155) suffix = " See capabilities, deployment and licence detail.";
+  return `${base}.${suffix}`;
+}
+
 function routeTitle(origin, raw, routePath, product) {
-  if (origin === "portal" && product) return `${product.name} | Digi Tracks`;
-  if (origin === "learnpmo" && raw.sitemapMember) return `${learnpmoTitles[routePath.replace(/^\//, "").replace(/\/$/, "")] ?? humanize(routePath)} | LearnPMO`;
+  if (origin === "portal" && product) return `${product.name} — ${product.category} software | Digi Tracks`;
+  if (origin === "portal" && portalTitles[routePath]) return portalTitles[routePath];
+  if (origin === "learn" && routePath === "/") return "Learning with Digi Tracks | Four free platforms";
+  if (origin === "learn" && routePath === "/contact/") return "Contact Digi Tracks Learning | Support";
+  if (origin === "learn" && routePath === "/terms/") return "Learning terms and acceptable use | Digi Tracks Learning";
+  if (origin === "hcmfusion" && routePath === "/sources/gaps/") return "HCM Fusion source gaps | HCM Fusion";
+  if (origin === "learnpmo") return `${learnpmoTitles[routePath.replace(/^\//, "").replace(/\/$/, "")] ?? humanize(routePath.split("/").filter(Boolean).at(-1) ?? "Home")} | LearnPMO`;
   if (origin === "procuresherpa" && routePath === "/") return "ProcureSherpa | Local-first procurement learning";
-  if (origin === "hcmfusion" && routePath === "/") return "HCM Fusion | Human capital learning library";
+  if (origin === "hcmfusion") {
+    if (routePath === "/") return "HCM Fusion | Human capital learning library";
+    return `HCM Fusion ${humanize(routePath.split("/").filter(Boolean).join(" "))} | HCM Fusion`;
+  }
   const measured = cleanTitle(raw.measurement?.title);
   if (measured) return measured;
   return `${humanize(routePath.split("/").filter(Boolean).at(-1) ?? "Home")} | Digi Tracks`;
 }
 
 function routeDescription(origin, raw, title, product) {
-  if (product) return product.summary;
+  if (product) return productDescription(product);
+  const canonicalRoutePath = canonicalPath(origin, raw.path);
+  if (origin === "portal" && portalDescriptions[canonicalRoutePath]) return portalDescriptions[canonicalRoutePath];
+  if (origin === "learnpmo" && learnpmoDescriptions[canonicalRoutePath.replace(/^\//, "").replace(/\/$/, "")]) return learnpmoDescriptions[canonicalRoutePath.replace(/^\//, "").replace(/\/$/, "")];
+  if (origin === "sourcecraft" && sourcecraftDescriptions[canonicalRoutePath]) return sourcecraftDescriptions[canonicalRoutePath];
+  if (origin === "hcmfusion" && canonicalRoutePath === "/sources/gaps/") return "See which HCM Fusion sources are missing, disputed or still awaiting release evidence before relying on a lesson claim.";
+  if (origin === "learn" && canonicalRoutePath === "/contact/") return "Contact Digi Tracks Learning about a platform, saved work or accessibility, and reach the right team without an account.";
   if (raw.template === "term") return `${title}: a working procurement and contract reference from SourceCraft.`;
   if (origin === "hcmfusion") return `${title}: an HCM Fusion learning route for Oracle Fusion Cloud HCM processes and configuration.`;
   if (origin === "sourcecraft" && raw.template === "regional-pack") return `${title}: SourceCraft regional reference for procurement and contract language.`;
@@ -588,20 +702,48 @@ function breadcrumbsFor(origin, routePath, title) {
   return items;
 }
 
+function hasFileExtension(pathname) {
+  return /\.[a-z0-9]{1,16}$/i.test(pathname.replace(/\/$/, ""));
+}
+
+function isAuthoredPublicRoute(origin, raw, routePath) {
+  switch (origin) {
+    case "portal":
+    case "learn":
+      return true;
+    case "sourcecraft":
+      return raw.template === "sourcecraft-index";
+    case "learnpmo":
+      return raw.template === "sitemap-application-page";
+    case "hcmfusion":
+      return routePath === "/" || routePath === "/sources/gaps/";
+    case "procuresherpa":
+      return raw.template === "application-shell";
+    default:
+      return false;
+  }
+}
+
 function policyFor(origin, raw, routePath) {
-  // Search indexing policy: real content is indexable; technical surfaces are not.
-  const noindexTemplates = new Set([
-    "administrative-probe", "defect-probe", "redirect", "root-redirect",
-    "crawl-utility", "pwa-utility", "utility", "robots", "sitemap", "lead-api",
-    "application-account", "application-user-route",
-    "module-export", "missing-data-alias", "hash-application-screen", "local-workspace"
-  ]);
-  const isCrawlEndpoint = /\/(robots\.txt|sitemap[^/]*\.xml)\/?$/.test(routePath);
+  // Only independently authored pages are approved for search. Bulk term,
+  // regional, module-export and workspace routes stay available but noindex
+  // until their rights and editorial status is explicitly approved.
+  const technical = routePath === "/api"
+    || routePath.startsWith("/api/")
+    || hasFileExtension(routePath);
   const indexable = raw.routeClass !== "private"
-    && !noindexTemplates.has(raw.template)
-    && !isCrawlEndpoint
-    && !routePath.includes("#");
-  const contentStatus = indexable ? "approved" : raw.routeClass === "retired" ? "retired" : "blocked";
+    && raw.routeClass !== "retired"
+    && raw.indexability !== "noindex"
+    && !technical
+    && !routePath.includes("#")
+    && isAuthoredPublicRoute(origin, raw, routePath);
+  const contentStatus = indexable
+    ? "approved"
+    : raw.routeClass === "retired"
+      ? "retired"
+      : ["term", "regional-pack", "module-export", "concept", "glossary-entry", "evidence-claim", "assessment", "certification-paper", "procedure", "scenario", "course", "lesson"].includes(raw.template)
+        ? "in-review"
+        : "blocked";
   return { indexable, contentStatus };
 }
 
@@ -649,16 +791,60 @@ const supplementalRoutes = [
       { label: "Home", path: "/" },
       { label: "Services", path: "/services/" }
     ]
+  },
+  {
+    origin: "portal",
+    routePath: "/resources/",
+    template: "resources",
+    title: "Resources: engineering, trust and learning | Digi Tracks",
+    description: "Start with the engineering method, the trust and security pack, the buying questions and the free learning platforms.",
+    contentKey: "resources",
+    ctaIds: ["request-conversation"],
+    breadcrumbs: [
+      { label: "Home", path: "/" },
+      { label: "Resources", path: "/resources/" }
+    ]
+  },
+  {
+    origin: "learn",
+    routePath: "/privacy/",
+    template: "legal",
+    title: "Privacy | Digi Tracks Learning",
+    description: "How the free Digi Tracks learning material handles saved work and browser storage.",
+    contentKey: "learn-privacy",
+    ctaIds: [],
+    breadcrumbs: [
+      { label: "Home", path: "/" },
+      { label: "Privacy", path: "/privacy/" }
+    ]
+  },
+  {
+    origin: "learn",
+    routePath: "/terms/",
+    template: "legal",
+    title: "Learning terms and acceptable use | Digi Tracks Learning",
+    description: "The terms that apply to the free Digi Tracks learning material and saved local work.",
+    contentKey: "learn-terms",
+    ctaIds: [],
+    breadcrumbs: [
+      { label: "Home", path: "/" },
+      { label: "Terms", path: "/terms/" }
+    ]
   }
 ];
 const routeOverrides = {
   "portal:/products/mindone/": {
-    title: "MIND ONE Basic | Free focused interview practice | Digi Tracks",
-    description: "MIND ONE Basic is the free, focused entry edition for résumé-grounded questions, spoken or typed answers, coaching and debriefs. Request pre-launch access and current scope.",
+    title: "MIND ONE Basic | Free interview practice | Digi Tracks",
+    description: "MIND ONE Basic is the free entry edition for résumé-grounded interview questions, spoken answers, coaching and debriefs. Request pre-launch access.",
     ctaIds: ["request-mindone-access", "compare-mindone-editions"]
   },
   "portal:/products/mindone-pro/": {
+    title: "MIND ONE Complete | Interview practice suite | Digi Tracks",
+    description: "Review MIND ONE Complete's history, progress and role-development scope, then request pre-launch access while commercial terms remain unconfirmed.",
     ctaIds: ["request-mindone-access", "compare-mindone-editions"]
+  },
+  "portal:/products/mindone/compare/": {
+    description: "Compare MIND ONE Basic's free interview workflow with Complete's history, progress and role-development scope. Pricing and release status stay explicit."
   },
   "portal:/procurement-software/": {
     template: "procurement-ecosystem",
@@ -739,6 +925,7 @@ for (const { raw, origin, routePath, key, supplemental } of canonicalByKey.value
 for (const alias of aliases) {
   const target = routes.find((route) => route.origin === alias.origin && route.path === alias.routePath);
   if (!target || alias.raw.path === alias.routePath) continue;
+  if (!["public-seo", "public-utility"].includes(target.routeClass)) continue;
   routes.push({
     id: `${alias.origin}:redirect:${alias.raw.path}`, origin: alias.origin, path: alias.raw.path, routeClass: "retired", indexable: false,
     title: "Redirecting", description: "This URL redirects to its canonical Digi Tracks route.", template: "redirect", contentKey: target.contentKey,
@@ -750,6 +937,7 @@ for (const alias of aliases) {
 
 for (const route of [...routes]) {
   if (route.hashRoute || route.path === "/" || route.redirectTo) continue;
+  if (!["public-seo", "public-utility"].includes(route.routeClass)) continue;
   const alternate = trailingSlash[route.origin] ? route.path.replace(/\/$/, "") : `${route.path}/`;
   if (routes.some((candidate) => candidate.origin === route.origin && candidate.path === alternate)) continue;
   routes.push({

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { routeRegistry, validateRouteRegistry } from "../../packages/seo/src/index.ts";
+import { buildSitemapXml, origins, routeRegistry, routeUrl, validateRouteRegistry } from "../../packages/seo/src/index.ts";
 import { validateRedirects, type RedirectRule } from "../../packages/seo/src/redirects.ts";
 
 const rule = (overrides: Partial<RedirectRule> = {}): RedirectRule => ({
@@ -51,6 +51,22 @@ describe("redirect policy", () => {
 });
 
 describe("generated route registry", () => {
+  it("rejects a route that is both indexable and redirected", () => {
+    const route = routeRegistry.find((candidate) => candidate.indexable && !candidate.redirectTo);
+    expect(route).toBeDefined();
+    const errors = validateRouteRegistry([{ ...route!, redirectTo: "https://digitracks.net/" }]);
+    expect(errors).toContain(`Redirect route ${route!.id} cannot be indexable`);
+  });
+
+  it("excludes redirects from the sitemap", () => {
+    const portal = origins.find((origin) => origin.id === "portal")!;
+    const route = routeRegistry.find((candidate) => candidate.origin === "portal" && candidate.indexable && !candidate.redirectTo)!;
+    const redirect = { ...route, path: "/redirect-test", redirectTo: "https://digitracks.net/" };
+    const sitemap = buildSitemapXml([route, redirect], portal, {});
+    expect(sitemap).toContain(routeUrl(route.origin, route.path));
+    expect(sitemap).not.toContain("/redirect-test");
+  });
+
   it("contains a valid registry and one-hop permanent redirects", () => {
     expect(validateRouteRegistry(routeRegistry)).toEqual([]);
     const redirects = routeRegistry

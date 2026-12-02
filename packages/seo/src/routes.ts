@@ -99,6 +99,7 @@ export function validateRouteRegistry(routes: readonly RouteRecord[]): string[] 
     }
 
     if (route.redirectTo) {
+      if (route.indexable) errors.push(`Redirect route ${route.id} cannot be indexable`);
       const target = new URL(route.redirectTo);
       if (target.protocol !== "https:") errors.push(`Route ${route.id} redirect must use HTTPS`);
       if (target.origin !== config.origin) errors.push(`Route ${route.id} redirect must stay on its origin`);

@@ -1,6 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 import worker from "../src/index";
 import { IsolateRateLimiter } from "../src/rate-limit";
+import { LEAD_INTENTS } from "../src/validation";
 import type { D1Database, Env, WorkerDependencies } from "../src/types";
 import {
   captureAnalytics,
@@ -185,6 +186,21 @@ describe("durable lead acceptance and idempotency", () => {
     await submit(env, dependencies(), leadRequest(validLeadPayload(), { idempotencyKey: "nonce-two-0002" }));
     expect(database.count("SELECT COUNT(*) AS count FROM leads")).toBe(2);
     expect(database.count("SELECT COUNT(*) AS count FROM outbox")).toBe(4);
+  });
+
+  it("persists every published intent, including security review", async () => {
+    const database = createTestDatabase();
+    const env = testEnv(database.db);
+    for (const [index, intent] of LEAD_INTENTS.entries()) {
+      const response = await submit(env, dependencies(), leadRequest(validLeadPayload({
+        intent,
+        productId: "chronos",
+        page: "/products/chronos/",
+      }), { idempotencyKey: `intent-nonce-${String(index).padStart(4, "0")}` }));
+      expect(response.status, intent).toBe(202);
+    }
+    expect(database.count("SELECT COUNT(*) AS count FROM leads")).toBe(LEAD_INTENTS.length);
+    expect(database.count("SELECT COUNT(*) AS count FROM leads WHERE intent = 'security'")).toBe(1);
   });
 
   it("keeps a committed lead pending repair if queue publication fails", async () => {

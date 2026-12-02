@@ -37,7 +37,7 @@ const platforms: Record<string, PlatformEntry> = {
     facts: ["Live site", "Direct link", "Reference in the browser"],
     links: [
       { label: "Browse the reference", href: "https://sourcecraft.digitracks.net/explore/", note: "Terms, clauses and the comparisons behind them." },
-      { label: "Compare terms", href: "https://sourcecraft.digitracks.net/compare/", note: "Put two terms side by side before you use either." },
+      { label: "Public index", href: "https://sourcecraft.digitracks.net/explore/", note: "Search every public identifier and check its review status." },
       { label: "Regional notes", href: "https://sourcecraft.digitracks.net/regions/", note: "India, the United States, the United Kingdom and California." }
     ]
   },
@@ -45,7 +45,7 @@ const platforms: Record<string, PlatformEntry> = {
     key: "learnpmo",
     name: "LearnPMO",
     label: "Project delivery",
-    href: "https://learnpmo.digitracks.net/",
+    href: "https://learnpmo.digitracks.net/dashboard/",
     domain: "learnpmo.digitracks.net",
     accent: "#cfe5d7",
     icon: "/brand/platform-learnpmo.webp",
@@ -56,10 +56,10 @@ const platforms: Record<string, PlatformEntry> = {
     ],
     facts: ["Live site", "Direct link", "Progress kept in the browser"],
     links: [
-      { label: "Lessons", href: "https://learnpmo.digitracks.net/lessons", note: "The academy sequence, from charter to closure." },
-      { label: "Mock exams", href: "https://learnpmo.digitracks.net/exams", note: "Sit a paper and see the reasoning behind each answer." },
-      { label: "Industries practice", href: "https://learnpmo.digitracks.net/industries", note: "Apply the method to a sector's own delivery model." },
-      { label: "Document templates", href: "https://learnpmo.digitracks.net/documents", note: "Charters, registers and logs you can take into the work." }
+      { label: "Lessons", href: "https://learnpmo.digitracks.net/lessons/", note: "The academy sequence, from charter to closure." },
+      { label: "Mock exams", href: "https://learnpmo.digitracks.net/exams/", note: "Sit a paper and see the reasoning behind each answer." },
+      { label: "Industries practice", href: "https://learnpmo.digitracks.net/industries/", note: "Apply the method to a sector's own delivery model." },
+      { label: "Document templates", href: "https://learnpmo.digitracks.net/documents/", note: "Charters, registers and logs you can take into the work." }
     ]
   },
   "/procuresherpa/": {
@@ -118,7 +118,7 @@ if (!platform) throw new Error(`No launch entry for ${route.path}`);
 <section class="ll-hero" aria-labelledby="ll-title" style={`--ll-accent: ${platform.accent}`}>
   <div class="shell ll-hero__grid">
     <div class="ll-hero__copy">
-      <img class="ll-hero__mark" src={platform.icon} alt="" width="56" height="56" />
+      <img class="ll-hero__mark" src={platform.icon} alt={`${platform.name} platform mark`} width="56" height="56" />
       <p class="t-label"><span class="signal-dot" aria-hidden="true"></span>Digi Tracks learning / {platform.label}</p>
       <h1 id="ll-title">Open {platform.name}.<br><em>The live site, one click away.</em></h1>
       <p class="ll-hero__lede">{platform.lede}</p>
@@ -183,8 +183,9 @@ if (!platform) throw new Error(`No launch entry for ${route.path}`);
     <div><p class="t-label">Boundary</p><h2 id="ll-boundary-title">The platform does the work.</h2></div>
     <div class="ll-boundary__body">
       <p>{platform.name} runs at its own address, with its own navigation, search and lessons.</p>
-      <p>Work you save in {platform.name} — progress, notes, calculations — is kept in your browser on this device.</p>
-      <Button href={platform.href} external ctaId="open-live-platform">Open {platform.name}</Button>
+      <p>Work you save in {platform.name} — progress, notes, calculations — is kept in your browser on this device. Opening this page does not enrol a learner, issue credentials or grant access to a paid cohort; enrolment and credential decisions sit with the live platform and its operator.</p>
+      <p>This public page is a directory entry, not a substitute for the platform. It explains what the platform covers and how to reach it, then hands over to the live service for the actual lesson, assessment or saved record.</p>
+      <div class="button-row"><Button href={platform.href} external ctaId="open-live-platform">Open {platform.name}</Button><Button href="/contact/?intent=learning" variant="secondary" ctaId="request-learning-access">Ask about learning access</Button></div>
     </div>
   </div>
 </section>
@@ -196,7 +197,7 @@ if (!platform) throw new Error(`No launch entry for ${route.path}`);
       {others.map(([path, entry]) => (
         <li>
           <a href={path} data-live>
-            <img class="ll-others__icon" src={entry.icon} alt="" width="40" height="40" loading="lazy" />
+            <img class="ll-others__icon" src={entry.icon} alt={`${entry.name} platform mark`} width="40" height="40" loading="lazy" />
             <span class="t-label">{entry.label}</span>
             <strong>{entry.name}</strong>
             <span class="ll-others__arrow" aria-hidden="true">→</span>

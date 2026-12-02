@@ -22,7 +22,7 @@ export function buildHeadFields(meta: HeadMeta): HeadField[] {
   const fields: HeadField[] = [
     { name: "title", content: meta.title },
     { name: "meta", key: "description", content: meta.description },
-    { name: "meta", key: "robots", content: indexable ? "index, follow" : "noindex, follow" }
+    { name: "meta", key: "robots", content: indexable ? "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" : "noindex, follow" }
   ];
 
   if (!indexable) return fields;
@@ -45,7 +45,8 @@ export function buildHeadFields(meta: HeadMeta): HeadField[] {
       { name: "meta", key: "twitter:card", content: "summary_large_image" },
       { name: "meta", key: "twitter:title", content: meta.title },
       { name: "meta", key: "twitter:description", content: meta.description },
-      { name: "meta", key: "twitter:image", content: meta.ogImage }
+      { name: "meta", key: "twitter:image", content: meta.ogImage },
+      { name: "meta", key: "twitter:image:alt", content: meta.ogImageAlt ?? meta.title }
     );
   }
 

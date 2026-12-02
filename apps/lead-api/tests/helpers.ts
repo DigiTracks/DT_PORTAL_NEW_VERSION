@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 import { afterEach, vi } from "vitest";
 import { storeLead, type LeadRecord } from "../src/leads";
@@ -70,7 +70,10 @@ export function createTestDatabase(): TestDatabase {
   const sqlite = new DatabaseSync(":memory:");
   openDatabases.push(sqlite);
   sqlite.exec("PRAGMA foreign_keys = ON");
-  sqlite.exec(readFileSync(new URL("../migrations/0001_lead_delivery.sql", import.meta.url), "utf8"));
+  const migrations = new URL("../migrations/", import.meta.url);
+  for (const file of readdirSync(migrations).filter((name) => name.endsWith(".sql")).sort()) {
+    sqlite.exec(readFileSync(new URL(file, migrations), "utf8"));
+  }
   const db: D1Database = {
     prepare<T>(query: string): D1Statement<T> {
       return new SqliteStatement<T>(sqlite, query);

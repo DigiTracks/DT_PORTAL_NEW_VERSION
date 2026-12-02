@@ -20071,6 +20071,23 @@ export const governedContent = [
     ]
   },
   {
+    "id": "sourcecraft:/regions/",
+    "title": "Regional context packs | Source Craft",
+    "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
+    "editorialStatus": "in_review",
+    "rightsStatus": "permission-required",
+    "provenance": {
+      "source": "inventories/routes.json:sourcecraft:/regions/",
+      "owner": "UNKNOWN — owner input required",
+      "licence": "All rights reserved; migration permission not supplied"
+    },
+    "claimIds": [
+      "CLM-013",
+      "CLM-014",
+      "CLM-035"
+    ]
+  },
+  {
     "id": "sourcecraft:/regions/GB-ENG/",
     "title": "England regional pack | Source Craft",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",

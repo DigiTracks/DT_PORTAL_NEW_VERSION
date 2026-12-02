@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-11-27T17:23:26.572Z",
+  "generatedAt": "2026-12-02T19:25:41.121Z",
   "origins": [
     {
       "origin": "portal",
       "htmlFiles": 63,
-      "inlineScriptHashes": 67,
-      "cspBytes": 4055
+      "inlineScriptHashes": 7,
+      "cspBytes": 815
     },
     {
       "origin": "learn",
       "htmlFiles": 9,
-      "inlineScriptHashes": 12,
-      "cspBytes": 1085
+      "inlineScriptHashes": 4,
+      "cspBytes": 653
     },
     {
       "origin": "sourcecraft",
       "htmlFiles": 142,
-      "inlineScriptHashes": 12,
-      "cspBytes": 1085
+      "inlineScriptHashes": 7,
+      "cspBytes": 815
     },
     {
       "origin": "procuresherpa",
       "htmlFiles": 2,
-      "inlineScriptHashes": 7,
-      "cspBytes": 815
+      "inlineScriptHashes": 6,
+      "cspBytes": 761
     },
     {
       "origin": "learnpmo",
       "htmlFiles": 30,
-      "inlineScriptHashes": 16,
-      "cspBytes": 1301
+      "inlineScriptHashes": 5,
+      "cspBytes": 707
     },
     {
       "origin": "hcmfusion",
-      "htmlFiles": 626,
-      "inlineScriptHashes": 7,
-      "cspBytes": 815
+      "htmlFiles": 599,
+      "inlineScriptHashes": 4,
+      "cspBytes": 653
     }
   ]
 }

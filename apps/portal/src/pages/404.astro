@@ -6,7 +6,7 @@ import "@digitracks/ui/styles/base.css";
 import commonStyles from "@digitracks/ui/styles/portal-common.css?inline";
 
 const popular = [
-  { name: "MIND ONE Professional", href: "/products/mindone-pro/", note: "Interview practice, Basic and Professional editions" },
+  { name: "MIND ONE Complete", href: "/products/mindone-pro/", note: "Interview practice, Basic and Complete editions" },
   { name: "Vedik", href: "/products/vedik/", note: "Admissions, learning and placement" },
   { name: "Vertex", href: "/products/vertex/", note: "Project and procurement management" },
   { name: "Chronos", href: "/products/chronos/", note: "Clinic operations and records" }
@@ -22,7 +22,7 @@ const paths = [
 ];
 ---
 
-<SiteLayout title="Page not found | DigiTracks" description="This page does not exist." origin="https://digitracks.net/" indexable={false} pageStyles={commonStyles}>
+<SiteLayout title="Page not found | DigiTracks" description="This page does not exist." origin="https://digitracks.net" indexable={false} pageStyles={commonStyles}>
   <PageHero id="not-found-title" title="This page is not here." eyebrow="404" lede="The address may be wrong, or the page may have moved. Search the catalogue, or start from one of the paths below." compact>
     <Button href="/products/">Browse products</Button>
     <Button href="/" variant="secondary">Return home</Button>

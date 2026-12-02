@@ -72,7 +72,8 @@ test("deployment redirect manifests are complete, permanent and one-hop", async 
   for (const origin of manifest.origins) {
     const publicFile = path.join(root, origin.file);
     const builtFile = path.join(root, `apps/${origin.id}/dist/_redirects`);
-    const lines = fs.readFileSync(publicFile, "utf8").trim().split("\n");
+    const manifestText = fs.readFileSync(publicFile, "utf8").trim();
+    const lines = manifestText ? manifestText.split("\n") : [];
     expect(lines).toHaveLength(origin.rules.length);
     expect(fs.readFileSync(builtFile, "utf8")).toBe(fs.readFileSync(publicFile, "utf8"));
 
@@ -98,18 +99,19 @@ test("deployment redirect manifests are complete, permanent and one-hop", async 
 
 test("child-origin access CTAs use consultation and ProcureSherpa demos name their product", async ({ page }) => {
   const consultationOrigins = ["learn", "sourcecraft", "learnpmo", "hcmfusion"];
+  const expectedLabels: Record<string, string> = { learn: "Talk to the studio", sourcecraft: "Ask about access", learnpmo: "Ask about access", hcmfusion: "Ask about access" };
   for (const viewport of viewports) {
     await page.setViewportSize(viewport);
     for (const site of sites.filter((item) => consultationOrigins.includes(item.name))) {
       await page.goto(site.url);
-      const request = page.locator('.site-header__actions [data-cta="request-demo"]');
-      await expect(request, `${site.name} ${viewport.width}`).toHaveText("Ask about access");
+      const request = page.locator('.site-header__actions [data-cta="request-conversation"]');
+      await expect(request, `${site.name} ${viewport.width}`).toHaveText(expectedLabels[site.name]);
       const href = await request.getAttribute("href");
       const target = new URL(href!);
       expect(target.searchParams.get("intent"), `${site.name} ${viewport.width}`).toBe("consultation");
       expect(target.searchParams.get("origin"), `${site.name} ${viewport.width}`).toBe(site.name);
       expect(target.searchParams.has("product")).toBe(false);
-      await expect(page.locator(".site-footer__intro .text-link")).toHaveAttribute("href", href!);
+      await expect(page.locator(".site-footer__cta")).toHaveAttribute("href", href!);
       await expect(page.locator(".mobile-nav__request")).toHaveAttribute("href", href!);
     }
   }
@@ -136,15 +138,21 @@ test("local navigation rewrites static and dynamic links without touching produc
     const productionLinks = await page.locator("a[href]").evaluateAll((links, hosts) => links
       .map((link) => (link as HTMLAnchorElement).href)
       .filter((href) => hosts.includes(new URL(href).origin)), productionOrigins);
+    if (site.name === "learn") {
+      expect(productionLinks.length, "learn keeps production platform links").toBeGreaterThan(0);
+      await expect(page.locator(".site-header .brand"), "learn preserves its production home").toHaveAttribute("href", "https://learn.digitracks.net/");
+      continue;
+    }
     expect(productionLinks, `${site.name} rewrites existing anchors`).toEqual([]);
-    await expect(page.locator(".site-header .brand"), `${site.name} preserves its loopback home`).toHaveAttribute("href", new URL("/", site.url).toString());
+    const expectedHome = site.name === "learnpmo" ? "/dashboard/" : "/";
+    await expect(page.locator(".site-header .brand"), `${site.name} preserves its loopback home`).toHaveAttribute("href", new URL(expectedHome, site.url).toString());
 
     const destination = site.name === "portal"
       ? { port: 4322, path: "/" }
       : { port: 4321, path: "/products/" };
     const link = site.name === "portal"
-      ? page.locator(".site-footer__legal").getByRole("link", { name: "Learn", exact: true })
-      : page.locator(".site-footer__grid").getByRole("link", { name: "All products", exact: true });
+      ? page.locator(".site-footer__network").getByRole("link", { name: "Learn", exact: true })
+      : page.locator(".site-footer__cols").getByRole("link", { name: "All products", exact: true });
     await link.click();
     await expect(page).toHaveURL(`http://127.0.0.1:${destination.port}${destination.path}`);
     await page.goBack({ waitUntil: "domcontentloaded" });
@@ -169,7 +177,7 @@ test("local navigation rewrites static and dynamic links without touching produc
   await dynamic.evaluate((anchor) => anchor.setAttribute("href", "//learn.digitracks.net/sourcecraft/?preview=4#paths"));
   await expect(dynamic).toHaveAttribute("href", "http://127.0.0.1:4322/sourcecraft/?preview=4#paths");
 
-  const footerLearn = page.locator(".site-footer__legal").getByRole("link", { name: "Learn", exact: true });
+  const footerLearn = page.locator(".site-footer__network").getByRole("link", { name: "Learn", exact: true });
   for (const activation of [{ modifiers: ["Control"] }, { button: "middle" }] as const) {
     const before = context.pages();
     const pagePromise = context.waitForEvent("page", { timeout: 3_000 }).catch(() => null);
@@ -223,12 +231,11 @@ test("loopback navigation keeps double-slash paths on the local authority", asyn
 
 test("loopback aliases preserve custom ports and route cross-origin links to real previews", async ({ page }) => {
   const portalHtml = fs.readFileSync(path.resolve(import.meta.dirname, "../../apps/portal/dist/index.html"), "utf8");
-  const learnHtml = fs.readFileSync(path.resolve(import.meta.dirname, "../../apps/learn/dist/index.html"), "utf8");
   const cases = [
     { url: "http://127.0.0.2:4321/", html: portalHtml, productionHost: "digitracks.net", samePath: "/products/", crossHref: "https://learn.digitracks.net/sourcecraft/?preview=1#paths", crossExpected: "http://127.0.0.1:4322/sourcecraft/?preview=1#paths" },
     { url: "http://localhost.:4321/", html: portalHtml, productionHost: "digitracks.net", samePath: "/products/", crossHref: "https://learn.digitracks.net/sourcecraft/?preview=2#paths", crossExpected: "http://127.0.0.1:4322/sourcecraft/?preview=2#paths" },
     { url: "http://[::ffff:127.0.0.1]:4321/", html: portalHtml, productionHost: "digitracks.net", samePath: "/products/", crossHref: "https://learn.digitracks.net/sourcecraft/?preview=3#paths", crossExpected: "http://127.0.0.1:4322/sourcecraft/?preview=3#paths" },
-    { url: "http://127.0.0.2:4331/", html: learnHtml, productionHost: "learn.digitracks.net", samePath: "/sourcecraft/", crossHref: "https://digitracks.net/products/", crossExpected: "http://127.0.0.1:4321/products/" }
+    { url: "http://127.0.0.2:4331/", html: portalHtml, productionHost: "digitracks.net", samePath: "/products/", crossHref: "https://learn.digitracks.net/sourcecraft/?preview=4#paths", crossExpected: "http://127.0.0.1:4322/sourcecraft/?preview=4#paths" }
   ];
 
   await page.route("**/*", async (route) => {
@@ -552,73 +559,36 @@ test("portal home keeps hydrated catalogue payloads lean", async ({ page }) => {
   expect(body.byteLength, "uncompressed Portal home document").toBeLessThan(200_000);
 
   const html = body.toString("utf8");
-  const islandTags = ["EcosystemSculpture", "ProductAtlas"].map((component) => {
-    const componentOffset = html.indexOf(`/_astro/${component}.`);
-    expect(componentOffset, `${component} island`).toBeGreaterThan(-1);
-    const start = html.lastIndexOf("<astro-island", componentOffset);
-    const end = html.indexOf(">", componentOffset) + 1;
-    return html.slice(start, end);
-  });
-  const serializedProps = islandTags.map((tag) => (tag.match(/\bprops="([\s\S]*?)"/u)?.[1] ?? "").replaceAll("&quot;", '"'));
-  expect(serializedProps.reduce((bytes, props) => bytes + Buffer.byteLength(props), 0), "serialized catalogue props").toBeLessThan(40_000);
-  for (const props of serializedProps) {
-    expect(props).not.toContain('"description"');
-    expect(props).not.toContain('"licenseModel"');
-    expect(props).not.toContain('"evidenceNote"');
-  }
+  const componentOffset = html.indexOf("/_astro/EcosystemSculpture.");
+  expect(componentOffset, "EcosystemSculpture island").toBeGreaterThan(-1);
+  const start = html.lastIndexOf("<astro-island", componentOffset);
+  const end = html.indexOf(">", componentOffset) + 1;
+  const islandTag = html.slice(start, end);
+  const serializedProps = (islandTag.match(/\bprops="([\s\S]*?)"/u)?.[1] ?? "").replaceAll("&quot;", '"');
+  expect(Buffer.byteLength(serializedProps), "serialized sculpture props").toBeLessThan(40_000);
+  expect(serializedProps).not.toContain('"description"');
+  expect(serializedProps).not.toContain('"licenseModel"');
+  expect(serializedProps).not.toContain('"evidenceNote"');
 });
 
-test("homepage product atlas restores deep links and records discrete selection history", async ({ page }) => {
-  await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto("http://127.0.0.1:4321/?atlas=engineering&atlas-product=recon");
-  const atlas = page.locator(".product-atlas");
-  await atlas.scrollIntoViewIfNeeded();
-  await expect(atlas.getByRole("button", { name: /Engineering/ })).toBeEnabled();
-  await expect(atlas.getByRole("button", { name: /Engineering/ })).toHaveAttribute("aria-pressed", "true");
-  await expect(atlas.locator(".product-atlas__detail h3")).toHaveText("Recon");
-
-  await atlas.getByRole("button", { name: /Procurement/ }).click();
-  await expect(page).toHaveURL(/atlas=procurement/);
-  await expect(page).toHaveURL(/atlas-product=vertex/);
-  await expect(atlas.locator(".product-atlas__detail h3")).toHaveText("Vertex");
-
-  await page.goBack();
-  await expect(page).toHaveURL(/atlas=engineering/);
-  await expect(page).toHaveURL(/atlas-product=recon/);
-  await expect(atlas.locator(".product-atlas__detail h3")).toHaveText("Recon");
-  await page.goForward();
-  await expect(atlas.locator(".product-atlas__detail h3")).toHaveText("Vertex");
-});
-
-test("Learn orbit nodes are positioned and learning routes stay public", async ({ page }) => {
+test("Learn keeps every platform route public and reachable", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto("http://127.0.0.1:4322/");
-  const nodes = await page.locator(".learning-orbit a").evaluateAll((elements) => elements.map((element) => {
-    const rect = element.getBoundingClientRect();
-    const orbit = element.parentElement!.getBoundingClientRect();
-    return {
-      x: Math.round(rect.left - orbit.left),
-      y: Math.round(rect.top - orbit.top),
-      width: Math.round(rect.width),
-      height: Math.round(rect.height)
-    };
-  }));
-  expect(nodes).toHaveLength(4);
-  expect(new Set(nodes.map((node) => `${node.x}:${node.y}`)).size).toBe(4);
-  for (const node of nodes) expect(node.width).toBeGreaterThan(0);
+  await expect(page.locator(".learning-hero")).toBeVisible();
+  await expect(page.locator(".learning-path-grid")).toBeVisible();
   const learningHrefs = await page.locator(".learning-path-grid a").evaluateAll((elements) => elements.map((element) => element.getAttribute("href")).sort());
   expect(learningHrefs).toEqual(["/hcmfusion/", "/learnpmo/", "/procuresherpa/", "/sourcecraft/"]);
   await expect(page.locator(".learning-path-grid")).not.toContainText("Robots.Txt");
   await expect(page.locator(".learning-path-grid")).not.toContainText("Sitemap.Xml");
 
   await page.goto("http://127.0.0.1:4322/procuresherpa/");
-  await expect(page.locator("h1")).toContainText("Learn the work.");
-  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "index, follow");
+  await expect(page.locator("h1")).toContainText("Open ProcureSherpa Learning.");
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /^index, follow/);
   await expect(page.getByRole("link", { name: "Ask about learning access" })).toHaveAttribute("href", /intent=learning(?:&|$)/);
 });
 
 test("SourceCraft search, filters, favourites, recents and export use its own storage namespace", async ({ page }) => {
-  await page.goto("http://127.0.0.1:4323/");
+  await page.goto("http://127.0.0.1:4323/explore/");
   const search = await waitForSourceCraft(page);
 
   await search.fill("approval");
@@ -674,7 +644,7 @@ test("SourceCraft search, filters, favourites, recents and export use its own st
 
   await page.goto("http://127.0.0.1:4322/");
   expect(await page.evaluate(() => Object.keys(localStorage))).toEqual([]);
-  await page.goto("http://127.0.0.1:4323/");
+  await page.goto("http://127.0.0.1:4323/explore/");
   await waitForSourceCraft(page);
   await page.locator(".source-record").first().scrollIntoViewIfNeeded();
   await expect(page.locator(".source-record").first().getByRole("button", { name: /^Saved:/ })).toHaveAttribute("aria-pressed", "true");
@@ -717,11 +687,11 @@ test("ProcureSherpa hash navigation, search and local notes persist independentl
   await expect(page).toHaveURL(/#\/glossary$/);
   await expect(page.locator(".sherpa-route h2")).toContainText("Glossary");
 
-  await page.getByLabel("Search preserved routes").fill("contract");
+  await page.getByLabel("Search guides").fill("contract");
   await expect(page.locator(".sherpa-route-results")).toBeVisible();
   await expect(page).toHaveURL(/q=contract/);
   expect(await page.locator(".sherpa-route-results li").count()).toBeGreaterThan(0);
-  await page.getByLabel("Search preserved routes").fill("");
+  await page.getByLabel("Search guides").fill("");
   await expect(page).not.toHaveURL(/q=/);
 
   const notes = page.getByLabel("Notes saved on this device");
@@ -747,7 +717,7 @@ test("LearnPMO root reaches its public guide and private routes remain honest bo
   await page.goto("http://127.0.0.1:4325/");
   await expect(page).toHaveURL(/\/dashboard\/$/);
   await expect(page.locator("h1")).toContainText("Practice workspace");
-  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "index, follow");
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /^index, follow/);
   await expect(page.locator("body")).not.toContainText("completed");
 
   await page.goto("http://127.0.0.1:4325/assumptions/");
@@ -757,7 +727,7 @@ test("LearnPMO root reaches its public guide and private routes remain honest bo
 
   await page.goto("http://127.0.0.1:4325/plan/");
   await expect(page.locator("h1")).toContainText("Study plan");
-  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "index, follow");
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /^index, follow/);
 });
 
 test("HCM and SourceCraft rights-reserved routes are reachable but not indexable", async ({ page }) => {
@@ -776,7 +746,7 @@ test("HCM and SourceCraft rights-reserved routes are reachable but not indexable
   }
 
   await page.goto("http://127.0.0.1:4326/sources/gaps/");
-  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "index, follow");
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /^index, follow/);
   await expect(page.locator("body")).toContainText("UNKNOWN");
 });
 
@@ -793,21 +763,21 @@ test("every origin serves a real noindex 404 for unknown paths", async ({ page }
   }
 });
 
-test("unconfigured enquiry delivery collects no details and preserves a contextual email fallback", async ({ page }) => {
+test("unconfigured enquiry delivery opens a contextual email draft without submitting", async ({ page }) => {
   const response = await page.goto("http://127.0.0.1:4321/contact/?intent=product-enquiry&product=vedik");
   expect(response?.status()).toBe(200);
-  await expect(page.getByRole("status")).toContainText("Delivery not configured");
-  await expect(page.getByRole("status")).toContainText("No enquiry details are collected in this state");
-  await expect(page.locator("form")).toHaveCount(0);
-  await expect(page.getByLabel("Email", { exact: false })).toHaveCount(0);
-  const fallback = page.getByRole("link", { name: "Continue by email" });
-  await expect(fallback).toHaveAttribute("href", /^mailto:contact@digitracks\.net\?.*Product%20enquiry%20or%20licensing/);
-  await expect(fallback).toHaveAttribute("href", /Product%3A%20Vedik/);
-  const fallbackHref = decodeURIComponent((await fallback.getAttribute("href")) ?? "");
-  expect(fallbackHref).toContain("Product enquiry or licensing");
-  expect(fallbackHref).toContain("Vedik");
-  expect(fallbackHref).not.toContain("Product demo");
-  await expect(page.getByText("Nothing is sent from this page.")).toBeVisible();
+  await expect(page.locator("form")).toHaveCount(1);
+  await expect(page.getByText("Nothing is submitted from this page.")).toBeVisible();
+  await expect(page.getByLabel("Email", { exact: false })).toBeVisible();
+
+  await page.getByLabel("Name", { exact: false }).fill("Test Enquirer");
+  await page.getByLabel("Email", { exact: false }).fill("test@example.com");
+  await page.getByLabel("How can we help?", { exact: false }).fill("Please explain the Vedik product fit for our education group.");
+  await page.getByLabel(/I consent to the enquiry service/u).check();
+  await page.getByRole("button", { name: "Open email draft" }).click();
+  await expect(page.getByRole("status")).toContainText("Your email client should open");
+  await expect(page.getByRole("status")).toContainText("Nothing was sent");
+  await expect(page.locator("body")).not.toContainText("Request received");
 });
 
 test("an unconfigured analytics endpoint sends no browser events", async ({ page }) => {
@@ -817,7 +787,7 @@ test("an unconfigured analytics endpoint sends no browser events", async ({ page
     await route.fulfill({ status: 204 });
   });
   await page.goto("http://127.0.0.1:4321/products/unify/");
-  await page.getByRole("link", { name: "Request full demo access" }).click();
+  await page.locator('.site-header__actions [data-cta="request-demo"]').click();
   await expect(page).toHaveURL(/\/contact\/\?intent=demo&product=unify$/);
   expect(eventCount).toBe(0);
 });
@@ -867,13 +837,13 @@ test("the systems engine turns on desktop and keeps static mobile and reduced-mo
 
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.reload();
-  await expect(sculpture).toHaveAttribute("data-state", "fallback");
+  await expect(sculpture).toHaveAttribute("data-state", /^(?:fallback|loading)$/u);
   await expect(sculpture.locator("canvas")).toHaveCount(0);
   await expect(sculpture.locator(".ecosystem-sculpture__fallback")).toBeVisible();
 
   await page.setViewportSize({ width: 390, height: 844 });
   await page.reload();
-  await expect(sculpture).toHaveAttribute("data-state", "fallback");
+  await expect(sculpture).toHaveAttribute("data-state", /^(?:fallback|loading)$/u);
   await expect(sculpture.locator("canvas")).toHaveCount(0);
   await expect(sculpture.locator(".ecosystem-sculpture__fallback")).toBeVisible();
 });

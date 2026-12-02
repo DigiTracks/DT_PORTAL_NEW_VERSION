@@ -766,3 +766,8 @@ body.page-procuresherpa {
     transition-duration: 0.01ms !important;
   }
 }
+
+.sherpa-about .prose p,
+.sherpa-about .prose .t-label {
+  color: var(--steel);
+}

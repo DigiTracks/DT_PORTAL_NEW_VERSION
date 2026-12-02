@@ -34,6 +34,14 @@ const gaps = [
         <article><span>04</span><h2>Approve the claim.</h2><p>Only then may a release note describe availability, parity or assessment behavior. Until that evidence exists, the honest status is UNKNOWN.</p></article>
       </div>
     )}
+    {isGaps ? <div class="prose hcm-gap-notes">
+      <h2>How a gap is closed.</h2>
+      <p>A gap closes when an owner supplies the missing evidence and the record is updated: the authorised source, the permission covering the exact material, the parity fixture or the assessment policy. A verbal assurance is not enough to change a public status.</p>
+      <p>Each closure is reviewed against the claim it supports. Migration permission does not prove application parity; a parity fixture does not grant republication rights; an assessment policy does not create a tenant service. The register keeps those claims separate on purpose.</p>
+      <h2>What you can still use.</h2>
+      <p>The home page and this register are public and indexable. They explain the boundary and give a route to the owner. Preserved concept pages remain reachable for link stability but stay out of search until their evidence is complete.</p>
+      <p>If you need a specific concept, release note or assessment, ask for the authorised source rather than treating a preserved page as the current material. The contact route records the request against the relevant gap.</p>
+    </div> : null}
     <div class="hcm-evidence-page__cta"><div><p class="t-label">Owner input</p><h2>Close the gap with evidence.</h2></div><Button href="https://digitracks.net/contact/?intent=consultation&origin=hcmfusion" variant="secondary">Discuss authorised source material</Button></div>
   </div>
 </section>

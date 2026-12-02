@@ -419,6 +419,7 @@ section[id],
 .brand {
   display: inline-flex;
   min-width: 0;
+  min-height: 24px;
   align-items: center;
   justify-self: start;
   flex-wrap: wrap;
@@ -1498,8 +1499,8 @@ nav.breadcrumbs.shell {
   line-height: 1;
   color: var(--signal);
   font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.14em;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
@@ -1684,7 +1685,7 @@ html[data-origin] {
   background: rgb(198 212 230 / 6%);
   color: rgb(214 225 240 / 92%);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   letter-spacing: 0.06em;
   text-decoration: none;
   transition: border-color 200ms ease, background 200ms ease, transform 200ms var(--ease-out), color 200ms ease;
@@ -1746,7 +1747,7 @@ html[data-origin] {
 .site-footer__copy {
   color: rgb(198 212 230 / 70%);
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   letter-spacing: 0.08em;
 }
 .site-footer__policies {
@@ -1758,7 +1759,7 @@ html[data-origin] {
 .site-footer__policies a {
   color: rgb(202 216 235 / 88%);
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   text-decoration: none;
@@ -1774,7 +1775,7 @@ html[data-origin] {
   border-radius: 999px;
   color: var(--signal);
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   text-decoration: none;

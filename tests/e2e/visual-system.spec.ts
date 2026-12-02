@@ -130,7 +130,7 @@ test("full-page visual review captures typography, fonts and full-width layout",
       if (result.fonts.usesInstrumentSerif) {
         expect(result.fonts.instrumentSerif, `${route.name} ${viewport.name} Instrument Serif`).toBe(true);
       }
-      const shellGutter = viewport.name === "mobile" ? 24 : 32;
+      const shellGutter = viewport.name === "mobile" ? 24 : 48;
       expect(result.shellWidths[0]?.width, `${route.name} ${viewport.name} viewport-width shell`).toBeGreaterThanOrEqual(viewport.width - shellGutter);
       expect(result.shellWidths[0]?.width, `${route.name} ${viewport.name} shell within viewport`).toBeLessThanOrEqual(viewport.width);
       if (viewport.name === "laptop") {

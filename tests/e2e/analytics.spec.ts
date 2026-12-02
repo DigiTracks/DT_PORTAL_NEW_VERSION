@@ -17,7 +17,7 @@ async function captureExports(page: Page, failTransport = false) {
 
 test("SourceCraft favourite export emits only its resource ID even when telemetry fails", async ({ page }) => {
   const analytics = await captureExports(page, true);
-  await page.goto("http://127.0.0.1:4333/");
+  await page.goto("http://127.0.0.1:4333/explore/");
   const search = page.getByLabel("Search the public index");
   await search.scrollIntoViewIfNeeded();
   await expect(search).toBeEnabled();

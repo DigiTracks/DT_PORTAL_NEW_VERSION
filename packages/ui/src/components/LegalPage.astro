@@ -58,7 +58,7 @@ const privacy = [
   {
     heading: "Retention",
     body: [
-      "Enquiry records are kept while the conversation is active and for a reasonable period afterwards so that we can pick the thread back up, then deleted or anonymised.",
+      "Enquiry records are kept while the conversation is active and for up to 24 months after the last contact, then deleted or anonymised. Records still awaiting delivery are retained only until delivery succeeds or fails.",
       "Site logs are kept for a short operational window and then removed."
     ]
   },
@@ -162,11 +162,35 @@ const terms = [
   }
 ];
 
-const sections = isPrivacy ? privacy : terms;
-const title = isPrivacy ? "Privacy Policy" : "Terms of Use";
-const lede = isPrivacy
-  ? "What we collect when you use this site, why we collect it, and the rights you have over it."
-  : "The rules for using this website, and how they relate to the licence you sign for a product.";
+const isLearning = route.origin === "learn";
+const learningPrivacy = [
+  { heading: "This notice", body: ["This notice covers the Digi Tracks Learning directory at learn.digitracks.net. The four learning platforms it links to run on their own addresses and publish their own privacy notices."] },
+  { heading: "What this site stores", body: ["The directory does not create an account, set an advertising profile or ask for learner records. Interface preferences and any saved-work state used by a practice tool stay in your browser on this device.", "Clearing site data removes that local state. The studio cannot recover a record that your browser has deleted."] },
+  { heading: "Enquiries", body: ["If you contact the studio, we receive the details you choose to send: your name, work email, organisation and the platform or workflow you name. We use them to answer the enquiry and keep a record while the conversation is active.", "Do not send passwords, tenant data, employee records, assessment answers or other protected material through the public form."] },
+  { heading: "Analytics and hosting", body: ["The site is served by a hosting provider that processes request logs for delivery, security and fault diagnosis. Aggregate page views may be recorded without building an individual advertising profile.", "We do not sell enquiry details. Service providers act on our instructions and are bound by confidentiality."] },
+  { heading: "Your choices", body: ["You can ask for a copy of the enquiry information we hold, ask us to correct or delete it, or object to how we use it. Use the contact page and mark the request as privacy-related.", "If you are not satisfied with our response, you can complain to your national data protection authority."] }
+];
+const learningTerms = [
+  { heading: "About these learning terms", body: ["These terms cover the public Digi Tracks Learning directory and the free study material linked from it. They do not replace the terms of SourceCraft, LearnPMO, ProcureSherpa Learning or HCM Fusion, which apply when you open those platforms."] },
+  { heading: "What is free to use", body: ["You may read the public guides, follow links to the live platforms and use practice tools made available without an account. No enrolment, credential or paid cohort access is created by visiting this directory."] },
+  { heading: "Saved work and progress", body: ["Practice notes, calculations and progress may be stored in your browser. They are not a certified record, are not visible to an employer and disappear if you clear site data or change device.", "Do not rely on local state as the only copy of work you need to keep."] },
+  { heading: "Acceptable use", body: ["Do not use the learning material to break the law, infringe another person's rights, probe systems you do not own or extract content at scale. Do not present a practice result as an accredited qualification."] },
+  { heading: "Content and ownership", body: ["The directory text and design belong to Digi Tracks or are used with permission. Platform lessons, term records and assessment material remain the property of their respective owners and may be subject to separate rights.", "You may quote a short passage with attribution. For republication or commercial reuse, ask for the rights position in writing."] },
+  { heading: "Availability and changes", body: ["Pages may be corrected, replaced or withdrawn as review evidence changes. A preserved address is not a promise that the underlying lesson or term remains current."] }
+];
+const sections = isLearning
+  ? (isPrivacy ? learningPrivacy : learningTerms)
+  : (isPrivacy ? privacy : terms);
+const title = isPrivacy
+  ? (isLearning ? "Learning privacy notice" : "Privacy Policy")
+  : (isLearning ? "Learning terms and acceptable use" : "Terms of Use");
+const lede = isLearning
+  ? (isPrivacy
+    ? "What the learning directory stores on your device, what an enquiry sends, and the choices you have."
+    : "The rules for the free learning directory, its saved work and the platforms it links to.")
+  : (isPrivacy
+    ? "What we collect when you use this site, why we collect it, and the rights you have over it."
+    : "The rules for using this website, and how they relate to the licence you sign for a product.");
 ---
 
 <article class="legal">
@@ -175,7 +199,7 @@ const lede = isPrivacy
       <p class="t-label">Legal / {isPrivacy ? "Privacy" : "Terms"}</p>
       <h1 id="page-title">{title}</h1>
       <p class="legal-hero__lede">{lede}</p>
-      <p class="legal-hero__meta">Last updated {updated} · Applies to the Digi Tracks site and its product pages</p>
+      <p class="legal-hero__meta">Last updated {updated} · {isLearning ? "Applies to the learning directory and its public guides" : "Applies to the Digi Tracks site and its product pages"}</p>
     </div>
   </header>
   <div class="shell legal-body">
@@ -206,17 +230,17 @@ const lede = isPrivacy
   .legal-hero__inner > * { max-width: 60ch; }
   .legal-hero h1 { max-width: none; margin: 0; font-family: var(--font-display); font-size: clamp(2.8rem, 6vw, 5rem); font-weight: 500; letter-spacing: -0.05em; line-height: 0.95; color: var(--ink); }
   .legal-hero__lede { margin: 0; max-width: 54ch; color: #3f4c5e; font-size: clamp(1.02rem, 1.3vw, 1.16rem); line-height: 1.6; }
-  .legal-hero__meta { margin: 0.4rem 0 0; color: #7b8698; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; }
+  .legal-hero__meta { margin: 0.4rem 0 0; color: #7b8698; font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; }
   .legal-body { display: grid; grid-template-columns: minmax(11rem, 0.3fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); padding-block: clamp(3rem, 5vw, 5rem); align-items: start; }
   .legal-nav { position: sticky; top: 6.5rem; display: grid; gap: 0.8rem; }
   .legal-nav ol { display: grid; gap: 0.1rem; margin: 0; padding: 0; list-style: none; border-top: 1px solid rgb(13 27 46 / 14%); }
   .legal-nav a { display: flex; gap: 0.7rem; padding: 0.55rem 0; color: #4a5567; font-size: 0.88rem; line-height: 1.35; text-decoration: none; border-bottom: 1px solid rgb(13 27 46 / 8%); }
-  .legal-nav span { color: #a4781f; font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.12em; padding-top: 0.15rem; }
+  .legal-nav span { color: #a4781f; font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.12em; padding-top: 0.15rem; }
   .legal-nav a:hover { color: var(--ink); }
   .legal-content { display: grid; gap: clamp(2rem, 3vw, 2.8rem); max-width: 68ch; }
   .legal-clause { scroll-margin-top: 6rem; display: grid; gap: 0.75rem; }
   .legal-clause h2 { display: flex; gap: 0.8rem; align-items: baseline; margin: 0; font-family: var(--font-display); font-size: clamp(1.25rem, 1.8vw, 1.55rem); font-weight: 600; letter-spacing: -0.02em; color: var(--ink); }
-  .legal-clause h2 span { color: #a4781f; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.14em; }
+  .legal-clause h2 span { color: #a4781f; font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.14em; }
   .legal-clause p { margin: 0; color: #3f4c5e; line-height: 1.7; }
   .legal-foot { display: grid; gap: 1rem; justify-items: start; margin-top: 1rem; padding-top: 1.6rem; border-top: 1px solid rgb(13 27 46 / 14%); }
   .legal-foot p { margin: 0; color: #4a5567; }

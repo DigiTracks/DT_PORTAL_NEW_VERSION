@@ -6,7 +6,7 @@
 
 **Reference repository:** `/data/HomeWorks/DT-Portal-main` — read-only, never a runtime dependency
 
-**Release state:** implementation and generated-inventory review complete; the current local verification matrix passed on 27 November 2026. Repository publication is separate from deployment or cutover.
+**Release state:** implementation and generated-inventory review complete; the current local verification matrix passed on 29 November 2026. Repository publication is separate from deployment or cutover.
 
 ## 1. Architecture
 
@@ -54,19 +54,19 @@ No dependency or configuration in the old repository was changed.
 
 ## 3. Registry and URL model
 
-One generated route registry contains 2,330 records across six origins. Records include public pages, utility/private boundaries, deterministic hash routes, aliases and redirects; they are not all emitted HTML pages.
+One generated route registry contains 2,336 records across six origins. Records include public pages, utility/private boundaries, deterministic hash routes, aliases and redirects; they are not all emitted HTML pages.
 
 | Origin | Canonical base | Registry records | Baseline sitemap mappings | Indexable records | Redirect records |
 |---|---|---:|---:|---:|---:|
-| Portal | `https://digitracks.net` | 129 | 58 | 59 | 64 |
-| Learn | `https://learn.digitracks.net` | 15 | 6 | 6 | 7 |
-| SourceCraft | `https://sourcecraft.digitracks.net` | 293 | 139 | 5 | 146 |
-| ProcureSherpa | `https://procuresherpa.digitracks.net` | 545 | 1 | 1 | 2 |
-| LearnPMO | `https://learnpmo.digitracks.net` | 75 | 12 | 12 | 38 |
-| HCM Fusion | `https://hcmfusion.digitracks.net` | 1,273 | 168 | 3 | 636 |
-| **Total** |  | **2,330** | **384** | **86** | **893** |
+| Portal | `https://digitracks.net` | 131 | 58 | 62 | 61 |
+| Learn | `https://learn.digitracks.net` | 19 | 6 | 8 | 7 |
+| SourceCraft | `https://sourcecraft.digitracks.net` | 293 | 139 | 7 | 140 |
+| ProcureSherpa | `https://procuresherpa.digitracks.net` | 545 | 1 | 1 | 0 |
+| LearnPMO | `https://learnpmo.digitracks.net` | 75 | 12 | 12 | 32 |
+| HCM Fusion | `https://hcmfusion.digitracks.net` | 1,273 | 168 | 2 | 606 |
+| **Total** |  | **2,336** | **384** | **92** | **846** |
 
-The current estate verification records 869 HTML files: 86 indexable pages, 782 noindex pages and one redirect document, plus 893 redirects and 130 governed assets. The generated summary also records 1,246 governed content records; these include in-review/blocked templates and records and are distinct from emitted pages and governed assets. The difference between preserved baseline mappings and current indexable records is intentional: rights-reserved, blocked, retired or unapproved content is not promoted into search simply because its URL existed before.
+The current estate verification records 845 HTML files: 92 indexable pages, 752 noindex pages and one redirect document, plus 846 redirects and 880 governed assets. The generated summary also records 1,247 governed content records; these include in-review/blocked templates and records and are distinct from emitted pages and governed assets. The difference between preserved baseline mappings and current indexable records is intentional: rights-reserved, blocked, retired or unapproved content is not promoted into search simply because its URL existed before.
 
 Each origin owns one trailing-slash policy, sitemap, robots declaration, canonical host and 404. SourceCraft and LearnPMO have install manifests; only SourceCraft registers a service worker. Redirects are permanent, same-origin and one-hop. ProcureSherpa hash routes remain non-indexable. Stats is outside the replacement scope and remains non-indexable/unavailable in the baseline evidence.
 
@@ -289,6 +289,6 @@ Current measured local results and their limitations are in [QA_REPORT.md](QA_RE
 - `inventories/source-assets.json`
 - `inventories/generated-registry-summary.json`
 
-Current local evidence covers 2,330 route records, 869 HTML files, 86 indexable pages, 893 redirects, 37 catalogue entries and 130 governed assets. The 86-route/344-state responsive crawl found no broken links, fragment failures, CSS failures, overflow or console/page errors. Forty accessibility/browser-health checks recorded zero axe violations; the general browser suite passed 39/39; configured lead delivery passed 19 tests plus the separate production-endpoint refusal guard; analytics passed 2/2. The final Lighthouse matrix scored 98–100 across the six origins; LCP ranged from 1,004.8ms to 2,026.7ms and CLS from 0 to 0.004510.
+Current local evidence covers 2,336 route records, 845 HTML files, 92 indexable pages, 846 redirects, 37 catalogue entries and 880 governed assets. The 92-route/368-state responsive crawl found no broken links, fragment failures, CSS failures, overflow or console/page errors. Forty accessibility/browser-health checks recorded zero axe violations; the general browser suite passed 37/37; configured lead delivery passed 19 tests plus the separate production-endpoint refusal guard; analytics passed 2/2. The last recorded Lighthouse matrix scored 98–100 across the six origins; LCP ranged from 1,004.8ms to 2,026.7ms and CLS from 0 to 0.004510.
 
 Automated checks do not prove WCAG conformance, field Core Web Vitals, measured INP, production behavior, customer outcomes, commercial entitlement, live delivery or search-engine acceptance. Lighthouse INP was not measured in the recorded runs. Production credentials, real application parity, editorial permission, official MIND ONE Basic/Complete marks, commercial/provider/deployment decisions, business proof and external dashboards remain explicit owner dependencies.

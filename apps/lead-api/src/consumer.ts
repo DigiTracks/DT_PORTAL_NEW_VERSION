@@ -218,6 +218,13 @@ export async function deliverOutbox(input: {
       destination: outbox.channel,
       errorCategory: "retries_exhausted",
     });
+    console.error(JSON.stringify({
+      event: "lead_delivery_dead_letter",
+      outboxId: outbox.id,
+      channel: outbox.channel,
+      attempts: outbox.attempt_count,
+      errorCategory: result.errorCategory ?? "retries_exhausted",
+    }));
     // Keep throwing for this work item so Cloudflare can move it to the
     // configured dead-letter queue after its own bounded retry budget.
     return { outboxId: outbox.id, status: "dead_letter", retryQueue: true };

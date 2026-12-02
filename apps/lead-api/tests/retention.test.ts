@@ -38,6 +38,24 @@ describe("retention", () => {
     expect(database.count("SELECT COUNT(*) AS count FROM demo_grants WHERE id = ?", "g2")).toBe(1);
   });
 
+  it("purges closed leads after two years but keeps leads still awaiting delivery", async () => {
+    const database = createTestDatabase();
+    await seedLead(database, {}, "key-closed-old");
+    const closed = (await database.db.prepare<{ id: string }>("SELECT id FROM leads LIMIT 1").first())!;
+    await database.db.prepare("UPDATE leads SET received_at = ? WHERE id = ?").bind(iso(-731), closed.id).run();
+    await database.db.prepare("UPDATE outbox SET status = 'dead_letter' WHERE lead_id = ?").bind(closed.id).run();
+
+    await seedLead(database, {}, "key-pending-old");
+    const pending = (await database.db.prepare<{ id: string }>("SELECT id FROM leads WHERE id != ? LIMIT 1").bind(closed.id).first())!;
+    await database.db.prepare("UPDATE leads SET received_at = ? WHERE id = ?").bind(iso(-731), pending.id).run();
+
+    const result = await purgeExpiredRows(database.db, now);
+
+    expect(result.leadsPurged).toBe(1);
+    expect(database.count("SELECT COUNT(*) AS count FROM leads WHERE id = ?", closed.id)).toBe(0);
+    expect(database.count("SELECT COUNT(*) AS count FROM leads WHERE id = ?", pending.id)).toBe(1);
+  });
+
   it("keeps rows inside the window and is idempotent", async () => {
     const database = createTestDatabase();
     await seedLead(database, {}, "key-keep");

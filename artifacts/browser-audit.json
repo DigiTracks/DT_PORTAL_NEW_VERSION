@@ -1,49 +1,46 @@
 {
-  "generatedAt": "2026-11-27T00:52:23.331Z",
-  "mode": "performance",
-  "failures": [
-    "procuresherpa: Lighthouse performance 88 < 95",
-    "procuresherpa: LCP 3751.5173999999997 > 2500ms"
-  ],
+  "generatedAt": "2026-11-30T19:20:50.002Z",
+  "mode": "accessibility",
+  "failures": [],
   "performance": [
     {
       "app": "portal",
       "url": "http://127.0.0.1:4341/",
       "finalDisplayedUrl": "http://127.0.0.1:4341/",
       "scores": {
-        "performance": 98,
+        "performance": 97,
         "accessibility": 100,
         "bestPractices": 100,
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 1955.44,
+        "lcpMs": 2103.6059999999998,
         "inpMs": null,
-        "cls": 0.007338784910523828,
-        "totalBlockingTimeMs": 3.5,
-        "firstContentfulPaintMs": 1955.44,
-        "speedIndexMs": 1955.44,
-        "transferBytes": 393446,
-        "javascriptBytes": 1145.6280000000004
+        "cls": 0.006643743291664759,
+        "totalBlockingTimeMs": 0,
+        "firstContentfulPaintMs": 2103.6059999999998,
+        "speedIndexMs": 2103.6059999999998,
+        "transferBytes": 406049,
+        "javascriptBytes": 2484.044000000003
       },
       "failedAudits": [
         {
           "id": "first-contentful-paint",
-          "score": 0.85,
+          "score": 0.81,
           "title": "First Contentful Paint",
-          "displayValue": "2.0 s"
+          "displayValue": "2.1 s"
         },
         {
           "id": "largest-contentful-paint",
-          "score": 0.97,
+          "score": 0.96,
           "title": "Largest Contentful Paint",
-          "displayValue": "2.0 s"
+          "displayValue": "2.1 s"
         },
         {
           "id": "speed-index",
           "score": 0.99,
           "title": "Speed Index",
-          "displayValue": "2.0 s"
+          "displayValue": "2.1 s"
         }
       ]
     },
@@ -58,14 +55,14 @@
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 989.58545,
+        "lcpMs": 1060.1631,
         "inpMs": null,
-        "cls": 0.0004107510415662251,
-        "totalBlockingTimeMs": 0,
-        "firstContentfulPaintMs": 989.58545,
-        "speedIndexMs": 989.58545,
-        "transferBytes": 129960,
-        "javascriptBytes": 604.284
+        "cls": 0.02224903625229122,
+        "totalBlockingTimeMs": 3.5,
+        "firstContentfulPaintMs": 1060.1631,
+        "speedIndexMs": 1060.1631,
+        "transferBytes": 182873,
+        "javascriptBytes": 875.9400000000007
       },
       "failedAudits": []
     },
@@ -74,55 +71,20 @@
       "url": "http://127.0.0.1:4343/",
       "finalDisplayedUrl": "http://127.0.0.1:4343/",
       "scores": {
-        "performance": 99,
+        "performance": 98,
         "accessibility": 100,
         "bestPractices": 100,
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 1716.5650500000002,
+        "lcpMs": 1802.5872,
         "inpMs": null,
-        "cls": 0.004510499672994525,
-        "totalBlockingTimeMs": 36,
-        "firstContentfulPaintMs": 1716.5650500000002,
-        "speedIndexMs": 1716.5650500000002,
-        "transferBytes": 323598,
-        "javascriptBytes": 988.7959999999999
-      },
-      "failedAudits": [
-        {
-          "id": "first-contentful-paint",
-          "score": 0.92,
-          "title": "First Contentful Paint",
-          "displayValue": "1.7 s"
-        },
-        {
-          "id": "largest-contentful-paint",
-          "score": 0.99,
-          "title": "Largest Contentful Paint",
-          "displayValue": "1.7 s"
-        }
-      ]
-    },
-    {
-      "app": "procuresherpa",
-      "url": "http://127.0.0.1:4344/",
-      "finalDisplayedUrl": "http://127.0.0.1:4344/",
-      "scores": {
-        "performance": 88,
-        "accessibility": 100,
-        "bestPractices": 100,
-        "seo": 100
-      },
-      "metrics": {
-        "lcpMs": 3751.5173999999997,
-        "inpMs": null,
-        "cls": 0,
-        "totalBlockingTimeMs": 14.74129999999991,
-        "firstContentfulPaintMs": 1801.5174,
-        "speedIndexMs": 1801.5174,
-        "transferBytes": 539686,
-        "javascriptBytes": 767.696
+        "cls": 0.004767563086571043,
+        "totalBlockingTimeMs": 48,
+        "firstContentfulPaintMs": 1802.5872,
+        "speedIndexMs": 1802.5872,
+        "transferBytes": 386547,
+        "javascriptBytes": 1271.9240000000002
       },
       "failedAudits": [
         {
@@ -133,9 +95,44 @@
         },
         {
           "id": "largest-contentful-paint",
-          "score": 0.56,
+          "score": 0.98,
           "title": "Largest Contentful Paint",
-          "displayValue": "3.8 s"
+          "displayValue": "1.8 s"
+        }
+      ]
+    },
+    {
+      "app": "procuresherpa",
+      "url": "http://127.0.0.1:4344/",
+      "finalDisplayedUrl": "http://127.0.0.1:4344/",
+      "scores": {
+        "performance": 98,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcpMs": 1801.6482999999998,
+        "inpMs": null,
+        "cls": 0.0006311041004051221,
+        "totalBlockingTimeMs": 12.5,
+        "firstContentfulPaintMs": 1801.6482999999998,
+        "speedIndexMs": 1801.6482999999998,
+        "transferBytes": 541895,
+        "javascriptBytes": 908.056
+      },
+      "failedAudits": [
+        {
+          "id": "first-contentful-paint",
+          "score": 0.89,
+          "title": "First Contentful Paint",
+          "displayValue": "1.8 s"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "score": 0.98,
+          "title": "Largest Contentful Paint",
+          "displayValue": "1.8 s"
         }
       ]
     },
@@ -144,33 +141,33 @@
       "url": "http://127.0.0.1:4345/dashboard/",
       "finalDisplayedUrl": "http://127.0.0.1:4345/dashboard/",
       "scores": {
-        "performance": 99,
+        "performance": 98,
         "accessibility": 100,
         "bestPractices": 100,
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 1952.2611,
+        "lcpMs": 2177.69025,
         "inpMs": null,
         "cls": 0,
-        "totalBlockingTimeMs": 74,
-        "firstContentfulPaintMs": 919.7537,
-        "speedIndexMs": 919.7537,
-        "transferBytes": 183219,
-        "javascriptBytes": 579.0959999999998
+        "totalBlockingTimeMs": 116.10324999999989,
+        "firstContentfulPaintMs": 1051.7935,
+        "speedIndexMs": 1051.7935,
+        "transferBytes": 210557,
+        "javascriptBytes": 830.9800000000006
       },
       "failedAudits": [
         {
           "id": "largest-contentful-paint",
-          "score": 0.97,
+          "score": 0.95,
           "title": "Largest Contentful Paint",
-          "displayValue": "2.0 s"
+          "displayValue": "2.2 s"
         },
         {
           "id": "total-blocking-time",
-          "score": 0.99,
+          "score": 0.97,
           "title": "Total Blocking Time",
-          "displayValue": "70 ms"
+          "displayValue": "120 ms"
         }
       ]
     },
@@ -185,16 +182,23 @@
         "seo": 100
       },
       "metrics": {
-        "lcpMs": 1001.79515,
+        "lcpMs": 1355.0695,
         "inpMs": null,
         "cls": 0.0007174382723503873,
         "totalBlockingTimeMs": 0,
-        "firstContentfulPaintMs": 1001.79515,
-        "speedIndexMs": 1001.79515,
-        "transferBytes": 120535,
-        "javascriptBytes": 623.7080000000001
+        "firstContentfulPaintMs": 1355.0695,
+        "speedIndexMs": 1355.0695,
+        "transferBytes": 332917,
+        "javascriptBytes": 877.6400000000001
       },
-      "failedAudits": []
+      "failedAudits": [
+        {
+          "id": "first-contentful-paint",
+          "score": 0.98,
+          "title": "First Contentful Paint",
+          "displayValue": "1.4 s"
+        }
+      ]
     }
   ],
   "accessibility": [
@@ -214,7 +218,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -225,7 +229,7 @@
       },
       "axe": {
         "violations": [],
-        "passes": 28,
+        "passes": 23,
         "incomplete": 2
       },
       "failures": []
@@ -246,7 +250,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -257,7 +261,7 @@
       },
       "axe": {
         "violations": [],
-        "passes": 28,
+        "passes": 23,
         "incomplete": 2
       },
       "failures": []
@@ -278,7 +282,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -310,7 +314,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -321,7 +325,7 @@
       },
       "axe": {
         "violations": [],
-        "passes": 33,
+        "passes": 32,
         "incomplete": 1
       },
       "failures": []
@@ -342,7 +346,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -353,7 +357,7 @@
       },
       "axe": {
         "violations": [],
-        "passes": 23,
+        "passes": 24,
         "incomplete": 1
       },
       "failures": []
@@ -374,7 +378,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -385,7 +389,7 @@
       },
       "axe": {
         "violations": [],
-        "passes": 23,
+        "passes": 24,
         "incomplete": 1
       },
       "failures": []
@@ -406,7 +410,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 4
+          "nav": 6
         }
       },
       "health": {
@@ -438,7 +442,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 4
+          "nav": 6
         }
       },
       "health": {
@@ -470,7 +474,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 4
+          "nav": 6
         }
       },
       "health": {
@@ -502,7 +506,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 4
+          "nav": 6
         }
       },
       "health": {
@@ -534,7 +538,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -566,7 +570,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -598,7 +602,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 4
+          "nav": 6
         }
       },
       "health": {
@@ -630,6 +634,294 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
+          "nav": 6
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 29,
+        "incomplete": 1
+      },
+      "failures": []
+    },
+    {
+      "name": "portal-elevated-product",
+      "app": "portal",
+      "path": "/products/vedik/",
+      "viewport": "desktop",
+      "width": 1440,
+      "status": 200,
+      "url": "http://127.0.0.1:4341/products/vedik/",
+      "keyboard": {
+        "firstTabbableText": "Skip to content",
+        "firstTabbableClass": "skip-link",
+        "focusOutline": "solid",
+        "scrollWidth": 1440,
+        "h1Count": 1,
+        "landmarks": {
+          "main": 1,
+          "nav": 5
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 23,
+        "incomplete": 1
+      },
+      "failures": []
+    },
+    {
+      "name": "portal-elevated-product",
+      "app": "portal",
+      "path": "/products/vedik/",
+      "viewport": "mobile",
+      "width": 390,
+      "status": 200,
+      "url": "http://127.0.0.1:4341/products/vedik/",
+      "keyboard": {
+        "firstTabbableText": "Skip to content",
+        "firstTabbableClass": "skip-link",
+        "focusOutline": "solid",
+        "scrollWidth": 390,
+        "h1Count": 1,
+        "landmarks": {
+          "main": 1,
+          "nav": 5
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 23,
+        "incomplete": 1
+      },
+      "failures": []
+    },
+    {
+      "name": "portal-industry",
+      "app": "portal",
+      "path": "/solutions/education/",
+      "viewport": "desktop",
+      "width": 1440,
+      "status": 200,
+      "url": "http://127.0.0.1:4341/solutions/education/",
+      "keyboard": {
+        "firstTabbableText": "Skip to content",
+        "firstTabbableClass": "skip-link",
+        "focusOutline": "solid",
+        "scrollWidth": 1440,
+        "h1Count": 1,
+        "landmarks": {
+          "main": 1,
+          "nav": 7
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 22,
+        "incomplete": 1
+      },
+      "failures": []
+    },
+    {
+      "name": "portal-industry",
+      "app": "portal",
+      "path": "/solutions/education/",
+      "viewport": "mobile",
+      "width": 390,
+      "status": 200,
+      "url": "http://127.0.0.1:4341/solutions/education/",
+      "keyboard": {
+        "firstTabbableText": "Skip to content",
+        "firstTabbableClass": "skip-link",
+        "focusOutline": "solid",
+        "scrollWidth": 390,
+        "h1Count": 1,
+        "landmarks": {
+          "main": 1,
+          "nav": 7
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 22,
+        "incomplete": 1
+      },
+      "failures": []
+    },
+    {
+      "name": "portal-services",
+      "app": "portal",
+      "path": "/services/",
+      "viewport": "desktop",
+      "width": 1440,
+      "status": 200,
+      "url": "http://127.0.0.1:4341/services/",
+      "keyboard": {
+        "firstTabbableText": "Skip to content",
+        "firstTabbableClass": "skip-link",
+        "focusOutline": "solid",
+        "scrollWidth": 1440,
+        "h1Count": 1,
+        "landmarks": {
+          "main": 1,
+          "nav": 5
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 21,
+        "incomplete": 1
+      },
+      "failures": []
+    },
+    {
+      "name": "portal-services",
+      "app": "portal",
+      "path": "/services/",
+      "viewport": "mobile",
+      "width": 390,
+      "status": 200,
+      "url": "http://127.0.0.1:4341/services/",
+      "keyboard": {
+        "firstTabbableText": "Skip to content",
+        "firstTabbableClass": "skip-link",
+        "focusOutline": "solid",
+        "scrollWidth": 390,
+        "h1Count": 1,
+        "landmarks": {
+          "main": 1,
+          "nav": 5
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 21,
+        "incomplete": 1
+      },
+      "failures": []
+    },
+    {
+      "name": "portal-contact",
+      "app": "portal",
+      "path": "/contact/",
+      "viewport": "desktop",
+      "width": 1440,
+      "status": 200,
+      "url": "http://127.0.0.1:4341/contact/",
+      "keyboard": {
+        "firstTabbableText": "Skip to content",
+        "firstTabbableClass": "skip-link",
+        "focusOutline": "solid",
+        "scrollWidth": 1440,
+        "h1Count": 1,
+        "landmarks": {
+          "main": 1,
+          "nav": 5
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 29,
+        "incomplete": 1
+      },
+      "failures": []
+    },
+    {
+      "name": "portal-contact",
+      "app": "portal",
+      "path": "/contact/",
+      "viewport": "mobile",
+      "width": 390,
+      "status": 200,
+      "url": "http://127.0.0.1:4341/contact/",
+      "keyboard": {
+        "firstTabbableText": "Skip to content",
+        "firstTabbableClass": "skip-link",
+        "focusOutline": "solid",
+        "scrollWidth": 390,
+        "h1Count": 1,
+        "landmarks": {
+          "main": 1,
+          "nav": 5
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 29,
+        "incomplete": 1
+      },
+      "failures": []
+    },
+    {
+      "name": "learn-home",
+      "app": "learn",
+      "path": "/",
+      "viewport": "desktop",
+      "width": 1440,
+      "status": 200,
+      "url": "http://127.0.0.1:4342/",
+      "keyboard": {
+        "firstTabbableText": "Skip to content",
+        "firstTabbableClass": "skip-link",
+        "focusOutline": "solid",
+        "scrollWidth": 1440,
+        "h1Count": 1,
+        "landmarks": {
+          "main": 1,
           "nav": 4
         }
       },
@@ -641,296 +933,8 @@
       },
       "axe": {
         "violations": [],
-        "passes": 29,
-        "incomplete": 1
-      },
-      "failures": []
-    },
-    {
-      "name": "portal-elevated-product",
-      "app": "portal",
-      "path": "/products/vedik/",
-      "viewport": "desktop",
-      "width": 1440,
-      "status": 200,
-      "url": "http://127.0.0.1:4341/products/vedik/",
-      "keyboard": {
-        "firstTabbableText": "Skip to content",
-        "firstTabbableClass": "skip-link",
-        "focusOutline": "solid",
-        "scrollWidth": 1440,
-        "h1Count": 1,
-        "landmarks": {
-          "main": 1,
-          "nav": 3
-        }
-      },
-      "health": {
-        "pageErrors": [],
-        "consoleErrors": [],
-        "failedRequests": [],
-        "badResponses": []
-      },
-      "axe": {
-        "violations": [],
         "passes": 23,
-        "incomplete": 1
-      },
-      "failures": []
-    },
-    {
-      "name": "portal-elevated-product",
-      "app": "portal",
-      "path": "/products/vedik/",
-      "viewport": "mobile",
-      "width": 390,
-      "status": 200,
-      "url": "http://127.0.0.1:4341/products/vedik/",
-      "keyboard": {
-        "firstTabbableText": "Skip to content",
-        "firstTabbableClass": "skip-link",
-        "focusOutline": "solid",
-        "scrollWidth": 390,
-        "h1Count": 1,
-        "landmarks": {
-          "main": 1,
-          "nav": 3
-        }
-      },
-      "health": {
-        "pageErrors": [],
-        "consoleErrors": [],
-        "failedRequests": [],
-        "badResponses": []
-      },
-      "axe": {
-        "violations": [],
-        "passes": 23,
-        "incomplete": 1
-      },
-      "failures": []
-    },
-    {
-      "name": "portal-industry",
-      "app": "portal",
-      "path": "/solutions/education/",
-      "viewport": "desktop",
-      "width": 1440,
-      "status": 200,
-      "url": "http://127.0.0.1:4341/solutions/education/",
-      "keyboard": {
-        "firstTabbableText": "Skip to content",
-        "firstTabbableClass": "skip-link",
-        "focusOutline": "solid",
-        "scrollWidth": 1440,
-        "h1Count": 1,
-        "landmarks": {
-          "main": 1,
-          "nav": 3
-        }
-      },
-      "health": {
-        "pageErrors": [],
-        "consoleErrors": [],
-        "failedRequests": [],
-        "badResponses": []
-      },
-      "axe": {
-        "violations": [],
-        "passes": 22,
-        "incomplete": 1
-      },
-      "failures": []
-    },
-    {
-      "name": "portal-industry",
-      "app": "portal",
-      "path": "/solutions/education/",
-      "viewport": "mobile",
-      "width": 390,
-      "status": 200,
-      "url": "http://127.0.0.1:4341/solutions/education/",
-      "keyboard": {
-        "firstTabbableText": "Skip to content",
-        "firstTabbableClass": "skip-link",
-        "focusOutline": "solid",
-        "scrollWidth": 390,
-        "h1Count": 1,
-        "landmarks": {
-          "main": 1,
-          "nav": 3
-        }
-      },
-      "health": {
-        "pageErrors": [],
-        "consoleErrors": [],
-        "failedRequests": [],
-        "badResponses": []
-      },
-      "axe": {
-        "violations": [],
-        "passes": 22,
-        "incomplete": 1
-      },
-      "failures": []
-    },
-    {
-      "name": "portal-services",
-      "app": "portal",
-      "path": "/services/",
-      "viewport": "desktop",
-      "width": 1440,
-      "status": 200,
-      "url": "http://127.0.0.1:4341/services/",
-      "keyboard": {
-        "firstTabbableText": "Skip to content",
-        "firstTabbableClass": "skip-link",
-        "focusOutline": "solid",
-        "scrollWidth": 1440,
-        "h1Count": 1,
-        "landmarks": {
-          "main": 1,
-          "nav": 3
-        }
-      },
-      "health": {
-        "pageErrors": [],
-        "consoleErrors": [],
-        "failedRequests": [],
-        "badResponses": []
-      },
-      "axe": {
-        "violations": [],
-        "passes": 21,
-        "incomplete": 1
-      },
-      "failures": []
-    },
-    {
-      "name": "portal-services",
-      "app": "portal",
-      "path": "/services/",
-      "viewport": "mobile",
-      "width": 390,
-      "status": 200,
-      "url": "http://127.0.0.1:4341/services/",
-      "keyboard": {
-        "firstTabbableText": "Skip to content",
-        "firstTabbableClass": "skip-link",
-        "focusOutline": "solid",
-        "scrollWidth": 390,
-        "h1Count": 1,
-        "landmarks": {
-          "main": 1,
-          "nav": 3
-        }
-      },
-      "health": {
-        "pageErrors": [],
-        "consoleErrors": [],
-        "failedRequests": [],
-        "badResponses": []
-      },
-      "axe": {
-        "violations": [],
-        "passes": 21,
-        "incomplete": 1
-      },
-      "failures": []
-    },
-    {
-      "name": "portal-contact",
-      "app": "portal",
-      "path": "/contact/",
-      "viewport": "desktop",
-      "width": 1440,
-      "status": 200,
-      "url": "http://127.0.0.1:4341/contact/",
-      "keyboard": {
-        "firstTabbableText": "Skip to content",
-        "firstTabbableClass": "skip-link",
-        "focusOutline": "solid",
-        "scrollWidth": 1440,
-        "h1Count": 1,
-        "landmarks": {
-          "main": 1,
-          "nav": 3
-        }
-      },
-      "health": {
-        "pageErrors": [],
-        "consoleErrors": [],
-        "failedRequests": [],
-        "badResponses": []
-      },
-      "axe": {
-        "violations": [],
-        "passes": 24,
-        "incomplete": 1
-      },
-      "failures": []
-    },
-    {
-      "name": "portal-contact",
-      "app": "portal",
-      "path": "/contact/",
-      "viewport": "mobile",
-      "width": 390,
-      "status": 200,
-      "url": "http://127.0.0.1:4341/contact/",
-      "keyboard": {
-        "firstTabbableText": "Skip to content",
-        "firstTabbableClass": "skip-link",
-        "focusOutline": "solid",
-        "scrollWidth": 390,
-        "h1Count": 1,
-        "landmarks": {
-          "main": 1,
-          "nav": 3
-        }
-      },
-      "health": {
-        "pageErrors": [],
-        "consoleErrors": [],
-        "failedRequests": [],
-        "badResponses": []
-      },
-      "axe": {
-        "violations": [],
-        "passes": 24,
-        "incomplete": 1
-      },
-      "failures": []
-    },
-    {
-      "name": "learn-home",
-      "app": "learn",
-      "path": "/",
-      "viewport": "desktop",
-      "width": 1440,
-      "status": 200,
-      "url": "http://127.0.0.1:4342/",
-      "keyboard": {
-        "firstTabbableText": "Skip to content",
-        "firstTabbableClass": "skip-link",
-        "focusOutline": "solid",
-        "scrollWidth": 1440,
-        "h1Count": 1,
-        "landmarks": {
-          "main": 1,
-          "nav": 3
-        }
-      },
-      "health": {
-        "pageErrors": [],
-        "consoleErrors": [],
-        "failedRequests": [],
-        "badResponses": []
-      },
-      "axe": {
-        "violations": [],
-        "passes": 22,
-        "incomplete": 1
+        "incomplete": 2
       },
       "failures": []
     },
@@ -950,7 +954,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 4
         }
       },
       "health": {
@@ -961,8 +965,8 @@
       },
       "axe": {
         "violations": [],
-        "passes": 22,
-        "incomplete": 1
+        "passes": 23,
+        "incomplete": 2
       },
       "failures": []
     },
@@ -982,7 +986,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -993,8 +997,8 @@
       },
       "axe": {
         "violations": [],
-        "passes": 24,
-        "incomplete": 0
+        "passes": 23,
+        "incomplete": 1
       },
       "failures": []
     },
@@ -1014,7 +1018,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -1025,8 +1029,8 @@
       },
       "axe": {
         "violations": [],
-        "passes": 24,
-        "incomplete": 0
+        "passes": 23,
+        "incomplete": 1
       },
       "failures": []
     },
@@ -1046,7 +1050,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -1057,7 +1061,7 @@
       },
       "axe": {
         "violations": [],
-        "passes": 29,
+        "passes": 24,
         "incomplete": 1
       },
       "failures": []
@@ -1078,7 +1082,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -1089,7 +1093,7 @@
       },
       "axe": {
         "violations": [],
-        "passes": 29,
+        "passes": 24,
         "incomplete": 1
       },
       "failures": []
@@ -1110,7 +1114,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -1142,7 +1146,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -1174,7 +1178,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -1186,7 +1190,7 @@
       "axe": {
         "violations": [],
         "passes": 26,
-        "incomplete": 0
+        "incomplete": 1
       },
       "failures": []
     },
@@ -1206,7 +1210,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -1218,7 +1222,7 @@
       "axe": {
         "violations": [],
         "passes": 26,
-        "incomplete": 0
+        "incomplete": 1
       },
       "failures": []
     },
@@ -1238,7 +1242,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -1270,7 +1274,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -1302,7 +1306,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -1334,7 +1338,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -1366,7 +1370,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 2
+          "nav": 4
         }
       },
       "health": {
@@ -1398,7 +1402,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 2
+          "nav": 4
         }
       },
       "health": {
@@ -1430,7 +1434,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -1442,7 +1446,7 @@
       "axe": {
         "violations": [],
         "passes": 22,
-        "incomplete": 0
+        "incomplete": 1
       },
       "failures": []
     },
@@ -1462,7 +1466,7 @@
         "h1Count": 1,
         "landmarks": {
           "main": 1,
-          "nav": 3
+          "nav": 5
         }
       },
       "health": {
@@ -1474,11 +1478,11 @@
       "axe": {
         "violations": [],
         "passes": 22,
-        "incomplete": 0
+        "incomplete": 1
       },
       "failures": []
     }
   ],
-  "accessibilityGeneratedAt": "2026-11-26T22:49:53.652Z",
-  "performanceGeneratedAt": "2026-11-27T00:53:06.649Z"
+  "accessibilityGeneratedAt": "2026-11-30T19:21:49.520Z",
+  "performanceGeneratedAt": "2026-11-28T15:51:55.266Z"
 }

@@ -9,7 +9,7 @@ import { validateRedirects } from "../packages/seo/src/redirects.ts";
 const root = path.resolve(import.meta.dirname, "..");
 const errors = [];
 const warnings = [];
-const counts = { origins: origins.length, routes: routeRegistry.length, htmlFiles: 0, indexablePages: 0, noindexPages: 0, redirectDocuments: 0, socialImages: 0, redirects: 0 };
+const counts = { origins: origins.length, routes: routeRegistry.length, htmlFiles: 0, indexablePages: 0, noindexPages: 0, redirectDocuments: 0, socialImages: 0, redirects: 0, minIndexableWords: null };
 
 function fail(message) {
   errors.push(message);
@@ -49,10 +49,32 @@ function fileForUrl(dist, url) {
   return candidates.map((candidate) => path.join(dist, candidate)).find((candidate) => fs.existsSync(candidate));
 }
 
+function visibleWords(html) {
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] ?? html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i)?.[1] ?? html;
+  const text = main
+    .replace(/<script\b[\s\S]*?<\/script>/gi, " ")
+    .replace(/<style\b[\s\S]*?<\/style>/gi, " ")
+    .replace(/<noscript\b[\s\S]*?<\/noscript>/gi, " ")
+    .replace(/<template\b[\s\S]*?<\/template>/gi, " ")
+    .replace(/<(svg|canvas)\b[\s\S]*?<\/\1>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;|&#160;/gi, " ")
+    .replace(/&amp;|&#38;/gi, "&")
+    .replace(/&lt;|&#60;/gi, "<")
+    .replace(/&gt;|&#62;/gi, ">")
+    .replace(/&quot;|&#34;/gi, '"')
+    .replace(/&#39;|&apos;/gi, "'");
+  return text.match(/[A-Za-z0-9][A-Za-z0-9'’.-]*/g)?.length ?? 0;
+}
+
 function inlineHashes(html) {
-  return [...html.matchAll(/<script\b(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi)]
-    .filter((match) => match[1].trim())
-    .map((match) => `'sha256-${crypto.createHash("sha256").update(match[1]).digest("base64")}'`);
+  return [...html.matchAll(/<script\b(?![^>]*\bsrc=)([^>]*)>([\s\S]*?)<\/script>/gi)]
+    .filter((match) => {
+      if (!match[2].trim()) return false;
+      const type = /\btype\s*=\s*["']([^"']+)["']/i.exec(match[1])?.[1]?.toLowerCase();
+      return !type || ["module", "text/javascript", "application/javascript"].includes(type);
+    })
+    .map((match) => `'sha256-${crypto.createHash("sha256").update(match[2]).digest("base64")}'`);
 }
 
 const registryErrors = validateRouteRegistry(routeRegistry);
@@ -71,6 +93,7 @@ for (const error of validateRedirects(redirectRules)) fail(`Redirect manifest: $
 counts.redirects = redirectRules.length;
 
 const prohibited = ["github.com/chandrahotha", "garage", "garix", "unsplash.com", "picsum.com", "placeholder.com", "lorem ipsum"];
+const indexableSeo = [];
 const publicDemoProductIds = new Set(
   productRegistry
     .filter((product) => product.availability !== "internal" && product.availability !== "retired")
@@ -88,6 +111,38 @@ for (const origin of origins) {
     fail(`${origin.id}: built redirects differ from public redirects`);
   }
 
+  const redirectsText = fs.existsSync(path.join(dist, "_redirects")) ? fs.readFileSync(path.join(dist, "_redirects"), "utf8") : "";
+  for (const line of redirectsText.split("\n")) {
+    const [from, to] = line.trim().split(/\s+/);
+    if (!from || from.startsWith("#")) continue;
+    if (!to || !to.startsWith("http")) continue;
+    let destination;
+    try {
+      destination = new URL(to);
+    } catch {
+      fail(`${origin.id}: redirect has an invalid target: ${from} -> ${to}`);
+      continue;
+    }
+    const technicalSlashNormalization = from.endsWith("/") && destination.pathname === from.slice(0, -1);
+    if ((/\.[a-z0-9]{1,16}$/i.test(from.replace(/\/$/, "")) && !technicalSlashNormalization) || from === "/api" || from.startsWith("/api/")) {
+      fail(`${origin.id}: redirect rule shadows a file or API path: ${from}`);
+    }
+    if (destination.origin !== origin.origin) continue;
+    if (destination.pathname === from) fail(`${origin.id}: redirect points at itself: ${from}`);
+    if (destination.pathname === "/api" || destination.pathname.startsWith("/api/") || /\.[a-z0-9]{1,16}$/i.test(destination.pathname)) continue;
+    const targetFile = fileForUrl(dist, destination.toString());
+    if (!targetFile) {
+      fail(`${origin.id}: redirect target has no built page: ${from} -> ${to}`);
+      continue;
+    }
+    const targetNoindex = (documentMeta(fs.readFileSync(targetFile, "utf8")).meta.robots ?? "").startsWith("noindex");
+    const fromPath = from.replace(/\/+$/, "") || "/";
+    const toPath = destination.pathname.replace(/\/+$/, "") || "/";
+    if (targetNoindex && fromPath !== toPath) {
+      fail(`${origin.id}: redirect crosses to noindex content: ${from} -> ${to}`);
+    }
+  }
+
   const headers = fs.existsSync(path.join(dist, "_headers")) ? fs.readFileSync(path.join(dist, "_headers"), "utf8") : "";
   for (const header of ["X-Content-Type-Options: nosniff", "Strict-Transport-Security:", "Content-Security-Policy:", "Referrer-Policy: strict-origin-when-cross-origin", "X-Frame-Options: DENY"]) {
     if (!headers.includes(header)) fail(`${origin.id}: security headers missing ${header}`);
@@ -96,14 +151,17 @@ for (const origin of origins) {
   if (!csp.includes("default-src 'self'") || !csp.includes("object-src 'none'") || !csp.includes("frame-ancestors 'none'")) fail(`${origin.id}: CSP baseline is incomplete`);
   const scriptSrc = csp.split(";").find((directive) => directive.trim().startsWith("script-src")) ?? "";
   if (scriptSrc.includes("'unsafe-inline'")) fail(`${origin.id}: script-src must use exact hashes, not unsafe-inline`);
+  const cspLine = headers.split("\n").find((line) => line.includes("Content-Security-Policy:")) ?? "";
+  if (Buffer.byteLength(cspLine) > 2_000) fail(`${origin.id}: CSP header line is ${Buffer.byteLength(cspLine)} bytes; Cloudflare Pages drops lines over 2,000 bytes`);
 
   const robots = fs.existsSync(path.join(dist, "robots.txt")) ? fs.readFileSync(path.join(dist, "robots.txt"), "utf8") : "";
   if (!robots.includes(`${origin.origin}/sitemap.xml`)) fail(`${origin.id}: robots.txt does not name its own sitemap`);
 
   const sitemap = fs.existsSync(path.join(dist, "sitemap.xml")) ? fs.readFileSync(path.join(dist, "sitemap.xml"), "utf8") : "";
+  if (/<lastmod>/i.test(sitemap)) fail(`${origin.id}: sitemap contains lastmod without a governed per-route date`);
   const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
   const expectedUrls = routeRegistry
-    .filter((route) => route.origin === origin.id && route.routeClass === "public-seo" && route.indexable && !route.redirectTo)
+    .filter((route) => route.origin === origin.id && route.indexable && !route.redirectTo)
     .map((route) => routeUrl(route.origin, route.path));
   if (locations.length !== expectedUrls.length) fail(`${origin.id}: sitemap has ${locations.length} URLs, expected ${expectedUrls.length}`);
   if (new Set(locations).size !== locations.length) fail(`${origin.id}: sitemap contains duplicate URLs`);
@@ -112,7 +170,16 @@ for (const origin of origins) {
       if (new URL(location).origin !== origin.origin) fail(`${origin.id}: sitemap crosses origin: ${location}`);
     } catch {
       fail(`${origin.id}: sitemap contains an invalid URL: ${location}`);
+      continue;
     }
+    const sitemapFile = fileForUrl(dist, location);
+    if (!sitemapFile) {
+      fail(`${origin.id}: sitemap URL has no built page: ${location}`);
+      continue;
+    }
+    const sitemapMeta = documentMeta(fs.readFileSync(sitemapFile, "utf8"));
+    if (!(sitemapMeta.meta.robots ?? "").startsWith("index, follow")) fail(`${origin.id}: sitemap advertises a non-indexable page: ${location}`);
+    if (sitemapMeta.canonical !== location) fail(`${origin.id}: sitemap URL canonical mismatch: ${location} -> ${sitemapMeta.canonical ?? "none"}`);
   }
 
   const htmlFiles = walk(dist).filter((file) => file.endsWith(".html"));
@@ -125,7 +192,7 @@ for (const origin of origins) {
       ?? html.match(/<meta\b[^>]*content=["']0;\s*url=([^"']+)["'][^>]*http-equiv=["']refresh["'][^>]*>/i);
     if (refresh) {
       counts.redirectDocuments += 1;
-      if (meta.robots !== "noindex") fail(`${origin.id}/${relative}: redirect document must be noindex`);
+      if (!(meta.robots ?? "").startsWith("noindex")) fail(`${origin.id}/${relative}: redirect document must be noindex`);
       let destination;
       try {
         destination = new URL(refresh[1], origin.origin);
@@ -139,9 +206,21 @@ for (const origin of origins) {
       if (h1Count !== 1) fail(`${origin.id}/${relative}: expected one h1, found ${h1Count}`);
       const robotsValue = meta.robots;
       if (!robotsValue) fail(`${origin.id}/${relative}: missing robots meta`);
-      const indexable = robotsValue === "index, follow";
+      const indexable = robotsValue.startsWith("index, follow");
       if (indexable) {
         counts.indexablePages += 1;
+        if (!robotsValue.includes("max-image-preview:large")) fail(`${origin.id}/${relative}: indexable page does not allow large image previews`);
+        if (!meta["twitter:image:alt"]) fail(`${origin.id}/${relative}: missing twitter:image:alt`);
+        const pageTitle = html.match(/<title>([\s\S]*?)<\/title>/i)?.[1]?.trim() ?? "";
+        indexableSeo.push({ origin: origin.id, relative, title: pageTitle, description: meta.description ?? "" });
+        const words = visibleWords(html);
+        counts.minIndexableWords = counts.minIndexableWords === null ? words : Math.min(counts.minIndexableWords, words);
+        if (words < 300) fail(`${origin.id}/${relative}: indexable page has ${words} main-content words; expected at least 300`);
+        if (/(<img\b[^>]*\balt=["']\s*["'])/i.test(html)) fail(`${origin.id}/${relative}: indexable page has an empty image alt`);
+        if (/<img\b(?![^>]*\balt=)/i.test(html)) fail(`${origin.id}/${relative}: indexable page has an image without alt`);
+        if (!meta["og:site_name"]) fail(`${origin.id}/${relative}: missing og:site_name`);
+        const expectedSiteNames = { portal: "Digi Tracks", learn: "Digi Tracks Learning", sourcecraft: "SourceCraft", procuresherpa: "ProcureSherpa Learning", learnpmo: "LearnPMO", hcmfusion: "HCM Fusion" };
+        if (meta["og:site_name"] && meta["og:site_name"] !== expectedSiteNames[origin.id]) fail(`${origin.id}/${relative}: og:site_name is "${meta["og:site_name"]}", expected "${expectedSiteNames[origin.id]}"`);
         if (!canonical) fail(`${origin.id}/${relative}: indexable page has no canonical`);
         else {
           try {
@@ -161,6 +240,7 @@ for (const origin of origins) {
         counts.noindexPages += 1;
         if (robotsValue !== "noindex, follow") fail(`${origin.id}/${relative}: unexpected robots value ${robotsValue}`);
         if (canonical) fail(`${origin.id}/${relative}: noindex page must not declare a canonical`);
+        if (/<lastmod>/i.test(html)) fail(`${origin.id}/${relative}: noindex page contains a lastmod signal`);
       }
     }
     for (const hash of inlineHashes(html)) {
@@ -195,12 +275,21 @@ for (const origin of origins) {
   }
 }
 
-const portalIndex = path.join(root, "apps/portal/dist/sitemap-index.xml");
-if (!fs.existsSync(portalIndex)) fail("portal: missing sitemap-index.xml");
-else {
-  const index = fs.readFileSync(portalIndex, "utf8");
-  for (const origin of origins) {
-    if (!index.includes(`${origin.origin}/sitemap.xml`)) fail(`sitemap index omits ${origin.id}`);
+for (const page of indexableSeo) {
+  if (page.title.length < 30 || page.title.length > 60) fail(`${page.origin}/${page.relative}: title length is ${page.title.length}; expected 30-60`);
+  if (page.description.length < 70 || page.description.length > 160) fail(`${page.origin}/${page.relative}: description length is ${page.description.length}; expected 70-160`);
+}
+for (const field of ["title", "description"]) {
+  const groups = new Map();
+  for (const page of indexableSeo) {
+    const value = page[field];
+    if (!value) continue;
+    const group = groups.get(value) ?? [];
+    group.push(`${page.origin}/${page.relative}`);
+    groups.set(value, group);
+  }
+  for (const [value, pages] of groups) {
+    if (pages.length > 1) fail(`Duplicate ${field} across ${pages.length} pages: ${pages.slice(0, 4).join(", ")} -> "${value.slice(0, 80)}"`);
   }
 }
 

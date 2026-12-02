@@ -10,14 +10,41 @@ if (routeErrors.length > 0) {
   throw new Error(`Invalid route registry:\n${routeErrors.join("\n")}`);
 }
 
-const rules = routeRegistry
-  .filter((route) => route.redirectTo && !route.hashRoute)
+function hasFileExtension(pathname) {
+  return /\.[a-z0-9]{1,16}$/i.test(pathname.replace(/\/$/, ""));
+}
+
+function isTechnicalPath(pathname) {
+  return pathname === "/api"
+    || pathname.startsWith("/api/")
+    || pathname.startsWith("/_")
+    || hasFileExtension(pathname);
+}
+
+const routeRules = routeRegistry
+  .filter((route) => route.redirectTo && !route.hashRoute && !isTechnicalPath(route.path))
   .map((route) => ({
     origin: route.origin,
     from: route.path,
     to: route.redirectTo,
     permanent: true
   }));
+
+for (const rule of routeRules) {
+  if (hasFileExtension(rule.from) || rule.from === "/api" || rule.from.startsWith("/api/")) {
+    throw new Error(`Refusing to shadow a file or API path with a redirect: ${rule.origin} ${rule.from}`);
+  }
+}
+
+const technicalSlashRules = origins.flatMap((origin) =>
+  ["/favicon.ico", "/sitemap.xml", "/robots.txt"].map((pathname) => ({
+    origin: origin.id,
+    from: `${pathname}/`,
+    to: `${origin.origin}${pathname}`,
+    permanent: true
+  }))
+);
+const rules = [...routeRules, ...technicalSlashRules];
 
 const redirectErrors = validateRedirects(rules);
 if (redirectErrors.length > 0) {

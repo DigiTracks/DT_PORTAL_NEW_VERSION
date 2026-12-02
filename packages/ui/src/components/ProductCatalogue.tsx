@@ -88,7 +88,7 @@ function isCatalogueView(value: string | null): value is CatalogueView {
 }
 
 function familyName(product: PublicProductRecord) {
-  return product.name.replace(/\s+(Basic|Professional)$/, "");
+  return product.name.replace(/\s+(Basic|Complete)$/, "");
 }
 
 function variantLabel(parent: PublicProductRecord, child: PublicProductRecord) {
@@ -197,7 +197,7 @@ export default function ProductCatalogue({ products, demoEligibleProductIds, con
   const productRequestLabel = productSupportsDemo ? "Request full demo access" : "Register product interest";
   const productRequestNote = productSupportsDemo
     ? "We will confirm a demo slot and the workflow to walk through."
-    : "We will reply with the product fit and the next step.";
+    : "Registering interest does not grant product access; product access is issued separately after qualification.";
 
   const applyUrlState = useCallback((params: URLSearchParams) => {
     const next = readCatalogueState(params, orderedProducts);

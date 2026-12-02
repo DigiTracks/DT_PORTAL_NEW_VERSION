@@ -33,7 +33,7 @@ The estate uses shared navigation contracts and components, but each origin has 
 
 `stats.digitracks.net` is non-indexable, was unavailable during research and is not a public replacement target.
 
-The current generated summary records 37 catalogue entries, 27 source products, 13 source flagships, 10 request-only routes, two pre-launch routes, 20 nested products, 2,330 route records, 384 baseline sitemap mappings, 86 indexable pages and 1,246 governed content records. These categories overlap. Governed content records are not emitted pages and are distinct from the 130 governed asset records.
+The current generated summary records 37 catalogue entries, 27 source products, 13 source flagships, 10 request-only routes, two pre-launch routes, 20 nested products, 2,318 route records, 384 baseline sitemap mappings, 90 indexable pages and 1,247 governed content records. These categories overlap. Governed content records are not emitted pages and are distinct from the 880 governed asset records.
 
 The network preserves all **384 baseline sitemap mappings** as reachable URLs, but only **86 routes are currently indexable**. A preserved mapping is not an indexing commitment: a route must be `public-seo` and have `contentStatus: "approved"`. Rights-blocked and in-review content remains reachable with `noindex, follow`; it omits canonical, `og:url` and social images but retains basic social title, description, site-name and card-type metadata. Additional routes are classified before indexing; they are not automatically added to sitemaps.
 
@@ -200,7 +200,7 @@ Assessment answers, scoring, scenario branches, progress schemas, authentication
 
 ## 10. HCM Fusion IA
 
-Preserve stable identifiers and relationships across governed courses, lessons, concepts, glossary entries, evidence claims, assessments, certification papers, SOPs, scenarios, exports and application/utility routes. The current generated summary records 1,246 governed content records across the replacement; individual collection counts must be read from the generated content registries rather than carried as static totals in this document.
+Preserve stable identifiers and relationships across governed courses, lessons, concepts, glossary entries, evidence claims, assessments, certification papers, SOPs, scenarios, exports and application/utility routes. The current generated summary records 1,247 governed content records across the replacement; individual collection counts must be read from the generated content registries rather than carried as static totals in this document.
 
 Public reading, exports, assessments and authenticated progress are separate route classes. Assessment answers, scoring keys, rationales, misconception mappings, scenario branches and recall rules are not exposed before authorised submission.
 

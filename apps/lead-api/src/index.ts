@@ -106,7 +106,11 @@ export async function submitLead(request: Request, env: Env, dependencies: Worke
       webhookMaxAttempts: config.webhook.maxAttempts,
       now,
     });
-  } catch {
+  } catch (error) {
+    console.error(JSON.stringify({
+      event: "lead_storage_failed",
+      errorType: error instanceof Error ? error.name : "unknown",
+    }));
     throw new HttpError(503, "storage_unavailable", "The request could not be saved.");
   }
   if ("conflict" in stored) {

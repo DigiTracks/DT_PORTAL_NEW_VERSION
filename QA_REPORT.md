@@ -1,6 +1,6 @@
 # Digi Tracks next-generation estate — QA report
 
-**Report date:** 27 November 2026
+**Report date:** 1 December 2026
 
 **Project root:** `/data/HomeWorks/digitracks-nextgen-portal`
 
@@ -8,7 +8,7 @@
 
 ## 1. Current evidence status
 
-The current replacement source and generated inventories were verified locally on 27 November 2026. The build, typecheck, unit/API tests, responsive crawl, estate validation, accessibility/browser-health audit, general browser journeys, configured enquiry-form journeys, analytics journeys and transfer budgets passed. The six-origin Lighthouse matrix is recorded separately in section 9.
+The current replacement source and generated inventories were verified locally on 1 December 2026. The build, typecheck, unit/API tests, responsive crawl, estate validation, accessibility/browser-health audit, general browser journeys, configured enquiry-form journeys, analytics journeys and transfer budgets passed. The six-origin Lighthouse matrix is recorded separately in section 9.
 
 This report distinguishes:
 
@@ -28,12 +28,12 @@ No deployed production result, delivery, indexing, ranking, deployment or cutove
 | Request-only routes | 10 |
 | Pre-launch routes | 2 |
 | Nested products | 20 |
-| Generated route records | 2,330 |
+| Generated route records | 2,318 |
 | Preserved baseline sitemap mappings | 384 |
-| Indexable pages | 86 |
-| Governed content records | 1,246 |
+| Indexable pages | 90 |
+| Governed content records | 1,247 |
 | Approved identity inventory | 40 owner-supplied assets plus two documented derivatives |
-| Social-card asset inventory | 86 cards, 42 source assets and two font records: 130 governed asset records |
+| Social-card asset inventory | 836 cards, 42 source assets and two font records: 880 governed asset records |
 
 Source: `inventories/generated-registry-summary.json`, `inventories/social-cards.json` and `inventories/source-assets.json`.
 
@@ -43,17 +43,17 @@ The categories overlap and must not be added together. Route records include uti
 
 | Origin | Canonical base | Registry records | Baseline mappings | Indexable records | Recorded redirect records |
 |---|---|---:|---:|---:|---:|
-| Portal | `https://digitracks.net` | 129 | 58 | 59 | 64 |
-| Learn | `https://learn.digitracks.net` | 15 | 6 | 6 | 7 |
-| SourceCraft | `https://sourcecraft.digitracks.net` | 293 | 139 | 5 | 146 |
-| ProcureSherpa | `https://procuresherpa.digitracks.net` | 545 | 1 | 1 | 2 |
-| LearnPMO | `https://learnpmo.digitracks.net` | 75 | 12 | 12 | 38 |
-| HCM Fusion | `https://hcmfusion.digitracks.net` | 1,273 | 168 | 3 | 636 |
-| **Total** | | **2,330** | **384** | **86** | **893** |
+| Portal | `https://digitracks.net` | 129 | 58 | 62 | 64 |
+| Learn | `https://learn.digitracks.net` | 19 | 6 | 8 | 10 |
+| SourceCraft | `https://sourcecraft.digitracks.net` | 292 | 139 | 5 | 143 |
+| ProcureSherpa | `https://procuresherpa.digitracks.net` | 545 | 1 | 1 | 3 |
+| LearnPMO | `https://learnpmo.digitracks.net` | 70 | 12 | 12 | 32 |
+| HCM Fusion | `https://hcmfusion.digitracks.net` | 1,263 | 168 | 2 | 600 |
+| **Total** | | **2,318** | **384** | **90** | **852** |
 
-The current estate verification confirms 893 redirect records and 869 emitted HTML files: 86 indexable pages, 782 noindex pages and one redirect document. It also validates all 86 local social images and 130 governed asset records with zero errors or warnings.
+The current estate verification confirms 852 deployed redirect rules and 845 emitted HTML files: 90 indexable pages, 754 noindex pages and one redirect document. It also validates all 90 local social images and 880 governed asset records with zero errors or warnings. The route registry carries 879 `redirectTo` records; 45 file-like aliases are deliberately excluded from `_redirects` so a redirect cannot shadow a static file, and 18 explicit technical slash rules normalize `/robots.txt/`, `/sitemap.xml/` and `/favicon.ico/` instead of returning a 5xx.
 
-The gap between 384 preserved baseline mappings and 86 indexable pages is intentional. Rights-reserved, editorially unapproved, blocked, private, retired and hash-only routes are not promoted into search merely because a URL existed before. Indexability requires an approved `public-seo` route. SourceCraft in-review content and rights-reserved HCM Fusion content remain governed/noindex records.
+The gap between 384 preserved baseline mappings and 90 indexable pages is intentional. Rights-reserved, editorially unapproved, blocked, private, retired and hash-only routes are not promoted into search merely because a URL existed before. Indexability requires an approved `public-seo` route. SourceCraft in-review content and rights-reserved HCM Fusion content remain governed/noindex records.
 
 Each origin owns its canonical host, trailing-slash policy, robots declaration, sitemap and real static 404. Redirects are permanent, same-origin and one-hop. ProcureSherpa hash routes remain non-indexable. SourceCraft and LearnPMO have origin-aware install manifests; only SourceCraft registers a service worker. Sitemap `lastmod` values must come from defensible content history, not a uniform build date.
 
@@ -80,7 +80,7 @@ UNIFY was rejected as the Complete-edition name because Unify is a separate nine
 
 ### Current visual-system review
 
-A dedicated Playwright review passed 33 route/viewport cases across 11 representative routes: Portal home, MIND ONE Basic, MIND ONE Complete, Orion, Procurement ecosystem, Services, Learn, SourceCraft, ProcureSherpa, LearnPMO Plan and HCM Fusion evidence gaps. Each case used reduced motion, waited for document fonts, captured the full page and viewport, sampled every visible HTML element with a direct text node, checked font usage and shell width, and asserted the Portal color, naming and résumé invariants. Full-page and viewport captures were also inspected manually; this is representative visual evidence, not a claim that every one of the 869 emitted documents was manually reviewed.
+A dedicated Playwright review passed 33 route/viewport cases across 11 representative routes: Portal home, MIND ONE Basic, MIND ONE Complete, Orion, Procurement ecosystem, Services, Learn, SourceCraft, ProcureSherpa, LearnPMO Plan and HCM Fusion evidence gaps. Each case used reduced motion, waited for document fonts, captured the full page and viewport, sampled every visible HTML element with a direct text node, checked font usage and shell width, and asserted the Portal color, naming and résumé invariants. Full-page and viewport captures were also inspected manually; this is representative visual evidence, not a claim that every one of the 845 emitted documents was manually reviewed.
 
 Measured Portal home results:
 
@@ -103,19 +103,20 @@ The following table records the current local gate results. The final build, byt
 | Reference preservation | 297 tracked files unchanged and clean at reference HEAD `9a4a9af84a0447926aa96f1cc4b2210232f44ffb` |
 | Workspace typecheck | Pass across shared packages, Worker and six Astro apps |
 | Astro diagnostics | 0 errors, 0 warnings, 0 hints |
-| Root unit tests | 40/40 passed across seven files (updated after idempotency and service-worker suites) |
-| Lead API tests | 107/107 passed across eight files (updated after the retention suite) |
+| Root unit tests | 42/42 passed across seven files (including redirect/indexability and sitemap guards) |
+| Lead API tests | 109/109 passed across eight files (updated after the retention suite) |
 | Worker production dry-run build | Pass |
-| Six public production builds | Pass; 872 HTML files across `apps/*/dist` (updated after the SEO indexing enforcement). 869 HTML files at the last verify-estate runes (portal 63, sourcecraft 142, hcmfusion 626, learnpmo 30, learn 9, procuresherpa 2); re-run `pnpm verify:estate` to refresh the verified count |
+| Six public production builds | Pass; 845 HTML files in the verified estate (portal 63, learn 9, sourcecraft 142, procuresherpa 2, learnpmo 30, hcmfusion 599) |
 | Security-header generation | Pass; six `_headers` files with exact inline-script hashes |
 | Byte budgets | Pass; no failures |
-| Estate verification | Pass; 2,330 routes, 893 redirects, 130 governed assets. Indexable pages 86 at the last verify-estate run, **833 after the SEO indexing enforcement** (content routes indexed, technical routes noindexed) |
-| Full responsive route crawl | Pass; 86 routes, 344 states, 32,656 link references, 688 fragment references, 2,064 CSS references, zero issue groups |
-| General estate browser suite | 39/39 passed, including the full-page visual-system review |
+| Estate verification | Pass; 2,318 routes, 852 redirects, 880 governed assets, 90 indexable pages, 754 noindex pages and one redirect document |
+| Cloudflare Pages emulation | Pass; `/contact/` 200; `/contact` and query variants 301 with the query preserved; `/sitemap.xml`, `/robots.txt`, `/manifest.webmanifest` and `/sw.js` served directly with expected content types; CSP and HSTS present on documents and redirects |
+| Full responsive route crawl | Pass; 90 routes, 360 states, 34,184 link references, 1,688 fragment references, 2,160 CSS references, zero issue groups |
+| General estate browser suite | 37/37 passed, including the full-page visual-system review |
 | Configured enquiry-form suite | 19 passed; one environment-specific case skipped in the safe configuration |
 | Local fail-closed delivery guard | 1/1 passed with a production endpoint configured and external requests blocked |
 | Resource-export analytics suite | 2/2 passed |
-| Accessibility/browser audit | 40 checks; 968 axe passed rules, 36 incomplete checks, zero violations and zero browser-health failures |
+| Accessibility/browser audit | 40 checks; 967 axe passed rules, 44 incomplete checks, zero violations and zero browser-health failures |
 
 Historical preservation caveat: an early command invoked pnpm from the reference working directory and created an untracked lockfile, which was removed. The tracked Git tree and all 297 tracked-file hashes were recorded as unchanged. Whole-directory byte preservation, including pre-existing ignored dependencies, was not proven.
 
@@ -127,8 +128,8 @@ The current audit covered 20 representative templates at 1440×900 and 390×844.
 |---|---:|
 | Templates | 20 |
 | Route/viewport checks | 40 |
-| axe passed rules | 968 |
-| axe incomplete checks | 36 |
+| axe passed rules | 967 |
+| axe incomplete checks | 44 |
 | axe violations | 0 |
 | Page errors | 0 |
 | Console errors | 0 |
@@ -136,7 +137,7 @@ The current audit covered 20 representative templates at 1440×900 and 390×844.
 | HTTP 400+ responses | 0 |
 | Horizontal overflow | 0 |
 
-The 36 incomplete axe results require manual review and are not passes. These results do not establish WCAG conformance, screen-reader behavior, complete zoom/reflow coverage, cognitive accessibility or real-device usability.
+The 44 incomplete axe results require manual review and are not passes. These results do not establish WCAG conformance, screen-reader behavior, complete zoom/reflow coverage, cognitive accessibility or real-device usability.
 
 Evidence: `artifacts/browser-audit.json`.
 
@@ -144,11 +145,11 @@ Evidence: `artifacts/browser-audit.json`.
 
 | Metric | Current result |
 |---|---:|
-| Routes | 86 |
-| Page states | 344 |
-| Link references | 32,656 |
-| Fragment references | 688 |
-| CSS references | 2,064 |
+| Routes | 90 |
+| Page states | 360 |
+| Link references | 34,184 |
+| Fragment references | 1,688 |
+| CSS references | 2,160 |
 | Issue groups | 0 |
 | Broken internal links | 0 |
 | Fragment failures | 0 |
@@ -164,19 +165,19 @@ Method: gzip level 9 for HTML, CSS and JavaScript; real Chromium font requests a
 
 | Origin | HTML files | Max HTML gzip | Max initial JS gzip | Max external CSS gzip | Max font transfer |
 |---|---:|---:|---:|---:|---:|
-| Portal | 62 | 38,099 B | 4,053 B | 6,458 B | 42,424 B |
-| Learn | 7 | 11,221 B | 3,195 B | 5,162 B | 42,424 B |
-| SourceCraft | 142 | 21,435 B | 5,507 B | 5,162 B | 42,424 B |
-| ProcureSherpa | 2 | 24,355 B | 5,353 B | 5,162 B | 42,424 B |
-| LearnPMO | 30 | 7,917 B | 3,195 B | 5,162 B | 42,424 B |
-| HCM Fusion | 626 | 8,857 B | 3,195 B | 5,162 B | 42,424 B |
+| Portal | 63 | 40,041 B | 3,994 B | 15,745 B | 42,424 B |
+| Learn | 9 | 11,284 B | 3,389 B | 9,262 B | 42,424 B |
+| SourceCraft | 142 | 21,576 B | 5,700 B | 7,441 B | 42,424 B |
+| ProcureSherpa | 2 | 24,411 B | 5,546 B | 7,441 B | 42,424 B |
+| LearnPMO | 30 | 8,107 B | 3,389 B | 7,441 B | 42,424 B |
+| HCM Fusion | 599 | 9,088 B | 3,389 B | 7,441 B | 42,424 B |
 | **Limit** | | **100,000 B** | **75,000 B** | **60,000 B** | **80,000 B** |
 
 The lazy Three.js chunk is excluded from initial JavaScript. The global analytics bridge is included. All six origins pass every budget.
 
 Evidence: `artifacts/budgets.json`.
 
-## 9. Current Lighthouse performance
+## 9. Last recorded Lighthouse performance
 
 | Origin | Performance | Accessibility | Best practices | SEO | LCP | CLS | TBT | Transfer |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -187,7 +188,7 @@ Evidence: `artifacts/budgets.json`.
 | LearnPMO | 98 | 100 | 100 | 100 | 2,026.7 ms | 0 | 111 ms | 183,219 B |
 | HCM Fusion | 99 | 100 | 100 | 100 | 1,652.4 ms | 0.000717 | 134 ms | 120,535 B |
 
-Method: local static preview, simulated mobile throttling, 412×823 viewport and DPR 1.75. The unchanged gates are performance ≥95, LCP ≤2,500 ms, CLS ≤0.1 and INP ≤200 ms when present. Lighthouse INP was `null` for all six reports and remains unmeasured. These are current local simulated results, not field or production evidence.
+Method: local static preview, simulated mobile throttling, 412×823 viewport and DPR 1.75. The unchanged gates are performance ≥95, LCP ≤2,500 ms, CLS ≤0.1 and INP ≤200 ms when present. Lighthouse INP was `null` for all six reports and remains unmeasured. These are local simulated results from the last recorded matrix on 27 November 2026, not field or production evidence.
 
 The Portal home previously serialized the full public catalogue into both the sculpture and atlas islands. Narrowing those payloads reduced the home document from 288,637 to 191,068 uncompressed bytes and combined island props from 137,218 to 39,648 bytes; the final Portal Lighthouse run passed at performance 98 with LCP 1,952.9ms. Per-origin Lighthouse exceptions are now recorded explicitly in the combined artifact while the remaining origins continue, and the command exits nonzero instead of leaving a stale success report.
 

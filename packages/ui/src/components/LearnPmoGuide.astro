@@ -23,6 +23,83 @@ const guides: Readonly<Record<string, { kicker: string; intro: string; topics: r
   programme: { kicker: "Connect outcomes", intro: "A programme coordinates related projects around an outcome no single project can deliver. Its public guide explains the relationship between benefits, dependencies and governance.", topics: ["Define the outcome across projects", "Manage dependencies between teams", "Track benefits beyond project closure"] }
 };
 const guide = guides[slug] ?? { kicker: "Project delivery", intro: route.description, topics: ["Clarify the outcome", "Make ownership visible", "Record the evidence"] };
+const notes: Readonly<Record<string, string>> = {
+  assessments: "A practice check is useful when it exposes the reasoning behind an answer. Build short scenarios around the decision you will make, then review why each option is right or wrong before moving on. Eligibility, attempt limits and result release belong to the workspace that hosts the assessment, so this public page cannot confirm enrolment or a recorded pass.",
+  cohort: "A cohort works when the start date, weekly commitment and evidence for each session are visible before enrolment. The facilitator keeps time, invites dissent and records decisions; subject knowledge can sit anywhere in the group. Share the artefact or the question, not an individual's private progress.",
+  controls: "A control is a repeatable check with an owner, a trigger and evidence. If two reasonable people cannot agree whether it passed, it is still a wish. Write the exception path before the first exception arrives, and review the control at the cadence of the risk it addresses.",
+  dashboard: "Name the decision the view supports and the action that follows. Separate delivery progress from outcome evidence, because a team can complete every task and still fail to move the measure the work exists to change. Show missing and stale data as clearly as a green status; a blank space is not reassurance.",
+  documents: "A file without a purpose, an owner and a current version becomes a parallel truth. Mark draft and approved on the document itself, record who approved it and against which criteria, and link the decision to its supporting evidence. When the evidence changes, reopen the decision rather than quietly editing the file.",
+  exams: "Exam content is controlled material. Public preparation can describe the syllabus, format and rules without reproducing live questions or answer keys. State attempts, waiting periods and resit conditions before a learner begins, and keep the official result in the authorised learner record.",
+  industries: "Industry context changes regulation, risk tolerance and the evidence a decision needs. List the assumptions you imported from another sector and test each one against the current operating model. Keep sector claims tied to a source and a date, because a practice that was standard five years ago may now be obsolete.",
+  lessons: "Write the outcome as something the learner can do, then design the exercise that proves it. Connect the lesson to an artefact the learner will use, such as a charter, risk log or benefits map. Completion belongs in the learning record, while the public page explains prerequisites and sequence.",
+  plan: "Start with the outcome, acceptance evidence and constraints. A date without a defined deliverable is an aspiration with a calendar entry. Make dependencies and decision points visible, and replan when evidence changes; a baseline is a reference for learning, not a contract that forbids updating the forecast.",
+  pmo: "A PMO adds value when it makes decisions faster and evidence easier to compare. Standardise the decision process rather than every artefact: common criteria and clear ownership matter more than identical documents. Report exceptions with context and a proposed response, not just a red status.",
+  portfolio: "Use one set of criteria for every initiative: outcome, risk, capacity, dependency and the cost of delay. Make trade-offs explicit, because choosing one initiative usually delays or stops another. Revisit the portfolio when capacity or evidence changes; last quarter's priority may no longer match what the organisation can absorb.",
+  programme: "A programme exists for an outcome no single project can deliver. Name that outcome and the benefit evidence before mapping the component projects. Give each cross-project dependency an owner, a date and a consequence if it slips, and track benefit adoption after project closure."
+};
+const bodies: Readonly<Record<string, readonly string[]>> = {
+  assessments: [
+    "Write the scenario, the decision it tests and the evidence a correct answer depends on. A practice check should expose reasoning, not reward recall of a wording.",
+    "Publish eligibility, attempt limits and the result-release rule before anyone starts. The workspace, not the public page, confirms enrolment and records the outcome.",
+    "Keep live questions and answer keys out of public HTML. Review attempt history only with the learner and the authorised assessor, and state how a disputed result is raised."
+  ],
+  cohort: [
+    "Name the cohort, its facilitator and the outcome each session should produce. A shared calendar is not a commitment until the work, preparation and attendance rule are explicit.",
+    "Publish dates, weekly effort and the evidence each session expects. Participants should know what they will do, bring and leave with before they enrol.",
+    "Share artefacts and questions, never an individual's private progress. Keep learner records, assessment outcomes and personal circumstances in the authorised workspace."
+  ],
+  controls: [
+    "A control needs an owner, a trigger, a test and evidence that the test happened. If two reasonable people cannot agree whether it passed, rewrite the control.",
+    "Publish the criteria and the review cadence, not a claim that the control is certified. The workspace should show the current evidence and who accepted it.",
+    "Write the exception path before the first exception. Record what happened, who decided, what changed and when the control returns to normal operation."
+  ],
+  dashboard: [
+    "Start with the decision the view supports and the action that follows. A dashboard that displays every activity but changes no decision is a report, not a control.",
+    "Separate delivery progress from outcome evidence. A team can close every task and still fail to move the measure the work exists to change.",
+    "Show missing, stale and disputed data as clearly as a green status. A blank space is not reassurance, and an average can hide the exception that matters."
+  ],
+  documents: [
+    "Give every document a purpose, an owner and a current version. A file without those three fields becomes a parallel truth that nobody can safely approve.",
+    "Mark draft and approved on the document itself. Record who approved it, against which criteria, and which decision or evidence the document supports.",
+    "When evidence changes, reopen the decision instead of quietly editing the file. Superseded versions should remain identifiable so an audit can follow the change."
+  ],
+  exams: [
+    "An exam is controlled assessment, not a public content library. The public page can describe the syllabus, format, timing and rules without reproducing live questions.",
+    "State attempts, waiting periods and resit conditions before a learner begins. Confirm eligibility in the authorised workspace rather than promising it on a marketing page.",
+    "Report results only to the authorised learner and assessor. Keep answer keys, item banks and individual outcomes out of public HTML and public search indexes."
+  ],
+  industries: [
+    "Industry context changes regulation, risk tolerance and the evidence a decision needs. List the assumptions imported from another sector and test each against the current operating model.",
+    "Keep sector claims tied to a source and a date. A practice that was standard five years ago may now be obsolete, and a local rule may not travel to another market.",
+    "Adapt artefacts to the delivery model rather than copying a template. Record which assumptions changed, who approved the change and what evidence would reverse it."
+  ],
+  lessons: [
+    "Write the outcome as something the learner can do, then design the exercise that proves it. A lesson that ends with remembered wording has not shown capability.",
+    "Connect the lesson to an artefact the learner will use, such as a charter, risk log or benefits map. Prerequisites and sequence belong on the public page.",
+    "Completion belongs in the learning record, not in a public profile. State what is tracked, who can see it and how a learner can correct an inaccurate record."
+  ],
+  plan: [
+    "Start with the outcome, acceptance evidence and constraints. A date without a defined deliverable is an aspiration with a calendar entry, so pair every milestone with the evidence that would prove it complete.",
+    "Make dependencies and decision points visible, including the person who resolves each one. An unowned dependency is a future surprise, not a plan.",
+    "Replan when evidence changes. A baseline is a reference for learning, not a contract that forbids updating the forecast or naming a new risk."
+  ],
+  pmo: [
+    "A PMO adds value when it makes decisions faster and evidence easier to compare. Standardise the decision process rather than every artefact.",
+    "Common criteria and clear ownership matter more than identical documents. Publish the questions the PMO asks, the evidence it expects and the route for an exception.",
+    "Report exceptions with context and a proposed response, not just a red status. Keep governance proportionate to the size, risk and uncertainty of the work."
+  ],
+  portfolio: [
+    "Use one set of criteria for every initiative: outcome, risk, capacity, dependency and the cost of delay. Comparing different criteria hides the trade-off and makes the loudest case look strongest.",
+    "Make trade-offs explicit, because choosing one initiative usually delays or stops another. Record who made the choice and what would trigger a review.",
+    "Revisit the portfolio when capacity or evidence changes. Last quarter's priority may no longer match what the organisation can absorb or what the market now rewards."
+  ],
+  programme: [
+    "A programme exists for an outcome no single project can deliver. Name that outcome and the benefit evidence before mapping the component projects, then state who accepts the benefit and when it will be reviewed.",
+    "Give each cross-project dependency an owner, a date and a consequence if it slips. A dependency without a consequence is usually an assumption.",
+    "Track benefit adoption after project closure. Outputs delivered on time do not prove that the intended outcome survived contact with operations."
+  ]
+};
+const note = notes[slug] ?? "Use this guide to frame the next conversation.";
 const guideIndex = Object.keys(guides).indexOf(slug);
 const guideCode = guideIndex >= 0 ? String(guideIndex + 1).padStart(2, "0") : "REF";
 const related = ["plan", "pmo", "portfolio", "programme", "controls", "dashboard"].filter((item) => item !== slug).slice(0, 3);
@@ -44,7 +121,14 @@ const requestHref = `https://digitracks.net/contact/?intent=consultation&origin=
 <section class="section pmo-method" id="pmo-method" aria-labelledby="pmo-method-title">
   <div class="shell pmo-method__grid">
     <div><p class="t-label">The working method</p><h2 id="pmo-method-title">Three moves that make the work easier to govern.</h2></div>
-    <ol>{guide.topics.map((topic, index) => <li><span>{String(index + 1).padStart(2, "0")}</span><h3>{topic}</h3><p>{index === 0 ? "Begin with a precise statement of what is being governed, delivered or learned. Ambiguity at the start becomes rework later." : index === 1 ? "Make the responsible person, supporting evidence and decision point visible to the people doing the work." : "Treat the record as a living project artefact. Update it when assumptions, scope or delivery evidence changes."}</p></li>)}</ol>
+    <ol>{guide.topics.map((topic, index) => <li><span>{String(index + 1).padStart(2, "0")}</span><h3>{topic}</h3><p>{bodies[slug]?.[index] ?? "Write the decision, the owner and the evidence before the work begins. Review them when the evidence changes."}</p></li>)}</ol>
+  </div>
+</section>
+
+<section class="section section--ruled pmo-note" aria-labelledby="pmo-note-title">
+  <div class="shell">
+    <div class="section-head"><div><p class="t-label">Field note / {slug}</p><h2 id="pmo-note-title">What this looks like in practice.</h2></div><p>The note below is specific to this guide. It does not replace the controlled record in the workspace.</p></div>
+    <div class="prose"><p>{note}</p><h3>Take these questions to the workspace.</h3><ul><li>What decision is this work meant to change?</li><li>Who owns the evidence, and how fresh is it?</li><li>What would make us stop, replan or escalate?</li></ul></div>
   </div>
 </section>
 

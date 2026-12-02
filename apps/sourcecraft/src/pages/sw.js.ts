@@ -1,4 +1,4 @@
-const CACHE = "sourcecraft-shell-v3";
+const CACHE = "sourcecraft-shell-v4";
 const SHELL = ["/", "/explore/", "/data/library.json", "/manifest.webmanifest"];
 
 export function GET() {
