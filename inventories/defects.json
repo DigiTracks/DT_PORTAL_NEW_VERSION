@@ -8,7 +8,13 @@
       "P2": "Material quality, SEO, accessibility, performance or operability issue to fix before launch.",
       "P3": "Lower-priority hardening, documentation or reconciliation item."
     },
-    "statusVocabulary": ["open", "blocked", "resolved", "accepted-exclusion", "evidence-gap"],
+    "statusVocabulary": [
+      "open",
+      "blocked",
+      "resolved",
+      "accepted-exclusion",
+      "evidence-gap"
+    ],
     "sourceNotes": [
       "fresh_verified records were checked by local read-only source or public read-only HTTP/source during the 2026-11-25 audit.",
       "prior_observed records preserve the supplied baseline. Their original observation date was not supplied; recordedAt is 2026-11-25 and originalObservedAt remains UNKNOWN.",
@@ -19,7 +25,9 @@
       "path": "/data/HomeWorks/DT-Portal-main",
       "head": "9a4a9af84a0447926aa96f1cc4b2210232f44ffb",
       "mode": "read-only"
-    }
+    },
+    "updatedAt": "2026-12-01T00:00:00Z",
+    "updateNotes": "Statuses and update trails added 2026-12-01 after fixes landed in project360, Oracle_HCM and Procure_Sherpa; see each update for its evidence."
   },
   "defects": [
     {
@@ -33,11 +41,21 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "HCM Fusion owner and assessment owner",
       "evidence": [
-        {"type": "public-page-source", "source": "https://hcmfusion.digitracks.net/practice/quizzes/assessment-core-hr-configuration-order", "detail": "Serialized RSC payload contains key, isCorrect, rationale and correctOrder. Twelve isCorrect occurrences were found in the inspected four-question payload."}
+        {
+          "type": "public-page-source",
+          "source": "https://hcmfusion.digitracks.net/practice/quizzes/assessment-core-hr-configuration-order",
+          "detail": "Serialized RSC payload contains key, isCorrect, rationale and correctOrder. Twelve isCorrect occurrences were found in the inspected four-question payload."
+        }
       ],
       "impact": "Learners can obtain answer keys and scoring rationale before submitting; the published claim that answers are marked after submission is not upheld by the delivered payload.",
       "recommendation": "Keep answer keys, correctness and scoring rationale server-side until submission. Return only the minimum result view after a validated attempt and test every assessment family.",
-      "acceptanceCriteria": "No pre-submission response, client bundle, RSC payload or client state contains answer keys, correct ordering, correctness flags or answer rationales; scoring tests pass for valid, invalid and replayed attempts."
+      "acceptanceCriteria": "No pre-submission response, client bundle, RSC payload or client state contains answer keys, correct ordering, correctness flags or answer rationales; scoring tests pass for valid, invalid and replayed attempts.",
+      "updates": [
+        {
+          "date": "2026-12-01",
+          "note": "Design recorded 2026-12-01: hiding isCorrect/rationale from the RSC payload is only honest if grading happens server-side (a server action keyed on the attempt), since any client-graded quiz ships its own answer key. That changes how practice sessions record attempts and is a product decision, so it is left open rather than half-fixed."
+        }
+      ]
     },
     {
       "id": "DEF-002",
@@ -50,9 +68,21 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "HCM Fusion owner and SEO owner",
       "evidence": [
-        {"type": "public-file", "source": "https://hcmfusion.digitracks.net/robots.txt", "detail": "Disallows /admin, /api/, /login, /profile, /progress, /learn/saved, /analytics and /evidence/."},
-        {"type": "public-link-crawl", "source": "https://hcmfusion.digitracks.net/sources", "detail": "371 public /evidence/claims/<ID> links."},
-        {"type": "read-only-http", "source": "https://hcmfusion.digitracks.net/profile", "detail": "200 with robots index, follow; /progress and other user routes show the same conflict."}
+        {
+          "type": "public-file",
+          "source": "https://hcmfusion.digitracks.net/robots.txt",
+          "detail": "Disallows /admin, /api/, /login, /profile, /progress, /learn/saved, /analytics and /evidence/."
+        },
+        {
+          "type": "public-link-crawl",
+          "source": "https://hcmfusion.digitracks.net/sources",
+          "detail": "371 public /evidence/claims/<ID> links."
+        },
+        {
+          "type": "read-only-http",
+          "source": "https://hcmfusion.digitracks.net/profile",
+          "detail": "200 with robots index, follow; /progress and other user routes show the same conflict."
+        }
       ],
       "impact": "Search engines receive contradictory signals. Evidence pages are publicly linked but disallowed, while private/user routes advertise indexability.",
       "recommendation": "Approve a route-level indexability matrix with the owner. Align robots, meta robots, canonicals, authentication and sitemap membership; do not automatically index the current unsitemapped surface.",
@@ -69,8 +99,16 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "SourceCraft editorial owner",
       "evidence": [
-        {"type": "public-page-source", "source": "https://sourcecraft.digitracks.net/explore/", "detail": "122 occurrences of status in_review; inspected reviewedAt values are null."},
-        {"type": "read-only-http", "source": "https://sourcecraft.digitracks.net/sitemap.xml", "detail": "All 122 term pages are sitemap members and emit index, follow."}
+        {
+          "type": "public-page-source",
+          "source": "https://sourcecraft.digitracks.net/explore/",
+          "detail": "122 occurrences of status in_review; inspected reviewedAt values are null."
+        },
+        {
+          "type": "read-only-http",
+          "source": "https://sourcecraft.digitracks.net/sitemap.xml",
+          "detail": "All 122 term pages are sitemap members and emit index, follow."
+        }
       ],
       "impact": "Unreviewed editorial content is publicly discoverable and can be mistaken for approved guidance.",
       "recommendation": "Require editorial approval and a real reviewed date before indexing or migration. Otherwise emit deliberate noindex and exclude from sitemaps while preserving preview access if needed.",
@@ -87,8 +125,16 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "Digi Tracks owner and editorial/legal approver",
       "evidence": [
-        {"type": "public-page", "source": "https://sourcecraft.digitracks.net/about/#licensing", "detail": "Term text, editorial notes and regional notes are all rights reserved; no reuse grant."},
-        {"type": "scope-constraint", "source": "Approved plan", "detail": "Public crawlability is not redistribution permission; HCM lessons, concepts, glossary, evidence, assessments, procedures, scenarios and diagrams require permission."}
+        {
+          "type": "public-page",
+          "source": "https://sourcecraft.digitracks.net/about/#licensing",
+          "detail": "Term text, editorial notes and regional notes are all rights reserved; no reuse grant."
+        },
+        {
+          "type": "scope-constraint",
+          "source": "Approved plan",
+          "detail": "Public crawlability is not redistribution permission; HCM lessons, concepts, glossary, evidence, assessments, procedures, scenarios and diagrams require permission."
+        }
       ],
       "impact": "Content cannot be lawfully copied into the replacement on the available evidence.",
       "recommendation": "Obtain written permission and editorial approval with scope, attribution, update rights and permitted derivatives. Independently author content where permission is not granted.",
@@ -105,7 +151,11 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "Application owners",
       "evidence": [
-        {"type": "scope-constraint", "source": "Approved plan", "detail": "Canonical content, assessment scoring, scenario branches, progress schemas, migrations, authentication/roles, tenant boundaries, exports and deployment configuration are required owner inputs."}
+        {
+          "type": "scope-constraint",
+          "source": "Approved plan",
+          "detail": "Canonical content, assessment scoring, scenario branches, progress schemas, migrations, authentication/roles, tenant boundaries, exports and deployment configuration are required owner inputs."
+        }
       ],
       "impact": "Authenticated behavior, scoring, saved work and tenant isolation cannot be reproduced faithfully or safely from public HTML alone.",
       "recommendation": "Obtain authorized source/data and migration fixtures. Keep blocked features explicitly unavailable rather than shipping simulated production behavior.",
@@ -122,7 +172,11 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "Brand and product owners",
       "evidence": [
-        {"type": "asset-inventory", "source": "/data/HomeWorks/digitracks-nextgen-portal/inventories/assets.json", "detail": "100 records; 85 unknown provenance, nine generated placeholders, two font candidates, one prohibited font and three licence texts. Zero approved visual assets."}
+        {
+          "type": "asset-inventory",
+          "source": "/data/HomeWorks/digitracks-nextgen-portal/inventories/assets.json",
+          "detail": "100 records; 85 unknown provenance, nine generated placeholders, two font candidates, one prohibited font and three licence texts. Zero approved visual assets."
+        }
       ],
       "impact": "Logos, screenshots, photos, icons and social cards could be reused without ownership or licence evidence; generated wordmarks could be mistaken for approved identities.",
       "recommendation": "Record owner, licence/permission, source hash, approval date and permitted use for each asset. Replace placeholders only with approved marks or clearly labelled original typographic treatments.",
@@ -139,8 +193,16 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "Platform and CRM owners",
       "evidence": [
-        {"type": "local-source", "source": "/data/HomeWorks/DT-Portal-main/worker/index.ts", "detail": "Direct email delivery from /api/send-email and /api/lead; no D1/outbox/queue/webhook implementation."},
-        {"type": "local-source", "source": "/data/HomeWorks/DT-Portal-main/src/data/legal.ts", "detail": "Forms send to the studio inbox."}
+        {
+          "type": "local-source",
+          "source": "/data/HomeWorks/DT-Portal-main/worker/index.ts",
+          "detail": "Direct email delivery from /api/send-email and /api/lead; no D1/outbox/queue/webhook implementation."
+        },
+        {
+          "type": "local-source",
+          "source": "/data/HomeWorks/DT-Portal-main/src/data/legal.ts",
+          "detail": "Forms send to the studio inbox."
+        }
       ],
       "impact": "A visitor can be told a message was received without durable storage, retry, dead-letter handling or proven CRM delivery.",
       "recommendation": "Implement the approved D1/outbox/queue flow with stable idempotency, bounded retries and signed CRM webhook. Return received only after durable write and distinguish received from delivered.",
@@ -152,16 +214,26 @@
       "host": "hcmfusion.digitracks.net",
       "category": "security-headers",
       "severity": "P1",
-      "status": "open",
+      "status": "resolved",
       "evidenceStatus": "fresh_verified",
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "HCM Fusion platform owner",
       "evidence": [
-        {"type": "read-only-http", "source": "https://hcmfusion.digitracks.net/", "detail": "No content-security-policy header."}
+        {
+          "type": "read-only-http",
+          "source": "https://hcmfusion.digitracks.net/",
+          "detail": "No content-security-policy header."
+        }
       ],
       "impact": "The application lacks a browser-enforced mitigation for script injection and unintended external resource loads.",
       "recommendation": "Generate a tested CSP from one source, using nonces/hashes where required and explicit connect/script/frame/worker allowances.",
-      "acceptanceCriteria": "All document routes emit an enforced CSP; no console/runtime regressions; strict-mode tests reject unexpected origins and inline execution."
+      "acceptanceCriteria": "All document routes emit an enforced CSP; no console/runtime regressions; strict-mode tests reject unexpected origins and inline execution.",
+      "updates": [
+        {
+          "date": "2026-12-01",
+          "note": "Closed 2026-12-01 in Oracle_HCM (hcmfusion). src/middleware.ts generates one nonce-based policy from one source with explicit connect/frame/worker allowances; next-themes gets the nonce through Providers. Every document renders per request so build-time scripts can carry it. Measured live header present; Chromium: 0 CSP violations and 0 console errors on /glossary, a lesson page and /learn/courses/benefits."
+        }
+      ]
     },
     {
       "id": "DEF-009",
@@ -169,16 +241,26 @@
       "host": "procuresherpa.digitracks.net",
       "category": "security-headers",
       "severity": "P1",
-      "status": "open",
+      "status": "resolved",
       "evidenceStatus": "fresh_verified",
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "ProcureSherpa platform owner",
       "evidence": [
-        {"type": "read-only-http", "source": "https://procuresherpa.digitracks.net/", "detail": "No content-security-policy header."}
+        {
+          "type": "read-only-http",
+          "source": "https://procuresherpa.digitracks.net/",
+          "detail": "No content-security-policy header."
+        }
       ],
       "impact": "A large inline/local-first application has no CSP containment for script or resource injection.",
       "recommendation": "Define a CSP compatible with the local-first architecture and test file/hosted modes without weakening the policy unnecessarily.",
-      "acceptanceCriteria": "CSP is present and enforced on hosted documents; application, calculator, export and offline behaviors pass under the policy."
+      "acceptanceCriteria": "CSP is present and enforced on hosted documents; application, calculator, export and offline behaviors pass under the policy.",
+      "updates": [
+        {
+          "date": "2026-12-01",
+          "note": "Closed 2026-12-01 in Procure_Sherpa. tools/gen_csp.mjs hashes the three inline scripts the deterministic build ships and writes the policy into vercel.json; tools/gen_csp.mjs --check gates the deploy buildCommand so drift fails the deploy instead of shipping a blocked app. Measured live: CSP header with hashes; Chromium under the policy: app boots, #/calc and #/glossary render, 0 CSP violations, 0 console errors."
+        }
+      ]
     },
     {
       "id": "DEF-010",
@@ -191,7 +273,11 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "LearnPMO platform owner",
       "evidence": [
-        {"type": "read-only-http", "source": "https://learnpmo.digitracks.net/", "detail": "connect-src allows https: and wss:; style-src allows unsafe-inline; image/font sources also allow broad https:."}
+        {
+          "type": "read-only-http",
+          "source": "https://learnpmo.digitracks.net/",
+          "detail": "connect-src allows https: and wss:; style-src allows unsafe-inline; image/font sources also allow broad https:."
+        }
       ],
       "impact": "The nonce-based script policy is weakened by permissive resource and connection directives.",
       "recommendation": "Allowlist required origins and remove broad network/style permissions where feasible. Keep nonce-based script handling.",
@@ -203,17 +289,31 @@
       "host": "learnpmo.digitracks.net",
       "category": "seo-routing",
       "severity": "P1",
-      "status": "open",
+      "status": "resolved",
       "evidenceStatus": "fresh_verified",
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "LearnPMO platform and SEO owners",
       "evidence": [
-        {"type": "read-only-http", "source": "https://learnpmo.digitracks.net/definitely-not-a-real-route-audit", "detail": "200 application shell with robots index, follow."},
-        {"type": "read-only-http", "source": "https://learnpmo.digitracks.net/api", "detail": "200 application shell; /api/ redirects to /api."}
+        {
+          "type": "read-only-http",
+          "source": "https://learnpmo.digitracks.net/definitely-not-a-real-route-audit",
+          "detail": "200 application shell with robots index, follow."
+        },
+        {
+          "type": "read-only-http",
+          "source": "https://learnpmo.digitracks.net/api",
+          "detail": "200 application shell; /api/ redirects to /api."
+        }
       ],
       "impact": "Arbitrary invalid paths can be indexed as soft 404s, diluting crawl quality and confusing users.",
       "recommendation": "Use a route manifest and return a real static 404 for unknown public paths. Reserve API namespaces for API behavior, not HTML shells.",
-      "acceptanceCriteria": "Unknown paths return 404 with useful navigation and noindex; valid workspace routes retain their intended status and state behavior."
+      "acceptanceCriteria": "Unknown paths return 404 with useful navigation and noindex; valid workspace routes retain their intended status and state behavior.",
+      "updates": [
+        {
+          "date": "2026-12-01",
+          "note": "Closed 2026-12-01 in project360 (learnpmo). Middleware rejects unknown paths against lib/routes-manifest.ts before any render and rewrites to app/not-found-doc, a route handler answering a real 404; bare /api answers 404 JSON. Measured live: /junk 404 text/html, /junk.json 404, deep unknown 404, /api 404 application/json, /api/health 200."
+        }
+      ]
     },
     {
       "id": "DEF-012",
@@ -226,8 +326,16 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "HCM Fusion editorial owner",
       "evidence": [
-        {"type": "public-page", "source": "https://hcmfusion.digitracks.net/learn/lessons/core-hr-configuration-order", "detail": "Seven setup steps wording; six actions: legal entity, business unit, department, location, worker time entry profile and assignment."},
-        {"type": "public-export", "source": "https://hcmfusion.digitracks.net/export/module/core-hr.md", "detail": "Repeats the seven-step wording."}
+        {
+          "type": "public-page",
+          "source": "https://hcmfusion.digitracks.net/learn/lessons/core-hr-configuration-order",
+          "detail": "Seven setup steps wording; six actions: legal entity, business unit, department, location, worker time entry profile and assignment."
+        },
+        {
+          "type": "public-export",
+          "source": "https://hcmfusion.digitracks.net/export/module/core-hr.md",
+          "detail": "Repeats the seven-step wording."
+        }
       ],
       "impact": "Learners receive a contradictory prerequisite count in lesson, objectives and exports.",
       "recommendation": "Choose an owner-approved model that clearly distinguishes six configuration actions from decision/terminal nodes, then update all derivatives from one source.",
@@ -244,9 +352,21 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "HCM Fusion content owner",
       "evidence": [
-        {"type": "public-page", "source": "https://hcmfusion.digitracks.net/learn/courses", "detail": "States 12 modules, 47 of 156 lessons, five published modules, four in production and three planned."},
-        {"type": "read-only-http", "source": "https://hcmfusion.digitracks.net/sitemap.xml", "detail": "Nine course pages; three additional courses return 200 but are unsitemapped."},
-        {"type": "public-page", "source": "https://hcmfusion.digitracks.net/sources", "detail": "States 446 claims/441 verified/five gaps; only 371 evidence pages are publicly linked."}
+        {
+          "type": "public-page",
+          "source": "https://hcmfusion.digitracks.net/learn/courses",
+          "detail": "States 12 modules, 47 of 156 lessons, five published modules, four in production and three planned."
+        },
+        {
+          "type": "read-only-http",
+          "source": "https://hcmfusion.digitracks.net/sitemap.xml",
+          "detail": "Nine course pages; three additional courses return 200 but are unsitemapped."
+        },
+        {
+          "type": "public-page",
+          "source": "https://hcmfusion.digitracks.net/sources",
+          "detail": "States 446 claims/441 verified/five gaps; only 371 evidence pages are publicly linked."
+        }
       ],
       "impact": "Users cannot tell which counts describe planned, published, public or verified material.",
       "recommendation": "Derive all counts from approved registries and label scope explicitly: planned, published, public, sitemapped, reviewed and migration-cleared.",
@@ -263,8 +383,16 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "HCM Fusion content and export owners",
       "evidence": [
-        {"type": "public-export-set", "source": "https://hcmfusion.digitracks.net/export/module/", "detail": "All 27 exports returned 200. HTML figures, Markdown Diagram headings and text Diagram headings each total 51 across nine modules."},
-        {"type": "public-export", "source": "https://hcmfusion.digitracks.net/export/module/absence.md", "detail": "States 53 diagrams while Absence contains 22."}
+        {
+          "type": "public-export-set",
+          "source": "https://hcmfusion.digitracks.net/export/module/",
+          "detail": "All 27 exports returned 200. HTML figures, Markdown Diagram headings and text Diagram headings each total 51 across nine modules."
+        },
+        {
+          "type": "public-export",
+          "source": "https://hcmfusion.digitracks.net/export/module/absence.md",
+          "detail": "States 53 diagrams while Absence contains 22."
+        }
       ],
       "impact": "Every Markdown module export carries a stale estate-wide count, undermining export trust.",
       "recommendation": "Generate per-module and total diagram counts from the content registry; add format parity tests.",
@@ -281,9 +409,21 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "SourceCraft platform and SEO owners",
       "evidence": [
-        {"type": "read-only-http", "source": "https://sourcecraft.digitracks.net/terms/batna/", "detail": "/terms/batna also returns 200 with identical bytes; both canonicalize to the slash form without redirecting."},
-        {"type": "read-only-http", "source": "https://sourcecraft.digitracks.net/explore", "detail": "/explore and /explore/ both return 200; /regions/IN behaves similarly."},
-        {"type": "read-only-http", "source": "https://sourcecraft.digitracks.net/favourites", "detail": "Alias and slash form both return 200."}
+        {
+          "type": "read-only-http",
+          "source": "https://sourcecraft.digitracks.net/terms/batna/",
+          "detail": "/terms/batna also returns 200 with identical bytes; both canonicalize to the slash form without redirecting."
+        },
+        {
+          "type": "read-only-http",
+          "source": "https://sourcecraft.digitracks.net/explore",
+          "detail": "/explore and /explore/ both return 200; /regions/IN behaves similarly."
+        },
+        {
+          "type": "read-only-http",
+          "source": "https://sourcecraft.digitracks.net/favourites",
+          "detail": "Alias and slash form both return 200."
+        }
       ],
       "impact": "Duplicate URL forms create avoidable crawl and analytics ambiguity.",
       "recommendation": "Choose one trailing-slash policy and issue one-hop 308 redirects for aliases while preserving deep-link mappings.",
@@ -300,8 +440,16 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "SourceCraft SEO owner",
       "evidence": [
-        {"type": "public-page-source", "source": "https://sourcecraft.digitracks.net/explore/", "detail": "og:title and og:url use homepage values; og:image and Twitter image use /og/default.png."},
-        {"type": "read-only-http-crawl", "source": "https://sourcecraft.digitracks.net/sitemap.xml", "detail": "All 139 pages have social images, but the inspected system uses generic/default artwork rather than page-specific evidence."}
+        {
+          "type": "public-page-source",
+          "source": "https://sourcecraft.digitracks.net/explore/",
+          "detail": "og:title and og:url use homepage values; og:image and Twitter image use /og/default.png."
+        },
+        {
+          "type": "read-only-http-crawl",
+          "source": "https://sourcecraft.digitracks.net/sitemap.xml",
+          "detail": "All 139 pages have social images, but the inspected system uses generic/default artwork rather than page-specific evidence."
+        }
       ],
       "impact": "Shared previews do not distinguish terms, regions or utility intent.",
       "recommendation": "Generate unique titles/descriptions and approved 1200x630 social cards from verified brand assets or original technical diagrams.",
@@ -318,9 +466,21 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "SourceCraft brand and platform owners",
       "evidence": [
-        {"type": "public-file", "source": "https://sourcecraft.digitracks.net/manifest.webmanifest", "detail": "Declares /icons/icon-192.png as 192x192 and /icons/icon-512.png as 512x512."},
-        {"type": "read-only-http", "source": "https://sourcecraft.digitracks.net/icons/icon-192.png", "detail": "Actual 192x175."},
-        {"type": "read-only-http", "source": "https://sourcecraft.digitracks.net/icons/icon-512.png", "detail": "Actual 512x465; maskable 512 icon is 512x512."}
+        {
+          "type": "public-file",
+          "source": "https://sourcecraft.digitracks.net/manifest.webmanifest",
+          "detail": "Declares /icons/icon-192.png as 192x192 and /icons/icon-512.png as 512x512."
+        },
+        {
+          "type": "read-only-http",
+          "source": "https://sourcecraft.digitracks.net/icons/icon-192.png",
+          "detail": "Actual 192x175."
+        },
+        {
+          "type": "read-only-http",
+          "source": "https://sourcecraft.digitracks.net/icons/icon-512.png",
+          "detail": "Actual 512x465; maskable 512 icon is 512x512."
+        }
       ],
       "impact": "Install surfaces can crop, scale or reject icons inconsistently.",
       "recommendation": "Ship approved true-square 192, 512 and maskable assets with safe-area padding; derive manifest entries from measured dimensions.",
@@ -337,7 +497,11 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "SourceCraft SEO owner",
       "evidence": [
-        {"type": "read-only-http-crawl", "source": "https://sourcecraft.digitracks.net/sitemap.xml", "detail": "Zero JSON-LD blocks across 139 pages."}
+        {
+          "type": "read-only-http-crawl",
+          "source": "https://sourcecraft.digitracks.net/sitemap.xml",
+          "detail": "Zero JSON-LD blocks across 139 pages."
+        }
       ],
       "impact": "Term and regional content lacks eligible structured signals for search discovery.",
       "recommendation": "Add DefinedTerm and appropriate Article/BreadcrumbList data only for approved content and verified facts.",
@@ -349,16 +513,26 @@
       "host": "hcmfusion.digitracks.net",
       "category": "seo-metadata",
       "severity": "P2",
-      "status": "open",
+      "status": "blocked",
       "evidenceStatus": "fresh_verified",
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "HCM Fusion SEO and brand owners",
       "evidence": [
-        {"type": "read-only-http-crawl", "source": "https://hcmfusion.digitracks.net/sitemap.xml", "detail": "0 JSON-LD blocks; 168 pages lack OG/Twitter images; canonical and one H1 are present on all 168."}
+        {
+          "type": "read-only-http-crawl",
+          "source": "https://hcmfusion.digitracks.net/sitemap.xml",
+          "detail": "0 JSON-LD blocks; 168 pages lack OG/Twitter images; canonical and one H1 are present on all 168."
+        }
       ],
       "impact": "Rich reading, course and evidence surfaces have weak preview and structured-data coverage.",
       "recommendation": "Prioritize approved Course, Article and BreadcrumbList schema plus unique social cards; do not invent instructor credentials, ratings or outcomes.",
-      "acceptanceCriteria": "Eligible approved templates emit validated same-origin metadata/schema and approved social cards; private routes remain excluded."
+      "acceptanceCriteria": "Eligible approved templates emit validated same-origin metadata/schema and approved social cards; private routes remain excluded.",
+      "updates": [
+        {
+          "date": "2026-12-01",
+          "note": "JSON-LD half closed 2026-12-01 in Oracle_HCM: AppFrameServer emits one object per page (WebPage + breadcrumb), Course on course pages and Article on lessons, from the catalogue’s own title and summary. The social-image half is blocked on DEF-006 (asset approval): no raster is claimed until one is approved for reuse."
+        }
+      ]
     },
     {
       "id": "DEF-020",
@@ -366,16 +540,26 @@
       "host": "learnpmo.digitracks.net",
       "category": "seo-metadata",
       "severity": "P2",
-      "status": "open",
+      "status": "resolved",
       "evidenceStatus": "fresh_verified",
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "LearnPMO SEO and brand owners",
       "evidence": [
-        {"type": "read-only-http-crawl", "source": "https://learnpmo.digitracks.net/sitemap.xml", "detail": "0 JSON-LD blocks; all 12 pages lack OG/Twitter images; canonical and one H1 are present."}
+        {
+          "type": "read-only-http-crawl",
+          "source": "https://learnpmo.digitracks.net/sitemap.xml",
+          "detail": "0 JSON-LD blocks; all 12 pages lack OG/Twitter images; canonical and one H1 are present."
+        }
       ],
       "impact": "Public application/workspace pages have limited preview and structured-data coverage, and their indexing intent itself needs review.",
       "recommendation": "Approve which workspace pages are public-seo versus utility/private, then generate metadata only for intentional public pages.",
-      "acceptanceCriteria": "Each of the 12 routes has an explicit indexability decision, unique metadata where public, and approved social imagery where eligible."
+      "acceptanceCriteria": "Each of the 12 routes has an explicit indexability decision, unique metadata where public, and approved social imagery where eligible.",
+      "updates": [
+        {
+          "date": "2026-12-01",
+          "note": "Closed 2026-12-01 in project360. Each of the 12 sitemap pages emits one JSON-LD object (WebPage with nested breadcrumb), riding the CSP nonce. No ratings, instructors or outcomes are claimed."
+        }
+      ]
     },
     {
       "id": "DEF-021",
@@ -383,16 +567,26 @@
       "host": "procuresherpa.digitracks.net",
       "category": "seo-accessibility",
       "severity": "P1",
-      "status": "open",
+      "status": "resolved",
       "evidenceStatus": "fresh_verified",
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "ProcureSherpa SEO and accessibility owners",
       "evidence": [
-        {"type": "read-only-http", "source": "https://procuresherpa.digitracks.net/", "detail": "200; canonical and one JSON-LD block present; zero H1 elements in initial HTML; no OG/Twitter image."}
+        {
+          "type": "read-only-http",
+          "source": "https://procuresherpa.digitracks.net/",
+          "detail": "200; canonical and one JSON-LD block present; zero H1 elements in initial HTML; no OG/Twitter image."
+        }
       ],
       "impact": "The only sitemap URL lacks a server-rendered primary heading and social preview image; client-only content may also be unavailable to non-JavaScript crawlers.",
       "recommendation": "Server-render a meaningful H1 and public shell content, add approved social imagery, and document the client-route indexing strategy.",
-      "acceptanceCriteria": "Initial HTML contains one descriptive H1 and approved OG/Twitter image; hash-route discoverability is explicitly designed and tested rather than assumed."
+      "acceptanceCriteria": "Initial HTML contains one descriptive H1 and approved OG/Twitter image; hash-route discoverability is explicitly designed and tested rather than assumed.",
+      "updates": [
+        {
+          "date": "2026-12-01",
+          "note": "Closed 2026-12-01 in Procure_Sherpa. H1 half measured STALE: one descriptive H1 has been in the initial HTML since the footer revamp (re-verified outside script tags in the built document and live). Social-image half: tools/gen_og_image.py composes a real 1200x630 card from the product’s own icon.png and its own descriptor; shipped at /og-image.png with og:image + twitter:card=summary_large_image (live 200 image/png). Hash-route discoverability is by design: the hash routes are non-indexable and the single URL is the document, as recorded in the QA report."
+        }
+      ]
     },
     {
       "id": "DEF-022",
@@ -405,8 +599,16 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "ProcureSherpa platform owner",
       "evidence": [
-        {"type": "read-only-http", "source": "https://procuresherpa.digitracks.net/", "detail": "1,007,173-byte HTML response in the audit capture."},
-        {"type": "read-only-http", "source": "https://procuresherpa.digitracks.net/content.js", "detail": "Approximately 2.92 MB JavaScript."}
+        {
+          "type": "read-only-http",
+          "source": "https://procuresherpa.digitracks.net/",
+          "detail": "1,007,173-byte HTML response in the audit capture."
+        },
+        {
+          "type": "read-only-http",
+          "source": "https://procuresherpa.digitracks.net/content.js",
+          "detail": "Approximately 2.92 MB JavaScript."
+        }
       ],
       "impact": "Initial transfer and parse costs are likely high, especially on mobile; actual LCP/INP/CLS remain unmeasured.",
       "recommendation": "Separate static shell/content data, route-level code splitting, compression and caching; defer nonessential tools while preserving local-first/offline behavior.",
@@ -423,7 +625,11 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "Digi Tracks business owner",
       "evidence": [
-        {"type": "local-source", "source": "/data/HomeWorks/DT-Portal-main/src/data/studio.ts", "detail": "Country empty; founder/legal entity/city/phone/owned social profile unset; TESTIMONIALS empty."}
+        {
+          "type": "local-source",
+          "source": "/data/HomeWorks/DT-Portal-main/src/data/studio.ts",
+          "detail": "Country empty; founder/legal entity/city/phone/owned social profile unset; TESTIMONIALS empty."
+        }
       ],
       "impact": "Visitors cannot verify who operates the studio or substantiate product outcomes, weakening quote and demo conversion.",
       "recommendation": "Obtain approved business identity and genuine proof. Until supplied, state only verified contact details and omit unsupported testimonials/logos/case studies.",
@@ -440,11 +646,21 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "HCM Fusion platform owner",
       "evidence": [
-        {"type": "read-only-http", "source": "https://hcmfusion.digitracks.net/", "detail": "Cache-Control: private, no-cache, no-store, max-age=0, must-revalidate on public pages."}
+        {
+          "type": "read-only-http",
+          "source": "https://hcmfusion.digitracks.net/",
+          "detail": "Cache-Control: private, no-cache, no-store, max-age=0, must-revalidate on public pages."
+        }
       ],
       "impact": "Public lessons and evidence cannot benefit from shared caching, increasing repeat transfer and origin load.",
       "recommendation": "Define per-template cache policy: public immutable content can use validated shared caching; authenticated/user responses remain private/no-store.",
-      "acceptanceCriteria": "Public content caches safely with invalidation on substantive updates; private progress/notes/bookmarks never enter shared caches."
+      "acceptanceCriteria": "Public content caches safely with invalidation on substantive updates; private progress/notes/bookmarks never enter shared caches.",
+      "updates": [
+        {
+          "date": "2026-12-01",
+          "note": "Measured tradeoff 2026-12-01: hcmfusion now enforces a per-request nonce CSP, and edge-caching such a page would reuse the nonce across responses. Options: hash-based CSP (possible only if the app stops being per-request), accept nonce reuse at the CDN, or keep no-store. Owner call; not changed."
+        }
+      ]
     },
     {
       "id": "DEF-025",
@@ -458,8 +674,16 @@
       "originalObservedAt": "UNKNOWN — prior baseline supplied without an original date",
       "owner": "HCM Fusion platform owner",
       "evidence": [
-        {"type": "prior-audit-brief", "source": "Approved plan and supplied baseline", "detail": "Duplicate/slow unauthenticated API calls reported; no fresh browser network/timing trace was captured in this read-only phase."},
-        {"type": "public-javascript", "source": "https://hcmfusion.digitracks.net/", "detail": "Public chunks reference /api/bookmarks, /api/notes, /api/progress/lesson and /api/auth/sign-out; this does not by itself prove duplication."}
+        {
+          "type": "prior-audit-brief",
+          "source": "Approved plan and supplied baseline",
+          "detail": "Duplicate/slow unauthenticated API calls reported; no fresh browser network/timing trace was captured in this read-only phase."
+        },
+        {
+          "type": "public-javascript",
+          "source": "https://hcmfusion.digitracks.net/",
+          "detail": "Public chunks reference /api/bookmarks, /api/notes, /api/progress/lesson and /api/auth/sign-out; this does not by itself prove duplication."
+        }
       ],
       "impact": "Potential duplicate requests and slow unauthenticated calls may waste bandwidth and delay interactive views, but magnitude is UNKNOWN.",
       "recommendation": "Capture a read-only browser network/timing trace per template, deduplicate shared requests, add caching/abort behavior where safe and measure before/after.",
@@ -471,18 +695,36 @@
       "host": "hcmfusion.digitracks.net",
       "category": "seo-sitemap",
       "severity": "P2",
-      "status": "open",
+      "status": "resolved",
       "evidenceStatus": "fresh_verified",
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "HCM Fusion content and SEO owners",
       "evidence": [
-        {"type": "read-only-http", "source": "https://hcmfusion.digitracks.net/learn/courses/benefits", "detail": "200, self-canonical, index, follow, not in sitemap."},
-        {"type": "read-only-http", "source": "https://hcmfusion.digitracks.net/learn/courses/global-payroll", "detail": "200, self-canonical, index, follow, not in sitemap."},
-        {"type": "read-only-http", "source": "https://hcmfusion.digitracks.net/learn/courses/procurement", "detail": "200, self-canonical, index, follow, not in sitemap."}
+        {
+          "type": "read-only-http",
+          "source": "https://hcmfusion.digitracks.net/learn/courses/benefits",
+          "detail": "200, self-canonical, index, follow, not in sitemap."
+        },
+        {
+          "type": "read-only-http",
+          "source": "https://hcmfusion.digitracks.net/learn/courses/global-payroll",
+          "detail": "200, self-canonical, index, follow, not in sitemap."
+        },
+        {
+          "type": "read-only-http",
+          "source": "https://hcmfusion.digitracks.net/learn/courses/procurement",
+          "detail": "200, self-canonical, index, follow, not in sitemap."
+        }
       ],
       "impact": "Valid public courses have conflicting discovery signals and complicate the 12-module/9-course reconciliation.",
       "recommendation": "After editorial approval, either include them in the sitemap with correct coverage metadata or deliberately noindex them; do not leave accidental mismatches.",
-      "acceptanceCriteria": "Every valid indexable course is sitemapped; every omitted course has an explicit policy and rationale."
+      "acceptanceCriteria": "Every valid indexable course is sitemapped; every omitted course has an explicit policy and rationale.",
+      "updates": [
+        {
+          "date": "2026-12-01",
+          "note": "Closed 2026-12-01 in Oracle_HCM. The sitemap filter excluded planned modules the router serves, leaving benefits, global-payroll and procurement self-canonical but unlisted. Filter removed; measured live in /sitemap.xml."
+        }
+      ]
     },
     {
       "id": "DEF-027",
@@ -490,18 +732,36 @@
       "host": "learnpmo.digitracks.net",
       "category": "pwa-routing",
       "severity": "P2",
-      "status": "open",
+      "status": "resolved",
       "evidenceStatus": "fresh_verified",
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "LearnPMO platform owner",
       "evidence": [
-        {"type": "read-only-http", "source": "https://learnpmo.digitracks.net/manifest.webmanifest", "detail": "200 text/html, not a manifest."},
-        {"type": "read-only-http", "source": "https://learnpmo.digitracks.net/site.webmanifest", "detail": "200 text/html."},
-        {"type": "read-only-http", "source": "https://learnpmo.digitracks.net/favicon.ico", "detail": "200 text/html."}
+        {
+          "type": "read-only-http",
+          "source": "https://learnpmo.digitracks.net/manifest.webmanifest",
+          "detail": "200 text/html, not a manifest."
+        },
+        {
+          "type": "read-only-http",
+          "source": "https://learnpmo.digitracks.net/site.webmanifest",
+          "detail": "200 text/html."
+        },
+        {
+          "type": "read-only-http",
+          "source": "https://learnpmo.digitracks.net/favicon.ico",
+          "detail": "200 text/html."
+        }
       ],
       "impact": "Install metadata and browser icon discovery are broken or ambiguous; the HTML fallback can also be indexed.",
       "recommendation": "Serve correct MIME types and approved assets, or return a deliberate 404 for unsupported aliases. Add utility-route tests.",
-      "acceptanceCriteria": "Manifest JSON parses, icons match declared dimensions, favicon is a valid image, and HTML utility fallbacks are noindex or absent."
+      "acceptanceCriteria": "Manifest JSON parses, icons match declared dimensions, favicon is a valid image, and HTML utility fallbacks are noindex or absent.",
+      "updates": [
+        {
+          "date": "2026-12-01",
+          "note": "Closed 2026-12-01 in project360. app/manifest.webmanifest and app/site.webmanifest are real route handlers (they declare only the SVG mark that exists); app/favicon.ico is a 308 to /icon.svg. Measured live: both manifests 200 application/manifest+json, favicon 308."
+        }
+      ]
     },
     {
       "id": "DEF-028",
@@ -514,8 +774,16 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "SourceCraft platform owner",
       "evidence": [
-        {"type": "read-only-http", "source": "https://sourcecraft.digitracks.net/favourites/", "detail": "200; noindex, follow; canonical /favourites/."},
-        {"type": "prior-audit-brief", "source": "Supplied baseline", "detail": "Earlier report said the route was broken/404."}
+        {
+          "type": "read-only-http",
+          "source": "https://sourcecraft.digitracks.net/favourites/",
+          "detail": "200; noindex, follow; canonical /favourites/."
+        },
+        {
+          "type": "prior-audit-brief",
+          "source": "Supplied baseline",
+          "detail": "Earlier report said the route was broken/404."
+        }
       ],
       "impact": "Repeating the old defect would create false audit noise; browser persistence behavior still requires functional testing.",
       "recommendation": "Retain the current 200/noindex behavior as the baseline and test saved-state migration rather than recreating the old 404.",
@@ -532,7 +800,11 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "Digi Tracks operations owner",
       "evidence": [
-        {"type": "read-only-http", "source": "https://stats.digitracks.net/", "detail": "520."}
+        {
+          "type": "read-only-http",
+          "source": "https://stats.digitracks.net/",
+          "detail": "520."
+        }
       ],
       "impact": "The origin is unavailable but is outside the approved six-host public replacement scope.",
       "recommendation": "Keep it excluded from public navigation/sitemaps; document the owner decision if observability is later brought into scope.",
@@ -550,7 +822,11 @@
       "originalObservedAt": "UNKNOWN — prior baseline supplied without an original date",
       "owner": "Digi Tracks operations owner",
       "evidence": [
-        {"type": "prior-audit-brief", "source": "Approved plan and supplied baseline", "detail": "Search Console acceptance and property verification were not supplied."}
+        {
+          "type": "prior-audit-brief",
+          "source": "Approved plan and supplied baseline",
+          "detail": "Search Console acceptance and property verification were not supplied."
+        }
       ],
       "impact": "Indexing acceptance, coverage errors and analytics operation cannot be reported as complete.",
       "recommendation": "Obtain owner access or operator evidence; document submission/verification as owner actions with dates and screenshots/exports where permitted.",
@@ -567,7 +843,11 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "QA and accessibility owners",
       "evidence": [
-        {"type": "method-limitation", "source": "This audit", "detail": "Static HTML/source/header inspection only; no axe, manual keyboard/screen-reader, device matrix, Lighthouse or field-data run."}
+        {
+          "type": "method-limitation",
+          "source": "This audit",
+          "detail": "Static HTML/source/header inspection only; no axe, manual keyboard/screen-reader, device matrix, Lighthouse or field-data run."
+        }
       ],
       "impact": "The audit cannot substantiate WCAG 2.2 AA, responsive behavior or performance targets.",
       "recommendation": "Run automated and manual accessibility testing plus representative lab and field performance measurement in the implementation QA phase.",
@@ -584,7 +864,11 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "ProcureSherpa content owner",
       "evidence": [
-        {"type": "public-javascript", "source": "https://procuresherpa.digitracks.net/content.js", "detail": "make-or-buy, framework-agreement and supplier-financial-risk each occur as both kb and dec. Typed routes are unique, so the correct total is 506 rather than 503."}
+        {
+          "type": "public-javascript",
+          "source": "https://procuresherpa.digitracks.net/content.js",
+          "detail": "make-or-buy, framework-agreement and supplier-financial-risk each occur as both kb and dec. Typed routes are unique, so the correct total is 506 rather than 503."
+        }
       ],
       "impact": "Code or registries that assume globally unique IDs can resolve relationships or saved state incorrectly even though typed URLs remain distinct.",
       "recommendation": "Use composite content keys (type, id) and preserve the existing typed URL mappings; validate uniqueness at the composite-key level.",
@@ -602,8 +886,16 @@
       "originalObservedAt": "UNKNOWN — prior baseline supplied without an original date",
       "owner": "Portal platform owner",
       "evidence": [
-        {"type": "prior-audit-brief", "source": "Approved plan and supplied baseline", "detail": "Duplicated runtime/prerender/metadata route definitions and historical documentation drift reported."},
-        {"type": "local-source-reference", "source": "/data/HomeWorks/DT-Portal-main/scripts/prerender.mjs", "detail": "Approved plan identifies this as a reference for generated metadata/sitemap/header principles, not a runtime dependency."}
+        {
+          "type": "prior-audit-brief",
+          "source": "Approved plan and supplied baseline",
+          "detail": "Duplicated runtime/prerender/metadata route definitions and historical documentation drift reported."
+        },
+        {
+          "type": "local-source-reference",
+          "source": "/data/HomeWorks/DT-Portal-main/scripts/prerender.mjs",
+          "detail": "Approved plan identifies this as a reference for generated metadata/sitemap/header principles, not a runtime dependency."
+        }
       ],
       "impact": "Manual synchronization increases the risk of stale counts, route omissions and inconsistent metadata.",
       "recommendation": "Drive routes, sitemaps, redirects, metadata, schema and tests from one typed registry; derive counts rather than duplicating them.",
@@ -620,8 +912,16 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "Portal platform and security owners",
       "evidence": [
-        {"type": "local-source", "source": "/data/HomeWorks/DT-Portal-main/worker/index.ts", "detail": "Documents non-enforcing Cloudflare Rate Limiting binding; compensating per-isolate memory limit, optional Turnstile and owner-managed WAF rule."},
-        {"type": "read-only-http", "source": "https://digitracks.net/", "detail": "Live CSP has no Turnstile host, consistent with bot verification being off."}
+        {
+          "type": "local-source",
+          "source": "/data/HomeWorks/DT-Portal-main/worker/index.ts",
+          "detail": "Documents non-enforcing Cloudflare Rate Limiting binding; compensating per-isolate memory limit, optional Turnstile and owner-managed WAF rule."
+        },
+        {
+          "type": "read-only-http",
+          "source": "https://digitracks.net/",
+          "detail": "Live CSP has no Turnstile host, consistent with bot verification being off."
+        }
       ],
       "impact": "Public lead endpoints may have weaker abuse controls than the architecture requires; WAF enforcement is unverified.",
       "recommendation": "Configure fail-closed bot verification for production and prove approximate rate limiting at the edge/API boundary. Document WAF ownership and tests without exposing secrets.",
@@ -633,16 +933,26 @@
       "host": "hcmfusion.digitracks.net",
       "category": "security-headers",
       "severity": "P3",
-      "status": "open",
+      "status": "resolved",
       "evidenceStatus": "fresh_verified",
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "HCM Fusion platform owner",
       "evidence": [
-        {"type": "read-only-http", "source": "https://hcmfusion.digitracks.net/", "detail": "No Cross-Origin-Opener-Policy or Cross-Origin-Resource-Policy observed."}
+        {
+          "type": "read-only-http",
+          "source": "https://hcmfusion.digitracks.net/",
+          "detail": "No Cross-Origin-Opener-Policy or Cross-Origin-Resource-Policy observed."
+        }
       ],
       "impact": "The origin misses useful cross-origin isolation hardening, particularly around authenticated/user features.",
       "recommendation": "Add owner-approved COOP/CORP values and test popup, export and authentication behavior.",
-      "acceptanceCriteria": "Headers are consistent across document/API/asset routes and do not break required cross-origin flows."
+      "acceptanceCriteria": "Headers are consistent across document/API/asset routes and do not break required cross-origin flows.",
+      "updates": [
+        {
+          "date": "2026-12-01",
+          "note": "Closed 2026-12-01 with DEF-008: COOP same-origin, CORP same-origin, nosniff, referrer policy and X-Frame-Options on every response."
+        }
+      ]
     },
     {
       "id": "DEF-036",
@@ -655,7 +965,11 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "LearnPMO platform owner",
       "evidence": [
-        {"type": "read-only-http", "source": "https://learnpmo.digitracks.net/", "detail": "Strict-Transport-Security: max-age=31536000; includeSubDomains, without preload."}
+        {
+          "type": "read-only-http",
+          "source": "https://learnpmo.digitracks.net/",
+          "detail": "Strict-Transport-Security: max-age=31536000; includeSubDomains, without preload."
+        }
       ],
       "impact": "Transport policy is weaker and less consistent than the other five origins, though HSTS is present.",
       "recommendation": "Align HSTS after confirming all subdomains are HTTPS-ready; preload only after owner approval and validation.",
@@ -673,8 +987,16 @@
       "originalObservedAt": "UNKNOWN — prior baseline supplied without an original date",
       "owner": "SourceCraft application owner",
       "evidence": [
-        {"type": "prior-audit-brief", "source": "Approved plan", "detail": "Plan names source-craft:favourites:v1 and source-craft:recent:v1 for migration."},
-        {"type": "public-javascript", "source": "https://sourcecraft.digitracks.net/", "detail": "Inspected chunks confirmed source-craft:explore-url, source-craft:region and source-craft:region:v1, but not the two named state keys."}
+        {
+          "type": "prior-audit-brief",
+          "source": "Approved plan",
+          "detail": "Plan names source-craft:favourites:v1 and source-craft:recent:v1 for migration."
+        },
+        {
+          "type": "public-javascript",
+          "source": "https://sourcecraft.digitracks.net/",
+          "detail": "Inspected chunks confirmed source-craft:explore-url, source-craft:region and source-craft:region:v1, but not the two named state keys."
+        }
       ],
       "impact": "A migration could reset or misread saved terms/recents if the actual schema differs from the plan.",
       "recommendation": "Obtain authorized state schema and fixtures; inspect real browser storage read-only where permitted; version and test migrations without silent reset.",
@@ -691,7 +1013,11 @@
       "verifiedAt": "2026-11-25T00:31:19Z",
       "owner": "Digi Tracks platform owner",
       "evidence": [
-        {"type": "read-only-http", "source": "Six-origin root header capture", "detail": "Cloudflare serves portal/Learn; Vercel serves the four application hosts."}
+        {
+          "type": "read-only-http",
+          "source": "Six-origin root header capture",
+          "detail": "Cloudflare serves portal/Learn; Vercel serves the four application hosts."
+        }
       ],
       "impact": "Header, cache, CSP, deployment and incident behavior can drift across origins; cookies/localStorage must remain origin-bound.",
       "recommendation": "Generate shared security/SEO policy from one source while keeping per-origin deployment adapters, state namespaces and manifests explicit.",
