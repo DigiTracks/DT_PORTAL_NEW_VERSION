@@ -207,7 +207,6 @@ const groups = [
       transition: opacity 240ms ease;
     }
     .rs-grid a:hover {
-      transform: translateY(-3px);
       border-color: rgb(41 86 230 / 28%);
       box-shadow: 0 18px 40px rgb(13 27 46 / 11%), 0 0 0 1px rgb(255 197 61 / 12%);
     }
@@ -224,7 +223,7 @@ const groups = [
       color: var(--ink);
     }
     .rs-grid strong i { font-size: 0.9rem; font-style: normal; color: var(--signal-deep); transition: transform 180ms ease, color 180ms ease; }
-    .rs-grid a:hover strong i { transform: translate(2px, -2px); color: var(--signal-deep); }
+    .rs-grid a:hover strong i { color: var(--signal-deep); }
     .rs-body { color: #46536a; font-size: 0.93rem; line-height: 1.58; }
 
     .rs-close {
@@ -262,5 +261,10 @@ const groups = [
     @media (max-width: 960px) { .rs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 620px) { .rs-grid { grid-template-columns: 1fr; } }
     @media (prefers-reduced-motion: reduce) { .rs-grid a, .rs-grid a::before, .rs-grid strong i { transition: none; } }
-  </style>
+  
+    @media (hover: hover) and (pointer: fine) {
+      .rs-grid a:hover { transform: translateY(-3px); }
+      .rs-grid a:hover strong i { transform: translate(2px, -2px); }
+    }
+</style>
 </SiteLayout>

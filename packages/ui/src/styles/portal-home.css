@@ -1927,7 +1927,7 @@ html.m-enter .hero-home__visual {
     content: "";
     transform: scaleX(0);
     transform-origin: left center;
-    transition: transform 420ms var(--ease-out);
+    transition: transform 300ms var(--ease-out);
   }
 
   .home-procurement__grid a:hover {
@@ -2230,14 +2230,39 @@ html.m-enter .hero-home__visual {
     animation: hero-aurora 22s ease-in-out infinite alternate;
   }
 
+  /* The sweep is a gradient overlay faded via opacity (and slid via transform) instead of a
+     repainted background-position, so the 9s loop never repaints the headline. */
   .hero-home__copy h1 em {
-    background-image: linear-gradient(115deg, #fff3c4 0%, #ffc53d 12.5%, #ff9a3d 25%, #ffc53d 37.5%, #fff3c4 50%, #ffc53d 62.5%, #ff9a3d 75%, #ffc53d 87.5%, #fff3c4 100%);
-    background-size: 200% auto;
-    animation: hero-sheen 9s linear infinite;
+    position: relative;
+    isolation: isolate;
+  }
+
+  .hero-home__copy h1 em::after {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 32%;
+    background: linear-gradient(100deg, rgb(255 255 255 / 0%) 0%, rgb(255 255 255 / 46%) 50%, rgb(255 255 255 / 0%) 100%);
+    content: "";
+    pointer-events: none;
+    will-change: opacity;
+    transform: translateX(-120%);
+    animation: hero-sheen 9s var(--ease-in-out) infinite;
   }
 
   .hero-home__eyebrow .signal-dot {
-    animation: hero-dot 2.4s ease-out infinite;
+    position: relative;
+  }
+
+  .hero-home__eyebrow .signal-dot::after {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: rgb(91 231 255 / 55%);
+    content: "";
+    animation: hero-dot 2.4s var(--ease-out) infinite;
+    pointer-events: none;
   }
 }
 
@@ -2247,13 +2272,15 @@ html.m-enter .hero-home__visual {
 }
 
 @keyframes hero-sheen {
-  from { background-position: 0% 50%; }
-  to { background-position: 100% 50%; }
+  0%, 55% { opacity: 0; transform: translateX(-120%); }
+  60% { opacity: 0.85; }
+  82% { opacity: 0.85; }
+  88%, 100% { opacity: 0; transform: translateX(430%); }
 }
 
 @keyframes hero-dot {
-  0% { box-shadow: 0 0 0 0 rgb(91 231 255 / 55%); }
-  70%, 100% { box-shadow: 0 0 0 9px rgb(91 231 255 / 0%); }
+  0% { opacity: 0.55; transform: scale(1); }
+  70%, 100% { opacity: 0; transform: scale(4.2); }
 }
 
 /* Procure5 suite: five systems surfaced inside the portfolio grid. */
@@ -2346,16 +2373,21 @@ html.m-enter .hero-home__visual {
   --p-action: var(--signal);
   --p-action-ink: var(--night);
   --p-focus: var(--signal);
-  transition: transform 320ms var(--ease-out), box-shadow 320ms ease, border-color 320ms ease;
+  transition: transform 300ms var(--ease-out), box-shadow 300ms var(--ease-out), border-color 300ms ease;
 }
 .home-duo .duo-product:nth-child(2) {
   --d1: #ff7a59;
   --d2: #ffc53d;
 }
 .home-duo .duo-product:hover {
-  transform: translateY(-5px);
   border-color: color-mix(in srgb, var(--d1) 42%, transparent);
   box-shadow: 0 40px 90px rgb(10 21 40 / 34%), 0 0 0 1px color-mix(in srgb, var(--d1) 18%, transparent);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .home-duo .duo-product:hover {
+    transform: translateY(-5px);
+  }
 }
 .home-duo .duo-product > header {
   display: flex;
@@ -2463,12 +2495,17 @@ html.m-enter .hero-home__visual {
   font-size: 0.8rem;
   letter-spacing: 0.06em;
   text-decoration: none;
-  transition: border-color 200ms ease, background 200ms ease, transform 200ms var(--ease-out);
+  transition: border-color 200ms ease, background-color 200ms ease, transform 200ms var(--ease-out);
 }
 .home-duo .duo-product__family a:hover {
-  transform: translateY(-1px);
   border-color: color-mix(in srgb, var(--d1) 55%, transparent);
   background: color-mix(in srgb, var(--d1) 14%, transparent);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .home-duo .duo-product__family a:hover {
+    transform: translateY(-1px);
+  }
 }
 .home-duo .duo-product__evidence {
   margin: 0.35rem 0 0;
@@ -2500,9 +2537,15 @@ html.m-enter .hero-home__visual {
 }
 .home-duo .duo-product:first-child:hover,
 .home-duo .duo-product:last-child:hover {
-  transform: translateY(-5px);
   border-color: color-mix(in srgb, var(--d1) 42%, transparent);
   box-shadow: 0 40px 90px rgb(10 21 40 / 34%), 0 0 0 1px color-mix(in srgb, var(--d1) 18%, transparent);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .home-duo .duo-product:first-child:hover,
+  .home-duo .duo-product:last-child:hover {
+    transform: translateY(-5px);
+  }
 }
 
 /* Bright stage accents: glowing icon tiles, luminous product names */

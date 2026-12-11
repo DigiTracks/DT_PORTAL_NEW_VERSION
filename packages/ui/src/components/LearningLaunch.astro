@@ -243,7 +243,6 @@ if (!platform) throw new Error(`No launch entry for ${route.path}`);
   .ll-free__tag { justify-self: start; padding: 0.3rem 0.55rem; background: var(--night); color: var(--paper-bright); font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; }
   .ll-free__link strong { font-family: var(--font-mono); font-size: clamp(1.05rem, 2.6vw, 1.9rem); font-weight: 500; letter-spacing: -0.01em; word-break: break-word; }
   .ll-free__cta { display: inline-flex; align-items: center; gap: 0.5rem; font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; }
-  .ll-free__link:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
   .ll-free__link:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
   .ll-free__note { margin: 1.2rem 0 0; max-width: 60ch; font-size: 0.9rem; line-height: 1.55; }
 
@@ -286,4 +285,7 @@ if (!platform) throw new Error(`No launch entry for ${route.path}`);
     .ll-hero { padding-block: 3rem 2.5rem; }
     .ll-links a { grid-template-columns: 2rem minmax(0, 1fr) 1.2rem; padding: 1rem 0; }
   }
+
+  @media (hover: hover) and (pointer: fine) {
+    }
 </style>

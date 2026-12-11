@@ -814,9 +814,14 @@
   transition: transform 220ms var(--ease-out), border-color 220ms ease, box-shadow 220ms ease;
 }
 .industry-sequence li:hover {
-  transform: translateY(-2px);
   border-left-color: var(--a1, var(--signal));
   box-shadow: 0 16px 36px rgb(13 27 46 / 10%), 0 0 0 1px rgb(255 197 61 / 10%);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .industry-sequence li:hover {
+    transform: translateY(-2px);
+  }
 }
 .industry-sequence li > span {
   padding-top: 0.28rem;
@@ -832,7 +837,11 @@
   opacity: 0.55;
   transition: transform 180ms ease, opacity 180ms ease;
 }
-.industry-sequence li:hover i { transform: translateX(3px); opacity: 1; }
+.industry-sequence li:hover i { opacity: 1; }
+
+@media (hover: hover) and (pointer: fine) {
+  .industry-sequence li:hover i { transform: translateX(3px); }
+}
 .industry-questions ol { gap: 0.8rem; }
 .industry-questions li {
   display: grid;
@@ -846,7 +855,6 @@
   transition: border-color 220ms ease, box-shadow 220ms ease, transform 220ms var(--ease-out);
 }
 .industry-questions li:hover {
-  transform: translateY(-2px);
   border-color: rgb(41 86 230 / 26%);
   box-shadow: 0 14px 32px rgb(13 27 46 / 9%), 0 0 0 1px rgb(255 197 61 / 10%);
 }
@@ -861,4 +869,10 @@
   border-radius: 14px;
   border: 1px solid rgb(13 27 46 / 12%);
   box-shadow: 0 12px 28px rgb(13 27 46 / 13%);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .industry-questions li:hover {
+    transform: translateY(-2px);
+  }
 }

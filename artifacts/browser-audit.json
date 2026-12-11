@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T07:47:57.291Z",
+  "generatedAt": "2026-12-11T08:25:40.981Z",
   "mode": "accessibility",
   "failures": [],
   "performance": [
@@ -1483,6 +1483,6 @@
       "failures": []
     }
   ],
-  "accessibilityGeneratedAt": "2026-12-11T07:48:52.761Z",
+  "accessibilityGeneratedAt": "2026-12-11T08:26:35.550Z",
   "performanceGeneratedAt": "2026-11-28T15:51:55.266Z"
 }
