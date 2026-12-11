@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:18:08.033Z",
+  "generatedAt": "2026-12-11T07:41:52.606Z",
   "method": "gzip level 9 for HTML, CSS and JavaScript; font transfer measured from real Chromium requests at 390px and 1440px for every body-class template",
   "limits": {
     "htmlGzipBytes": 100000,
@@ -11,8 +11,8 @@
     {
       "app": "portal",
       "htmlFiles": 63,
-      "totalBytes": 11072377,
-      "totalGzipBytes": 6152875,
+      "totalBytes": 11072534,
+      "totalGzipBytes": 6152913,
       "maxHtmlGzipBytes": {
         "app": "portal",
         "file": "apps/portal/dist/products/index.html",
@@ -154,8 +154,8 @@
     {
       "app": "learn",
       "htmlFiles": 9,
-      "totalBytes": 1914291,
-      "totalGzipBytes": 1355076,
+      "totalBytes": 1914466,
+      "totalGzipBytes": 1355111,
       "maxHtmlGzipBytes": {
         "app": "learn",
         "file": "apps/learn/dist/hcmfusion/index.html",
@@ -288,8 +288,8 @@
     {
       "app": "sourcecraft",
       "htmlFiles": 142,
-      "totalBytes": 17162694,
-      "totalGzipBytes": 11507294,
+      "totalBytes": 17162887,
+      "totalGzipBytes": 11507335,
       "maxHtmlGzipBytes": {
         "app": "sourcecraft",
         "file": "apps/sourcecraft/dist/explore/index.html",
@@ -420,20 +420,20 @@
     {
       "app": "procuresherpa",
       "htmlFiles": 2,
-      "totalBytes": 1214646,
-      "totalGzipBytes": 831870,
+      "totalBytes": 1214916,
+      "totalGzipBytes": 831973,
       "maxHtmlGzipBytes": {
         "app": "procuresherpa",
         "file": "apps/procuresherpa/dist/index.html",
         "bodyClass": "page-procuresherpa",
-        "htmlRawBytes": 192289,
-        "htmlGzipBytes": 24956,
+        "htmlRawBytes": 192361,
+        "htmlGzipBytes": 24973,
         "initialJavaScriptRawBytes": 14173,
         "initialJavaScriptGzipBytes": 5546,
         "initialCssRawBytes": 31029,
         "initialCssGzipBytes": 7441,
         "fontTransferBytes": 42424,
-        "initialReadingTransferBytes": 80367,
+        "initialReadingTransferBytes": 80384,
         "assets": {
           "css": [
             "apps/procuresherpa/dist/_astro/origin-common.ZaX1A5NL.css"
@@ -449,14 +449,14 @@
         "app": "procuresherpa",
         "file": "apps/procuresherpa/dist/index.html",
         "bodyClass": "page-procuresherpa",
-        "htmlRawBytes": 192289,
-        "htmlGzipBytes": 24956,
+        "htmlRawBytes": 192361,
+        "htmlGzipBytes": 24973,
         "initialJavaScriptRawBytes": 14173,
         "initialJavaScriptGzipBytes": 5546,
         "initialCssRawBytes": 31029,
         "initialCssGzipBytes": 7441,
         "fontTransferBytes": 42424,
-        "initialReadingTransferBytes": 80367,
+        "initialReadingTransferBytes": 80384,
         "assets": {
           "css": [
             "apps/procuresherpa/dist/_astro/origin-common.ZaX1A5NL.css"
@@ -525,7 +525,7 @@
         },
         {
           "file": "apps/procuresherpa/dist/index.html",
-          "bytes": 192289
+          "bytes": 192361
         },
         {
           "file": "apps/procuresherpa/dist/social/home-00f068fd22233afa.png",
@@ -552,8 +552,8 @@
     {
       "app": "learnpmo",
       "htmlFiles": 30,
-      "totalBytes": 3716956,
-      "totalGzipBytes": 2578161,
+      "totalBytes": 3717140,
+      "totalGzipBytes": 2578200,
       "maxHtmlGzipBytes": {
         "app": "learnpmo",
         "file": "apps/learnpmo/dist/assessments/index.html",
@@ -684,8 +684,8 @@
     {
       "app": "hcmfusion",
       "htmlFiles": 599,
-      "totalBytes": 72751287,
-      "totalGzipBytes": 51233975,
+      "totalBytes": 72751474,
+      "totalGzipBytes": 51234022,
       "maxHtmlGzipBytes": {
         "app": "hcmfusion",
         "file": "apps/hcmfusion/dist/index.html",
@@ -5957,14 +5957,14 @@
       "app": "procuresherpa",
       "file": "apps/procuresherpa/dist/index.html",
       "bodyClass": "page-procuresherpa",
-      "htmlRawBytes": 192289,
-      "htmlGzipBytes": 24956,
+      "htmlRawBytes": 192361,
+      "htmlGzipBytes": 24973,
       "initialJavaScriptRawBytes": 14173,
       "initialJavaScriptGzipBytes": 5546,
       "initialCssRawBytes": 31029,
       "initialCssGzipBytes": 7441,
       "fontTransferBytes": 42424,
-      "initialReadingTransferBytes": 80367,
+      "initialReadingTransferBytes": 80384,
       "assets": {
         "css": [
           "apps/procuresherpa/dist/_astro/origin-common.ZaX1A5NL.css"

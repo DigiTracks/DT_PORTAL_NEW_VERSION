@@ -427,7 +427,13 @@
       ],
       "impact": "Duplicate URL forms create avoidable crawl and analytics ambiguity.",
       "recommendation": "Choose one trailing-slash policy and issue one-hop 308 redirects for aliases while preserving deep-link mappings.",
-      "acceptanceCriteria": "Only canonical forms return 200; aliases redirect once to the same-origin canonical; no loops or chains."
+      "acceptanceCriteria": "Only canonical forms return 200; aliases redirect once to the same-origin canonical; no loops or chains.",
+      "updates": [
+        {
+          "date": "2026-12-01",
+          "note": "Trailing-slash behaviour measured locally on the Cloudflare Pages emulator (wrangler pages dev, portal origin). Canonical documents answer 200 once; every slashless alias answers 301 to the slash form and preserves the query string (/contact 301 -> /contact/, /contact?intent=demo 301 -> /contact/?intent=demo, /products/mindone-pro 301 -> /products/mindone-pro/). File-like technical paths are normalized too: /sitemap.xml/, /robots.txt/ and /favicon.ico/ previously answered 502 locally and now answer 301 to the exact file URL on all six origins through 18 generated rules in scripts/generate-deploy-manifests.mjs (852 redirects total; estate verifier updated to allow a slash-only normalization while still failing any redirect that shadows a file). The 45 registry-only file-like aliases stay out of _redirects by design because a redirect on such a path can shadow the static file."
+        }
+      ]
     },
     {
       "id": "DEF-016",
@@ -899,7 +905,13 @@
       ],
       "impact": "Manual synchronization increases the risk of stale counts, route omissions and inconsistent metadata.",
       "recommendation": "Drive routes, sitemaps, redirects, metadata, schema and tests from one typed registry; derive counts rather than duplicating them.",
-      "acceptanceCriteria": "Build/tests reject duplicate routes, missing content, cross-origin canonicals, unsupported claims and stale derived counts."
+      "acceptanceCriteria": "Build/tests reject duplicate routes, missing content, cross-origin canonicals, unsupported claims and stale derived counts.",
+      "updates": [
+        {
+          "date": "2026-12-01",
+          "note": "Route, prerender and metadata definitions reconciled against the generated registries. The route registry and the sitemap builder now agree on one rule: a route with redirectTo is never indexable and never appears in a sitemap (validation in packages/seo/src/routes.ts, filter in packages/seo/src/sitemap.ts, regression tests in tests/unit/redirects.test.ts). Local measurement on the rebuilt estate: 2,318 route records, 90 indexable pages, 879 redirectTo records, 852 deployed redirect rules. One missing content record was added for sourcecraft:/regions/ because the generated route existed without content. Stale counts in QA_REPORT.md were corrected to measured values. The operator-only generate-registries.mjs was not re-run because it needs Astro content collections that are absent from the working tree; the two registry edits were made directly and then verified by the full local gate."
+        }
+      ]
     },
     {
       "id": "DEF-034",
