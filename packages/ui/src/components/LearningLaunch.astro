@@ -240,6 +240,7 @@ if (!platform) throw new Error(`No launch entry for ${route.path}`);
   .ll-free__head { display: block; }
   .ll-free__head h2 { margin: 0.5rem 0 0; font-family: var(--font-display); font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 500; letter-spacing: -0.03em; }
   .ll-free__link { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 1rem 2rem; margin-top: 1.8rem; padding: clamp(1.4rem, 3vw, 2.2rem); border: 1px solid var(--ink); background: var(--paper-bright); text-decoration: none; color: var(--ink); transition: transform 200ms var(--ease-out), box-shadow 200ms ease; }
+  .ll-free__link:hover { box-shadow: 6px 6px 0 var(--ink); }
   .ll-free__tag { justify-self: start; padding: 0.3rem 0.55rem; background: var(--night); color: var(--paper-bright); font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; }
   .ll-free__link strong { font-family: var(--font-mono); font-size: clamp(1.05rem, 2.6vw, 1.9rem); font-weight: 500; letter-spacing: -0.01em; word-break: break-word; }
   .ll-free__cta { display: inline-flex; align-items: center; gap: 0.5rem; font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; }
@@ -287,5 +288,6 @@ if (!platform) throw new Error(`No launch entry for ${route.path}`);
   }
 
   @media (hover: hover) and (pointer: fine) {
-    }
+    .ll-free__link:hover { transform: translate(-2px, -2px); }
+  }
 </style>

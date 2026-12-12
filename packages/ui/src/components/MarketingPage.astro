@@ -430,6 +430,7 @@ const faqSchema = faqItems.length
     opacity: 0;
     transition: opacity 260ms ease;
   }
+  .mk-card:hover { border-color: rgb(41 86 230 / 30%); box-shadow: 0 20px 44px rgb(13 27 46 / 13%), 0 0 0 1px rgb(255 197 61 / 14%); }
   .mk-card:hover::before { opacity: 1; }
   .mk-card__index { font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.16em; color: #8a6114; }
   .mk-card h3 { margin: 0; font-family: var(--font-display); font-size: 1.32rem; font-weight: 550; letter-spacing: -0.02em; color: var(--ink); }
@@ -527,5 +528,6 @@ const faqSchema = faqItems.length
   @media (prefers-reduced-motion: reduce) { .mk-card, .mk-qa__item summary::after { transition: none; } }
 
   @media (hover: hover) and (pointer: fine) {
-    }
+    .mk-card:hover { transform: translateY(-4px); }
+  }
 </style>
