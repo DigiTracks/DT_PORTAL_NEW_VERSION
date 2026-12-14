@@ -1,6 +1,13 @@
 packages:
   - "apps/*"
   - "packages/*"
+overrides:
+  # Transitive dev-tooling advisories (audit 2026-12): ws via miniflare/wrangler,
+  # minimatch via lighthouse, css-what via svgo. None ship in site output; the
+  # overrides pin the patched versions locally.
+  "ws@<8.23.0": ">=8.23.0"
+  "minimatch@<11.0.10": ">=11.0.10"
+  "css-what@<8.1.0": ">=8.1.0"
 allowBuilds:
   esbuild: true
   workerd: true

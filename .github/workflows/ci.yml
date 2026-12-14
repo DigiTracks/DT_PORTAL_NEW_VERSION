@@ -1,0 +1,55 @@
+name: CI
+
+# Fast gates on every push and PR. The browser suites (e2e, lead-form, analytics,
+# a11y, route crawl) stay in the local 13-gate verify pipeline for now: they need
+# Playwright browsers and a preview server per app; promote them here when a
+# hosted runner budget is approved.
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # verify:preservation compares against the baseline commit.
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+
+      - name: Enable corepack (pnpm)
+        run: corepack enable
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Preservation
+        run: pnpm verify:preservation
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Unit tests
+        run: pnpm test
+
+      - name: Lead API tests
+        run: pnpm test:api
+
+      - name: Build
+        run: pnpm build
+
+      - name: Byte budgets
+        run: pnpm budget
+
+      - name: Estate verification
+        run: pnpm verify:estate

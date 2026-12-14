@@ -152,7 +152,7 @@ pnpm test:lead-form     # shared form and CTA/form event browser journeys
 pnpm test:analytics     # SourceCraft and ProcureSherpa export-event browser journeys
 ```
 
-`pnpm verify` reads `/data/HomeWorks/DT-Portal-main` solely to prove that reference repository is unchanged. It is therefore machine-specific; normal development and builds are not. The same checks can be run locally with `pnpm ci:seo` and the browser suites; no GitHub Actions or cloud minutes are required. The performance audit is separate from `pnpm verify` and must be run explicitly.
+`pnpm verify` reads `/data/HomeWorks/DT-Portal-main` solely to prove that reference repository is unchanged. It is therefore machine-specific; normal development and builds are not. The same checks can be run locally with `pnpm ci:seo` and the browser suites; no GitHub Actions or cloud minutes are required. A lightweight CI (`.github/workflows/ci.yml`) additionally runs the non-browser gates (preservation, types, unit, API, build, budgets, estate) on every push and pull request; the browser suites stay in the local verify pipeline. The performance audit is separate from `pnpm verify` and must be run explicitly.
 
 The local audit server intentionally serves uncompressed responses. Budget gzip figures are offline gzip-level-9 measurements, not confirmed deployment compression; production response compression remains unconfigured and unverified. Automated checks are evidence, not proof of WCAG conformance, field Core Web Vitals, measured INP, production behavior, customer outcomes, commercial entitlement, inbox delivery, CRM receipt or search-engine acceptance.
 

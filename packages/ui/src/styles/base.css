@@ -944,7 +944,9 @@ h3 em,
   color: var(--signal);
   font-size: 0.95rem;
   text-decoration: none;
-  transition: gap 180ms var(--ease-out), border-color 180ms ease, box-shadow 180ms var(--ease-out);
+  /* The affordance is the border underline plus the arrow's translateX; animating the
+     flex gap would reflow the row every frame, so gap itself never transitions. */
+  transition: border-color 180ms ease, box-shadow 180ms var(--ease-out);
 }
 
 .site-footer__top > div:not(.site-footer__intro) {
@@ -1027,7 +1029,6 @@ h3 em,
   }
 
   .site-footer__cta:hover {
-    gap: 0.9rem;
     border-color: var(--signal);
   }
 
