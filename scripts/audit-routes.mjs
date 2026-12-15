@@ -249,11 +249,11 @@ async function main() {
   const chromePath = ["/usr/bin/google-chrome", "/usr/bin/chromium", "/usr/bin/chromium-browser"].find((candidate) => fs.existsSync(candidate));
   if (!chromePath) throw new Error("A system Chromium executable is required");
   const routes = routeRegistry.filter((route) => route.indexable);
-  // Approved authored index set: 62 portal (including /resources/ and /trust/), 8 learn
+  // Approved authored index set: 60 portal (including /resources/ and /trust/), 8 learn
   // (including hand-authored /privacy/ and /terms/), 5 SourceCraft public index pages,
   // 1 ProcureSherpa, 12 LearnPMO and 2 HCM Fusion. SourceCraft /compare/ and /dashboard/
   // are app workspaces and must remain noindex.
-  if (routes.length !== 90) throw new Error(`Expected 90 indexable routes, found ${routes.length}`);
+  if (routes.length !== 88) throw new Error(`Expected 88 indexable routes, found ${routes.length}`);
   const servers = await Promise.all(Object.keys(ports).map(startServer));
   const browser = await chromium.launch({ executablePath: chromePath, headless: true, args: ["--no-sandbox", "--disable-dev-shm-usage"] });
   const page = await browser.newPage();
