@@ -212,6 +212,46 @@ body.page-learning-entry {
   }
 }
 
+/* Premium stage depth: a warm halo behind the floating cards and a gold
+   keyline on each card that draws in on hover. Pointer-gated, compositor-only. */
+.learning-stage::before {
+  position: absolute;
+  inset: 12% -8% -14%;
+  z-index: 0;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(243 207 101 / 42%), rgb(239 118 88 / 16%) 55%, transparent 78%);
+  filter: blur(24px);
+  content: "";
+  pointer-events: none;
+}
+
+.learning-stage__card::after {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background: linear-gradient(90deg, var(--ink), rgb(243 207 101 / 92%), transparent);
+  content: "";
+  transform: scaleX(0.18);
+  transform-origin: left center;
+  transition: transform 320ms var(--ease-out);
+}
+
+.learning-stage__card--4::after {
+  background: linear-gradient(90deg, #f3cf65, rgb(255 250 240 / 90%), transparent);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .learning-stage__card:hover::after {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .learning-stage__card::after {
+    transition: none;
+  }
+}
+
 
 .learning-hero__ledger {
   display: flex;

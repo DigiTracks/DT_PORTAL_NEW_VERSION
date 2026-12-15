@@ -204,6 +204,19 @@ body.page-sourcecraft {
   font-style: normal;
 }
 
+/* Gold keyline draws across the card on hover; compositor-only transform. */
+.source-reference-card::after {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background: linear-gradient(90deg, #d95c43, #f3cf65 55%, transparent);
+  content: "";
+  transform: scaleX(0.22);
+  transform-origin: left center;
+  transition: transform 320ms var(--ease-out);
+  pointer-events: none;
+}
+
 .source-reference-card--1 {
   background: #fffaf0;
   transform: rotate(-1.2deg) translateX(0.7rem);
@@ -232,10 +245,20 @@ body.page-sourcecraft {
     transform: translateY(-4px) rotate(0deg);
   }
 
+  .source-reference-card:hover::after {
+    transform: scaleX(1);
+  }
+
   .source-reference-card:hover strong {
     text-decoration: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: 0.12em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .source-reference-card::after {
+    transition: none;
   }
 }
 

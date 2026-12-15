@@ -1,10 +1,10 @@
-// Generated from the approved audit baseline on 2026-11-27.
+// Generated from the approved audit baseline on 2026-12-15.
 export const governedContent = [
   {
     "id": "hcmfusion:/certifications/cross-module-implementation/",
-    "title": "Cross-module implementation paper · HCM Fusion",
+    "title": "HCM Fusion Certifications Cross Module Implementation | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/certifications/cross-module-implementation/",
@@ -20,9 +20,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/certifications/hcm-foundations/",
-    "title": "HCM Foundations paper · HCM Fusion",
+    "title": "HCM Fusion Certifications Hcm Foundations | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/certifications/hcm-foundations/",
@@ -38,9 +38,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/certifications/recruiting/",
-    "title": "Recruiting paper · HCM Fusion",
+    "title": "HCM Fusion Certifications Recruiting | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/certifications/recruiting/",
@@ -56,9 +56,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/certifications/time-and-labor/",
-    "title": "Time and Labor paper · HCM Fusion",
+    "title": "HCM Fusion Certifications Time And Labor | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/certifications/time-and-labor/",
@@ -74,9 +74,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-accrual-plan/",
-    "title": "The accrual plan, configured — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Accrual Plan | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-accrual-plan/",
@@ -92,9 +92,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-certification/",
-    "title": "Absence certifications — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Certification | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-certification/",
@@ -110,9 +110,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-compensatory-plan/",
-    "title": "Compensatory time plans — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Compensatory Plan | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-compensatory-plan/",
@@ -128,9 +128,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-component/",
-    "title": "The six absence components — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Component | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-component/",
@@ -146,9 +146,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-concurrency/",
-    "title": "Concurrency vs concurrent entitlement vs plan priority — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Concurrency | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-concurrency/",
@@ -164,9 +164,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-data-loading/",
-    "title": "Loading absence data (integrated workbooks and HCM Spreadsheet Data Loader) — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Data Loading | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-data-loading/",
@@ -182,9 +182,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-date-effectivity/",
-    "title": "Date effectivity — update vs correct vs end-date — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Date Effectivity | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-date-effectivity/",
@@ -200,9 +200,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-deep-links/",
-    "title": "Deep links — getting people straight to a page — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Deep Links | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-deep-links/",
@@ -218,9 +218,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-donation-plan/",
-    "title": "Donation plans — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Donation Plan | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-donation-plan/",
@@ -236,9 +236,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-eligibility-profile/",
-    "title": "Eligibility profiles and derived factors — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Eligibility Profile | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-eligibility-profile/",
@@ -254,9 +254,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-extracts/",
-    "title": "HCM Extracts — getting absence data out and reconciling it with payroll — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Extracts | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-extracts/",
@@ -272,9 +272,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-fast-formula/",
-    "title": "Fast formulas in Absence Management — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Fast Formula | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-fast-formula/",
@@ -290,9 +290,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-lookups-flexfields/",
-    "title": "Lookups, value sets, and flexfields — where lists and extra fields come from — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Lookups Flexfields | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-lookups-flexfields/",
@@ -308,9 +308,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-payroll-elements/",
-    "title": "Payroll elements that pay and account for absences — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Payroll Elements | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-payroll-elements/",
@@ -326,9 +326,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-plan/",
-    "title": "Absence plan — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Plan | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-plan/",
@@ -344,9 +344,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-processes/",
-    "title": "Absence processes — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Processes | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-processes/",
@@ -362,9 +362,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-processing-rules/",
-    "title": "Absence approval and processing rules — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Processing Rules | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-processing-rules/",
@@ -380,9 +380,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-qualification-plan/",
-    "title": "Qualification plans and entitlement bands — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Qualification Plan | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-qualification-plan/",
@@ -398,9 +398,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-rate-definition/",
-    "title": "Rate definitions for absence payments — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Rate Definition | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-rate-definition/",
@@ -416,9 +416,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-schedule-resolution/",
-    "title": "Absence duration and the work schedule — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Schedule Resolution | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-schedule-resolution/",
@@ -434,9 +434,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-type-display-rules/",
-    "title": "Display features: what the recording pages show and enforce — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Type Display Rules | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-type-display-rules/",
@@ -452,9 +452,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-type-record/",
-    "title": "Absence types, reasons, and categories — the record workers touch — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Type Record | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-type-record/",
@@ -470,9 +470,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/absence-type/",
-    "title": "Absence type — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Absence Type | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/absence-type/",
@@ -488,9 +488,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/bridge-orc-corehr/",
-    "title": "ORC to Core HR bridge — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Bridge Orc Corehr | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/bridge-orc-corehr/",
@@ -506,9 +506,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/bridge-otl-payroll/",
-    "title": "OTL to Payroll bridge — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Bridge Otl Payroll | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/bridge-otl-payroll/",
@@ -524,9 +524,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/bridge-otl-pc/",
-    "title": "OTL to Project Costing bridge — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Bridge Otl Pc | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/bridge-otl-pc/",
@@ -542,9 +542,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/core-hr-assignment/",
-    "title": "Assignment — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Core Hr Assignment | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/core-hr-assignment/",
@@ -560,9 +560,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/core-hr-business-unit/",
-    "title": "Business unit — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Core Hr Business Unit | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/core-hr-business-unit/",
@@ -578,9 +578,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/core-hr-department/",
-    "title": "Department — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Core Hr Department | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/core-hr-department/",
@@ -596,9 +596,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/core-hr-enterprise/",
-    "title": "The enterprise — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Core Hr Enterprise | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/core-hr-enterprise/",
@@ -614,9 +614,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/core-hr-job/",
-    "title": "Job — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Core Hr Job | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/core-hr-job/",
@@ -632,9 +632,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/core-hr-legal-entity/",
-    "title": "Legal entity and legal employer — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Core Hr Legal Entity | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/core-hr-legal-entity/",
@@ -650,9 +650,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/core-hr-payroll-relationship/",
-    "title": "Payroll relationship — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Core Hr Payroll Relationship | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/core-hr-payroll-relationship/",
@@ -668,9 +668,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/core-hr-position/",
-    "title": "Position — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Core Hr Position | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/core-hr-position/",
@@ -686,9 +686,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/core-hr-security-model/",
-    "title": "The security model — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Core Hr Security Model | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/core-hr-security-model/",
@@ -704,9 +704,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/core-hr-three-structures/",
-    "title": "Legal, managerial and functional structures — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Core Hr Three Structures | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/core-hr-three-structures/",
@@ -722,9 +722,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/core-hr-work-relationship/",
-    "title": "Work relationship — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Core Hr Work Relationship | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/core-hr-work-relationship/",
@@ -740,9 +740,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/orc-application-flows/",
-    "title": "Job application flow — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Orc Application Flows | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/orc-application-flows/",
@@ -758,9 +758,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/orc-career-site/",
-    "title": "Career site — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Orc Career Site | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/orc-career-site/",
@@ -776,9 +776,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/orc-contextualization/",
-    "title": "Career site contextualization — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Orc Contextualization | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/orc-contextualization/",
@@ -794,9 +794,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/orc-mental-model/",
-    "title": "Oracle Recruiting mental model — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Orc Mental Model | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/orc-mental-model/",
@@ -812,9 +812,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/orc-offering/",
-    "title": "Recruiting and Candidate Experience offering — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Orc Offering | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/orc-offering/",
@@ -830,9 +830,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/orc-person-id/",
-    "title": "Person ID on a recruiting user — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Orc Person Id | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/orc-person-id/",
@@ -848,9 +848,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/orc-requisition-rest-access/",
-    "title": "Requisition REST grants — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Orc Requisition Rest Access | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/orc-requisition-rest-access/",
@@ -866,9 +866,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/orc-requisition/",
-    "title": "Job requisition — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Orc Requisition | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/orc-requisition/",
@@ -884,9 +884,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/orc-selection-processes/",
-    "title": "Candidate selection process — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Orc Selection Processes | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/orc-selection-processes/",
@@ -902,9 +902,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/otl-calculation-rules/",
-    "title": "Time calculation rules — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Otl Calculation Rules | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/otl-calculation-rules/",
@@ -920,9 +920,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/otl-consumer-sets/",
-    "title": "Time consumer set — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Otl Consumer Sets | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/otl-consumer-sets/",
@@ -938,9 +938,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/otl-consumer-validation/",
-    "title": "Consumer validation — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Otl Consumer Validation | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/otl-consumer-validation/",
@@ -956,9 +956,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/otl-entry-profile/",
-    "title": "Worker time entry profile — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Otl Entry Profile | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/otl-entry-profile/",
@@ -974,9 +974,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/otl-entry-rules/",
-    "title": "Time entry rules — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Otl Entry Rules | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/otl-entry-rules/",
@@ -992,9 +992,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/otl-exception/",
-    "title": "Time entry exception — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Otl Exception | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/otl-exception/",
@@ -1010,9 +1010,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/otl-hcm-group/",
-    "title": "HCM group — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Otl Hcm Group | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/otl-hcm-group/",
@@ -1028,9 +1028,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/otl-periods/",
-    "title": "Repeating time period — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Otl Periods | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/otl-periods/",
@@ -1046,9 +1046,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/otl-processing-chain/",
-    "title": "The five-stage processing chain — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Otl Processing Chain | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/otl-processing-chain/",
@@ -1064,9 +1064,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/otl-processing-profile/",
-    "title": "Worker Time Processing Profile — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Otl Processing Profile | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/otl-processing-profile/",
@@ -1082,9 +1082,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/otl-reporting-channels/",
-    "title": "Time reporting channels — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Otl Reporting Channels | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/otl-reporting-channels/",
@@ -1100,9 +1100,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/otl-rule-types/",
-    "title": "Rule types — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Otl Rule Types | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/otl-rule-types/",
@@ -1118,9 +1118,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/otl-time-card-actions/",
-    "title": "Time card actions — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Otl Time Card Actions | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/otl-time-card-actions/",
@@ -1136,9 +1136,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/otl-time-consumer/",
-    "title": "Time consumer — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Otl Time Consumer | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/otl-time-consumer/",
@@ -1154,9 +1154,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/payroll-calc-card/",
-    "title": "The personal calculation card — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Payroll Calc Card | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/payroll-calc-card/",
@@ -1172,9 +1172,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/payroll-cycle/",
-    "title": "The payroll cycle — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Payroll Cycle | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/payroll-cycle/",
@@ -1190,9 +1190,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/payroll-earnings-deductions/",
-    "title": "The Earnings and Deductions page and what feeds it — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Payroll Earnings Deductions | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/payroll-earnings-deductions/",
@@ -1208,9 +1208,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/payroll-element-entry/",
-    "title": "Standard element entries: where pay inputs live — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Payroll Element Entry | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/payroll-element-entry/",
@@ -1226,9 +1226,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/payroll-entry/",
-    "title": "Personal payroll entries — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Payroll Entry | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/payroll-entry/",
@@ -1244,9 +1244,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/payroll-flow/",
-    "title": "Payroll flows and flow patterns — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Payroll Flow | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/payroll-flow/",
@@ -1262,9 +1262,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/payroll-payment-method/",
-    "title": "The personal payment method — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Payroll Payment Method | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/payroll-payment-method/",
@@ -1280,9 +1280,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/payroll-relationship/",
-    "title": "The payroll relationship — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Payroll Relationship | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/payroll-relationship/",
@@ -1298,9 +1298,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/payroll-transfer/",
-    "title": "Assigning and transferring a payroll — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Payroll Transfer | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/payroll-transfer/",
@@ -1316,9 +1316,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/concepts/payroll-tru/",
-    "title": "The tax reporting unit (TRU) — Concepts · HCM Fusion",
+    "title": "HCM Fusion Concepts Payroll Tru | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/concepts/payroll-tru/",
@@ -1334,9 +1334,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ACCRUAL-001/",
-    "title": "ABS-ACCRUAL-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ACCRUAL 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ACCRUAL-001/",
@@ -1352,9 +1352,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ACCRUAL-002/",
-    "title": "ABS-ACCRUAL-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ACCRUAL 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ACCRUAL-002/",
@@ -1370,9 +1370,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ACCRUAL-003/",
-    "title": "ABS-ACCRUAL-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ACCRUAL 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ACCRUAL-003/",
@@ -1388,9 +1388,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ACCRUAL-004/",
-    "title": "ABS-ACCRUAL-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ACCRUAL 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ACCRUAL-004/",
@@ -1406,9 +1406,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ACCRUAL-006/",
-    "title": "ABS-ACCRUAL-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ACCRUAL 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ACCRUAL-006/",
@@ -1424,9 +1424,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ACCRUAL-007/",
-    "title": "ABS-ACCRUAL-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ACCRUAL 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ACCRUAL-007/",
@@ -1442,9 +1442,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ACCRUAL-008/",
-    "title": "ABS-ACCRUAL-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ACCRUAL 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ACCRUAL-008/",
@@ -1460,9 +1460,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ACCRUAL-009/",
-    "title": "ABS-ACCRUAL-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ACCRUAL 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ACCRUAL-009/",
@@ -1478,9 +1478,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ACCRUAL-010/",
-    "title": "ABS-ACCRUAL-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ACCRUAL 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ACCRUAL-010/",
@@ -1496,9 +1496,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ACCRUAL-011/",
-    "title": "ABS-ACCRUAL-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ACCRUAL 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ACCRUAL-011/",
@@ -1514,9 +1514,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ACCRUAL-012/",
-    "title": "ABS-ACCRUAL-012 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ACCRUAL 012 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ACCRUAL-012/",
@@ -1532,9 +1532,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ACCRUAL-014/",
-    "title": "ABS-ACCRUAL-014 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ACCRUAL 014 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ACCRUAL-014/",
@@ -1550,9 +1550,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CERT-001/",
-    "title": "ABS-CERT-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CERT 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CERT-001/",
@@ -1568,9 +1568,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CERT-002/",
-    "title": "ABS-CERT-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CERT 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CERT-002/",
@@ -1586,9 +1586,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CERT-003/",
-    "title": "ABS-CERT-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CERT 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CERT-003/",
@@ -1604,9 +1604,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CERT-004/",
-    "title": "ABS-CERT-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CERT 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CERT-004/",
@@ -1622,9 +1622,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CERT-005/",
-    "title": "ABS-CERT-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CERT 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CERT-005/",
@@ -1640,9 +1640,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CERT-006/",
-    "title": "ABS-CERT-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CERT 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CERT-006/",
@@ -1658,9 +1658,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CERT-007/",
-    "title": "ABS-CERT-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CERT 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CERT-007/",
@@ -1676,9 +1676,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CERT-008/",
-    "title": "ABS-CERT-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CERT 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CERT-008/",
@@ -1694,9 +1694,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CERT-009/",
-    "title": "ABS-CERT-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CERT 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CERT-009/",
@@ -1712,9 +1712,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CERT-010/",
-    "title": "ABS-CERT-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CERT 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CERT-010/",
@@ -1730,9 +1730,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-COMP-001/",
-    "title": "ABS-COMP-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS COMP 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-COMP-001/",
@@ -1748,9 +1748,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-COMP-002/",
-    "title": "ABS-COMP-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS COMP 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-COMP-002/",
@@ -1766,9 +1766,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-COMP-003/",
-    "title": "ABS-COMP-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS COMP 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-COMP-003/",
@@ -1784,9 +1784,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-COMP-004/",
-    "title": "ABS-COMP-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS COMP 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-COMP-004/",
@@ -1802,9 +1802,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-COMP-005/",
-    "title": "ABS-COMP-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS COMP 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-COMP-005/",
@@ -1820,9 +1820,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-COMP-006/",
-    "title": "ABS-COMP-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS COMP 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-COMP-006/",
@@ -1838,9 +1838,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-COMP-007/",
-    "title": "ABS-COMP-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS COMP 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-COMP-007/",
@@ -1856,9 +1856,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CTIME-001/",
-    "title": "ABS-CTIME-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CTIME 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CTIME-001/",
@@ -1874,9 +1874,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CTIME-002/",
-    "title": "ABS-CTIME-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CTIME 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CTIME-002/",
@@ -1892,9 +1892,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CTIME-003/",
-    "title": "ABS-CTIME-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CTIME 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CTIME-003/",
@@ -1910,9 +1910,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CTIME-004/",
-    "title": "ABS-CTIME-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CTIME 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CTIME-004/",
@@ -1928,9 +1928,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CTIME-005/",
-    "title": "ABS-CTIME-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CTIME 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CTIME-005/",
@@ -1946,9 +1946,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CTIME-006/",
-    "title": "ABS-CTIME-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CTIME 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CTIME-006/",
@@ -1964,9 +1964,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CTIME-007/",
-    "title": "ABS-CTIME-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CTIME 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CTIME-007/",
@@ -1982,9 +1982,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CTIME-008/",
-    "title": "ABS-CTIME-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CTIME 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CTIME-008/",
@@ -2000,9 +2000,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CTIME-009/",
-    "title": "ABS-CTIME-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CTIME 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CTIME-009/",
@@ -2018,9 +2018,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-CTIME-010/",
-    "title": "ABS-CTIME-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS CTIME 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-CTIME-010/",
@@ -2036,9 +2036,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DATE-001/",
-    "title": "ABS-DATE-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DATE 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DATE-001/",
@@ -2054,9 +2054,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DATE-002/",
-    "title": "ABS-DATE-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DATE 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DATE-002/",
@@ -2072,9 +2072,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DATE-003/",
-    "title": "ABS-DATE-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DATE 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DATE-003/",
@@ -2090,9 +2090,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DATE-004/",
-    "title": "ABS-DATE-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DATE 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DATE-004/",
@@ -2108,9 +2108,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DATE-005/",
-    "title": "ABS-DATE-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DATE 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DATE-005/",
@@ -2126,9 +2126,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DATE-006/",
-    "title": "ABS-DATE-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DATE 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DATE-006/",
@@ -2144,9 +2144,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DATE-007/",
-    "title": "ABS-DATE-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DATE 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DATE-007/",
@@ -2162,9 +2162,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DATE-008/",
-    "title": "ABS-DATE-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DATE 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DATE-008/",
@@ -2180,9 +2180,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DATE-009/",
-    "title": "ABS-DATE-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DATE 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DATE-009/",
@@ -2198,9 +2198,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DON-003/",
-    "title": "ABS-DON-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DON 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DON-003/",
@@ -2216,9 +2216,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DON-004/",
-    "title": "ABS-DON-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DON 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DON-004/",
@@ -2234,9 +2234,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DON-005/",
-    "title": "ABS-DON-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DON 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DON-005/",
@@ -2252,9 +2252,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DON-007/",
-    "title": "ABS-DON-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DON 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DON-007/",
@@ -2270,9 +2270,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DON-008/",
-    "title": "ABS-DON-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DON 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DON-008/",
@@ -2288,9 +2288,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DON-009/",
-    "title": "ABS-DON-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DON 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DON-009/",
@@ -2306,9 +2306,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DON-010/",
-    "title": "ABS-DON-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DON 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DON-010/",
@@ -2324,9 +2324,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DON-011/",
-    "title": "ABS-DON-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DON 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DON-011/",
@@ -2342,9 +2342,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-DON-012/",
-    "title": "ABS-DON-012 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS DON 012 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-DON-012/",
@@ -2360,9 +2360,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELEM-001/",
-    "title": "ABS-ELEM-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELEM 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELEM-001/",
@@ -2378,9 +2378,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELEM-002/",
-    "title": "ABS-ELEM-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELEM 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELEM-002/",
@@ -2396,9 +2396,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELEM-003/",
-    "title": "ABS-ELEM-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELEM 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELEM-003/",
@@ -2414,9 +2414,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELEM-004/",
-    "title": "ABS-ELEM-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELEM 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELEM-004/",
@@ -2432,9 +2432,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELEM-005/",
-    "title": "ABS-ELEM-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELEM 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELEM-005/",
@@ -2450,9 +2450,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELEM-006/",
-    "title": "ABS-ELEM-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELEM 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELEM-006/",
@@ -2468,9 +2468,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELEM-007/",
-    "title": "ABS-ELEM-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELEM 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELEM-007/",
@@ -2486,9 +2486,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELEM-008/",
-    "title": "ABS-ELEM-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELEM 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELEM-008/",
@@ -2504,9 +2504,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELIG-001/",
-    "title": "ABS-ELIG-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELIG 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELIG-001/",
@@ -2522,9 +2522,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELIG-002/",
-    "title": "ABS-ELIG-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELIG 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELIG-002/",
@@ -2540,9 +2540,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELIG-003/",
-    "title": "ABS-ELIG-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELIG 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELIG-003/",
@@ -2558,9 +2558,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELIG-004/",
-    "title": "ABS-ELIG-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELIG 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELIG-004/",
@@ -2576,9 +2576,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELIG-005/",
-    "title": "ABS-ELIG-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELIG 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELIG-005/",
@@ -2594,9 +2594,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELIG-009/",
-    "title": "ABS-ELIG-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELIG 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELIG-009/",
@@ -2612,9 +2612,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELIG-010/",
-    "title": "ABS-ELIG-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELIG 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELIG-010/",
@@ -2630,9 +2630,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELIG-011/",
-    "title": "ABS-ELIG-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELIG 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELIG-011/",
@@ -2648,9 +2648,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-ELIG-012/",
-    "title": "ABS-ELIG-012 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS ELIG 012 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-ELIG-012/",
@@ -2666,9 +2666,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FLEX-001/",
-    "title": "ABS-FLEX-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FLEX 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FLEX-001/",
@@ -2684,9 +2684,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FLEX-002/",
-    "title": "ABS-FLEX-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FLEX 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FLEX-002/",
@@ -2702,9 +2702,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FLEX-003/",
-    "title": "ABS-FLEX-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FLEX 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FLEX-003/",
@@ -2720,9 +2720,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FLEX-004/",
-    "title": "ABS-FLEX-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FLEX 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FLEX-004/",
@@ -2738,9 +2738,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FLEX-005/",
-    "title": "ABS-FLEX-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FLEX 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FLEX-005/",
@@ -2756,9 +2756,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FLEX-006/",
-    "title": "ABS-FLEX-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FLEX 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FLEX-006/",
@@ -2774,9 +2774,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FORM-001/",
-    "title": "ABS-FORM-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FORM 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FORM-001/",
@@ -2792,9 +2792,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FORM-003/",
-    "title": "ABS-FORM-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FORM 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FORM-003/",
@@ -2810,9 +2810,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FORM-004/",
-    "title": "ABS-FORM-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FORM 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FORM-004/",
@@ -2828,9 +2828,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FORM-005/",
-    "title": "ABS-FORM-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FORM 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FORM-005/",
@@ -2846,9 +2846,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FORM-006/",
-    "title": "ABS-FORM-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FORM 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FORM-006/",
@@ -2864,9 +2864,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FORM-007/",
-    "title": "ABS-FORM-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FORM 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FORM-007/",
@@ -2882,9 +2882,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FORM-008/",
-    "title": "ABS-FORM-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FORM 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FORM-008/",
@@ -2900,9 +2900,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FORM-011/",
-    "title": "ABS-FORM-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FORM 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FORM-011/",
@@ -2918,9 +2918,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FORM-012/",
-    "title": "ABS-FORM-012 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FORM 012 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FORM-012/",
@@ -2936,9 +2936,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FORM-013/",
-    "title": "ABS-FORM-013 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FORM 013 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FORM-013/",
@@ -2954,9 +2954,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-FORM-014/",
-    "title": "ABS-FORM-014 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS FORM 014 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-FORM-014/",
@@ -2972,9 +2972,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-LINK-001/",
-    "title": "ABS-LINK-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS LINK 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-LINK-001/",
@@ -2990,9 +2990,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-LOAD-001/",
-    "title": "ABS-LOAD-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS LOAD 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-LOAD-001/",
@@ -3008,9 +3008,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-LOAD-002/",
-    "title": "ABS-LOAD-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS LOAD 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-LOAD-002/",
@@ -3026,9 +3026,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-LOAD-003/",
-    "title": "ABS-LOAD-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS LOAD 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-LOAD-003/",
@@ -3044,9 +3044,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-LOAD-004/",
-    "title": "ABS-LOAD-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS LOAD 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-LOAD-004/",
@@ -3062,9 +3062,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-LOAD-005/",
-    "title": "ABS-LOAD-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS LOAD 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-LOAD-005/",
@@ -3080,9 +3080,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-LOAD-006/",
-    "title": "ABS-LOAD-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS LOAD 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-LOAD-006/",
@@ -3098,9 +3098,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-LOAD-007/",
-    "title": "ABS-LOAD-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS LOAD 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-LOAD-007/",
@@ -3116,9 +3116,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-LOAD-008/",
-    "title": "ABS-LOAD-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS LOAD 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-LOAD-008/",
@@ -3134,9 +3134,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-LOOKUP-001/",
-    "title": "ABS-LOOKUP-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS LOOKUP 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-LOOKUP-001/",
@@ -3152,9 +3152,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-LOOKUP-002/",
-    "title": "ABS-LOOKUP-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS LOOKUP 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-LOOKUP-002/",
@@ -3170,9 +3170,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-LOOKUP-003/",
-    "title": "ABS-LOOKUP-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS LOOKUP 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-LOOKUP-003/",
@@ -3188,9 +3188,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-LOOKUP-004/",
-    "title": "ABS-LOOKUP-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS LOOKUP 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-LOOKUP-004/",
@@ -3206,9 +3206,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-LOOKUP-005/",
-    "title": "ABS-LOOKUP-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS LOOKUP 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-LOOKUP-005/",
@@ -3224,9 +3224,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-LOOKUP-006/",
-    "title": "ABS-LOOKUP-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS LOOKUP 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-LOOKUP-006/",
@@ -3242,9 +3242,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-LOOKUP-007/",
-    "title": "ABS-LOOKUP-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS LOOKUP 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-LOOKUP-007/",
@@ -3260,9 +3260,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PLAN-001/",
-    "title": "ABS-PLAN-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PLAN 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PLAN-001/",
@@ -3278,9 +3278,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PLAN-002/",
-    "title": "ABS-PLAN-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PLAN 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PLAN-002/",
@@ -3296,9 +3296,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PLAN-003/",
-    "title": "ABS-PLAN-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PLAN 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PLAN-003/",
@@ -3314,9 +3314,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PLAN-004/",
-    "title": "ABS-PLAN-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PLAN 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PLAN-004/",
@@ -3332,9 +3332,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PLAN-005/",
-    "title": "ABS-PLAN-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PLAN 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PLAN-005/",
@@ -3350,9 +3350,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PLAN-006/",
-    "title": "ABS-PLAN-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PLAN 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PLAN-006/",
@@ -3368,9 +3368,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PLAN-007/",
-    "title": "ABS-PLAN-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PLAN 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PLAN-007/",
@@ -3386,9 +3386,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PROC-001/",
-    "title": "ABS-PROC-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PROC 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PROC-001/",
@@ -3404,9 +3404,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PROC-002/",
-    "title": "ABS-PROC-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PROC 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PROC-002/",
@@ -3422,9 +3422,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PROC-003/",
-    "title": "ABS-PROC-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PROC 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PROC-003/",
@@ -3440,9 +3440,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PROC-004/",
-    "title": "ABS-PROC-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PROC 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PROC-004/",
@@ -3458,9 +3458,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PROC-005/",
-    "title": "ABS-PROC-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PROC 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PROC-005/",
@@ -3476,9 +3476,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PROC-006/",
-    "title": "ABS-PROC-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PROC 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PROC-006/",
@@ -3494,9 +3494,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PROC-007/",
-    "title": "ABS-PROC-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PROC 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PROC-007/",
@@ -3512,9 +3512,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PROC-008/",
-    "title": "ABS-PROC-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PROC 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PROC-008/",
@@ -3530,9 +3530,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PROC-009/",
-    "title": "ABS-PROC-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PROC 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PROC-009/",
@@ -3548,9 +3548,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PROC-010/",
-    "title": "ABS-PROC-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PROC 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PROC-010/",
@@ -3566,9 +3566,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PROC-011/",
-    "title": "ABS-PROC-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PROC 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PROC-011/",
@@ -3584,9 +3584,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PROC-012/",
-    "title": "ABS-PROC-012 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PROC 012 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PROC-012/",
@@ -3602,9 +3602,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-PROC-013/",
-    "title": "ABS-PROC-013 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS PROC 013 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-PROC-013/",
@@ -3620,9 +3620,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-QUAL-001/",
-    "title": "ABS-QUAL-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS QUAL 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-QUAL-001/",
@@ -3638,9 +3638,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-QUAL-002/",
-    "title": "ABS-QUAL-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS QUAL 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-QUAL-002/",
@@ -3656,9 +3656,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-QUAL-003/",
-    "title": "ABS-QUAL-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS QUAL 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-QUAL-003/",
@@ -3674,9 +3674,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-QUAL-004/",
-    "title": "ABS-QUAL-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS QUAL 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-QUAL-004/",
@@ -3692,9 +3692,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-QUAL-005/",
-    "title": "ABS-QUAL-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS QUAL 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-QUAL-005/",
@@ -3710,9 +3710,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-QUAL-006/",
-    "title": "ABS-QUAL-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS QUAL 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-QUAL-006/",
@@ -3728,9 +3728,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-QUAL-008/",
-    "title": "ABS-QUAL-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS QUAL 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-QUAL-008/",
@@ -3746,9 +3746,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-QUAL-009/",
-    "title": "ABS-QUAL-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS QUAL 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-QUAL-009/",
@@ -3764,9 +3764,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-QUAL-010/",
-    "title": "ABS-QUAL-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS QUAL 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-QUAL-010/",
@@ -3782,9 +3782,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-QUAL-011/",
-    "title": "ABS-QUAL-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS QUAL 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-QUAL-011/",
@@ -3800,9 +3800,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-QUAL-012/",
-    "title": "ABS-QUAL-012 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS QUAL 012 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-QUAL-012/",
@@ -3818,9 +3818,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-RATE-001/",
-    "title": "ABS-RATE-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS RATE 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-RATE-001/",
@@ -3836,9 +3836,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-RATE-002/",
-    "title": "ABS-RATE-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS RATE 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-RATE-002/",
@@ -3854,9 +3854,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-RATE-003/",
-    "title": "ABS-RATE-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS RATE 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-RATE-003/",
@@ -3872,9 +3872,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-RATE-004/",
-    "title": "ABS-RATE-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS RATE 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-RATE-004/",
@@ -3890,9 +3890,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-RATE-006/",
-    "title": "ABS-RATE-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS RATE 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-RATE-006/",
@@ -3908,9 +3908,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-RATE-007/",
-    "title": "ABS-RATE-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS RATE 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-RATE-007/",
@@ -3926,9 +3926,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-RATE-008/",
-    "title": "ABS-RATE-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS RATE 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-RATE-008/",
@@ -3944,9 +3944,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-RATE-009/",
-    "title": "ABS-RATE-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS RATE 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-RATE-009/",
@@ -3962,9 +3962,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-RATE-010/",
-    "title": "ABS-RATE-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS RATE 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-RATE-010/",
@@ -3980,9 +3980,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-RULE-001/",
-    "title": "ABS-RULE-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS RULE 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-RULE-001/",
@@ -3998,9 +3998,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-RULE-002/",
-    "title": "ABS-RULE-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS RULE 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-RULE-002/",
@@ -4016,9 +4016,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-RULE-003/",
-    "title": "ABS-RULE-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS RULE 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-RULE-003/",
@@ -4034,9 +4034,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-SCHED-001/",
-    "title": "ABS-SCHED-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS SCHED 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-SCHED-001/",
@@ -4052,9 +4052,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-SCHED-002/",
-    "title": "ABS-SCHED-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS SCHED 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-SCHED-002/",
@@ -4070,9 +4070,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-SCHED-003/",
-    "title": "ABS-SCHED-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS SCHED 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-SCHED-003/",
@@ -4088,9 +4088,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-SCHED-004/",
-    "title": "ABS-SCHED-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS SCHED 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-SCHED-004/",
@@ -4106,9 +4106,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-SCHED-005/",
-    "title": "ABS-SCHED-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS SCHED 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-SCHED-005/",
@@ -4124,9 +4124,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-SCHED-006/",
-    "title": "ABS-SCHED-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS SCHED 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-SCHED-006/",
@@ -4142,9 +4142,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-SCHED-007/",
-    "title": "ABS-SCHED-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS SCHED 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-SCHED-007/",
@@ -4160,9 +4160,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-SCHED-008/",
-    "title": "ABS-SCHED-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS SCHED 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-SCHED-008/",
@@ -4178,9 +4178,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-SCHED-009/",
-    "title": "ABS-SCHED-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS SCHED 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-SCHED-009/",
@@ -4196,9 +4196,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-SETUP-001/",
-    "title": "ABS-SETUP-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS SETUP 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-SETUP-001/",
@@ -4214,9 +4214,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-SETUP-002/",
-    "title": "ABS-SETUP-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS SETUP 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-SETUP-002/",
@@ -4232,9 +4232,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-001/",
-    "title": "ABS-TYPE-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-001/",
@@ -4250,9 +4250,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-002/",
-    "title": "ABS-TYPE-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-002/",
@@ -4268,9 +4268,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-003/",
-    "title": "ABS-TYPE-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-003/",
@@ -4286,9 +4286,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-004/",
-    "title": "ABS-TYPE-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-004/",
@@ -4304,9 +4304,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-005/",
-    "title": "ABS-TYPE-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-005/",
@@ -4322,9 +4322,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-006/",
-    "title": "ABS-TYPE-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-006/",
@@ -4340,9 +4340,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-007/",
-    "title": "ABS-TYPE-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-007/",
@@ -4358,9 +4358,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-008/",
-    "title": "ABS-TYPE-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-008/",
@@ -4376,9 +4376,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-009/",
-    "title": "ABS-TYPE-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-009/",
@@ -4394,9 +4394,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-010/",
-    "title": "ABS-TYPE-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-010/",
@@ -4412,9 +4412,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-011/",
-    "title": "ABS-TYPE-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-011/",
@@ -4430,9 +4430,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-012/",
-    "title": "ABS-TYPE-012 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 012 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-012/",
@@ -4448,9 +4448,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-013/",
-    "title": "ABS-TYPE-013 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 013 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-013/",
@@ -4466,9 +4466,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-014/",
-    "title": "ABS-TYPE-014 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 014 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-014/",
@@ -4484,9 +4484,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-015/",
-    "title": "ABS-TYPE-015 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 015 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-015/",
@@ -4502,9 +4502,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-016/",
-    "title": "ABS-TYPE-016 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 016 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-016/",
@@ -4520,9 +4520,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-017/",
-    "title": "ABS-TYPE-017 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 017 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-017/",
@@ -4538,9 +4538,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-018/",
-    "title": "ABS-TYPE-018 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 018 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-018/",
@@ -4556,9 +4556,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-019/",
-    "title": "ABS-TYPE-019 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 019 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-019/",
@@ -4574,9 +4574,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-020/",
-    "title": "ABS-TYPE-020 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 020 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-020/",
@@ -4592,9 +4592,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-021/",
-    "title": "ABS-TYPE-021 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 021 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-021/",
@@ -4610,9 +4610,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-TYPE-022/",
-    "title": "ABS-TYPE-022 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS TYPE 022 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-TYPE-022/",
@@ -4628,9 +4628,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-XTRACT-001/",
-    "title": "ABS-XTRACT-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS XTRACT 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-XTRACT-001/",
@@ -4646,9 +4646,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-XTRACT-002/",
-    "title": "ABS-XTRACT-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS XTRACT 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-XTRACT-002/",
@@ -4664,9 +4664,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-XTRACT-003/",
-    "title": "ABS-XTRACT-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS XTRACT 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-XTRACT-003/",
@@ -4682,9 +4682,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ABS-XTRACT-004/",
-    "title": "ABS-XTRACT-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ABS XTRACT 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ABS-XTRACT-004/",
@@ -4700,9 +4700,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-ASG-009/",
-    "title": "COREHR-ASG-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR ASG 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-ASG-009/",
@@ -4718,9 +4718,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-ASG-010/",
-    "title": "COREHR-ASG-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR ASG 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-ASG-010/",
@@ -4736,9 +4736,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-ASG-011/",
-    "title": "COREHR-ASG-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR ASG 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-ASG-011/",
@@ -4754,9 +4754,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-ASG-012/",
-    "title": "COREHR-ASG-012 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR ASG 012 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-ASG-012/",
@@ -4772,9 +4772,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-ASG-029/",
-    "title": "COREHR-ASG-029 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR ASG 029 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-ASG-029/",
@@ -4790,9 +4790,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-ASG-030/",
-    "title": "COREHR-ASG-030 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR ASG 030 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-ASG-030/",
@@ -4808,9 +4808,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-ASG-031/",
-    "title": "COREHR-ASG-031 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR ASG 031 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-ASG-031/",
@@ -4826,9 +4826,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-ASG-034/",
-    "title": "COREHR-ASG-034 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR ASG 034 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-ASG-034/",
@@ -4844,9 +4844,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-ENT-024/",
-    "title": "COREHR-ENT-024 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR ENT 024 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-ENT-024/",
@@ -4862,9 +4862,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-ENT-025/",
-    "title": "COREHR-ENT-025 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR ENT 025 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-ENT-025/",
@@ -4880,9 +4880,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-ENT-026/",
-    "title": "COREHR-ENT-026 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR ENT 026 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-ENT-026/",
@@ -4898,9 +4898,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-ENT-027/",
-    "title": "COREHR-ENT-027 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR ENT 027 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-ENT-027/",
@@ -4916,9 +4916,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-ENT-028/",
-    "title": "COREHR-ENT-028 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR ENT 028 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-ENT-028/",
@@ -4934,9 +4934,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-GRADE-008/",
-    "title": "COREHR-GRADE-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR GRADE 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-GRADE-008/",
@@ -4952,9 +4952,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-JOB-001/",
-    "title": "COREHR-JOB-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR JOB 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-JOB-001/",
@@ -4970,9 +4970,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-JOB-002/",
-    "title": "COREHR-JOB-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR JOB 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-JOB-002/",
@@ -4988,9 +4988,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-NWK-020/",
-    "title": "COREHR-NWK-020 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR NWK 020 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-NWK-020/",
@@ -5006,9 +5006,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-ORDER-001/",
-    "title": "COREHR-ORDER-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR ORDER 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-ORDER-001/",
@@ -5024,9 +5024,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-ORDER-002/",
-    "title": "COREHR-ORDER-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR ORDER 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-ORDER-002/",
@@ -5042,9 +5042,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-ORDER-003/",
-    "title": "COREHR-ORDER-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR ORDER 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-ORDER-003/",
@@ -5060,9 +5060,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-POS-004/",
-    "title": "COREHR-POS-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR POS 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-POS-004/",
@@ -5078,9 +5078,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-POS-005/",
-    "title": "COREHR-POS-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR POS 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-POS-005/",
@@ -5096,9 +5096,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-POS-006/",
-    "title": "COREHR-POS-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR POS 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-POS-006/",
@@ -5114,9 +5114,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-SYNC-014/",
-    "title": "COREHR-SYNC-014 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR SYNC 014 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-SYNC-014/",
@@ -5132,9 +5132,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-WR-013/",
-    "title": "COREHR-WR-013 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR WR 013 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-WR-013/",
@@ -5150,9 +5150,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-WR-016/",
-    "title": "COREHR-WR-016 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR WR 016 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-WR-016/",
@@ -5168,9 +5168,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-WR-017/",
-    "title": "COREHR-WR-017 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR WR 017 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-WR-017/",
@@ -5186,9 +5186,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-WR-018/",
-    "title": "COREHR-WR-018 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR WR 018 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-WR-018/",
@@ -5204,9 +5204,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-WR-019/",
-    "title": "COREHR-WR-019 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR WR 019 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-WR-019/",
@@ -5222,9 +5222,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-WR-021/",
-    "title": "COREHR-WR-021 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR WR 021 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-WR-021/",
@@ -5240,9 +5240,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/COREHR-WS-015/",
-    "title": "COREHR-WS-015 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims COREHR WS 015 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/COREHR-WS-015/",
@@ -5258,9 +5258,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-CAREERSITE-010/",
-    "title": "ORC-CAREERSITE-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC CAREERSITE 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-CAREERSITE-010/",
@@ -5276,9 +5276,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-CAREERSITE-011/",
-    "title": "ORC-CAREERSITE-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC CAREERSITE 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-CAREERSITE-011/",
@@ -5294,9 +5294,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-CAREERSITE-012/",
-    "title": "ORC-CAREERSITE-012 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC CAREERSITE 012 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-CAREERSITE-012/",
@@ -5312,9 +5312,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-CAREERSITE-013/",
-    "title": "ORC-CAREERSITE-013 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC CAREERSITE 013 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-CAREERSITE-013/",
@@ -5330,9 +5330,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-CAREERSITE-014/",
-    "title": "ORC-CAREERSITE-014 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC CAREERSITE 014 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-CAREERSITE-014/",
@@ -5348,9 +5348,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-CSP-020/",
-    "title": "ORC-CSP-020 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC CSP 020 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-CSP-020/",
@@ -5366,9 +5366,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-CSP-021/",
-    "title": "ORC-CSP-021 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC CSP 021 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-CSP-021/",
@@ -5384,9 +5384,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-OFFERING-004/",
-    "title": "ORC-OFFERING-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC OFFERING 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-OFFERING-004/",
@@ -5402,9 +5402,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-OPTIN-001/",
-    "title": "ORC-OPTIN-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC OPTIN 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-OPTIN-001/",
@@ -5420,9 +5420,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-PERSONID-003/",
-    "title": "ORC-PERSONID-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC PERSONID 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-PERSONID-003/",
@@ -5438,9 +5438,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-PREREQ-002/",
-    "title": "ORC-PREREQ-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC PREREQ 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-PREREQ-002/",
@@ -5456,9 +5456,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-REST-030/",
-    "title": "ORC-REST-030 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC REST 030 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-REST-030/",
@@ -5474,9 +5474,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-REST-031/",
-    "title": "ORC-REST-031 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC REST 031 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-REST-031/",
@@ -5492,9 +5492,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-REST-033/",
-    "title": "ORC-REST-033 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC REST 033 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-REST-033/",
@@ -5510,9 +5510,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-REST-034/",
-    "title": "ORC-REST-034 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC REST 034 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-REST-034/",
@@ -5528,9 +5528,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-REST-035/",
-    "title": "ORC-REST-035 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC REST 035 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-REST-035/",
@@ -5546,9 +5546,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/ORC-REST-036/",
-    "title": "ORC-REST-036 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims ORC REST 036 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/ORC-REST-036/",
@@ -5564,9 +5564,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-ACTION-060/",
-    "title": "OTL-ACTION-060 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL ACTION 060 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-ACTION-060/",
@@ -5582,9 +5582,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-ACTION-061/",
-    "title": "OTL-ACTION-061 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL ACTION 061 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-ACTION-061/",
@@ -5600,9 +5600,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-ACTION-062/",
-    "title": "OTL-ACTION-062 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL ACTION 062 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-ACTION-062/",
@@ -5618,9 +5618,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-CHAIN-001/",
-    "title": "OTL-CHAIN-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL CHAIN 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-CHAIN-001/",
@@ -5636,9 +5636,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-CHAIN-002/",
-    "title": "OTL-CHAIN-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL CHAIN 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-CHAIN-002/",
@@ -5654,9 +5654,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-CHANNEL-003/",
-    "title": "OTL-CHANNEL-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL CHANNEL 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-CHANNEL-003/",
@@ -5672,9 +5672,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-CHANNEL-004/",
-    "title": "OTL-CHANNEL-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL CHANNEL 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-CHANNEL-004/",
@@ -5690,9 +5690,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-CHANNEL-005/",
-    "title": "OTL-CHANNEL-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL CHANNEL 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-CHANNEL-005/",
@@ -5708,9 +5708,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-CHANNEL-006/",
-    "title": "OTL-CHANNEL-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL CHANNEL 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-CHANNEL-006/",
@@ -5726,9 +5726,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-CHANNEL-007/",
-    "title": "OTL-CHANNEL-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL CHANNEL 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-CHANNEL-007/",
@@ -5744,9 +5744,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-CHANNEL-008/",
-    "title": "OTL-CHANNEL-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL CHANNEL 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-CHANNEL-008/",
@@ -5762,9 +5762,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-CHANNEL-009/",
-    "title": "OTL-CHANNEL-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL CHANNEL 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-CHANNEL-009/",
@@ -5780,9 +5780,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-CONSUMER-050/",
-    "title": "OTL-CONSUMER-050 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL CONSUMER 050 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-CONSUMER-050/",
@@ -5798,9 +5798,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-CONSUMER-051/",
-    "title": "OTL-CONSUMER-051 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL CONSUMER 051 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-CONSUMER-051/",
@@ -5816,9 +5816,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-CONSUMER-052/",
-    "title": "OTL-CONSUMER-052 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL CONSUMER 052 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-CONSUMER-052/",
@@ -5834,9 +5834,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-CONSUMER-053/",
-    "title": "OTL-CONSUMER-053 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL CONSUMER 053 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-CONSUMER-053/",
@@ -5852,9 +5852,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-ENTRYPROFILE-020/",
-    "title": "OTL-ENTRYPROFILE-020 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL ENTRYPROFILE 020 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-ENTRYPROFILE-020/",
@@ -5870,9 +5870,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-ENTRYPROFILE-021/",
-    "title": "OTL-ENTRYPROFILE-021 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL ENTRYPROFILE 021 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-ENTRYPROFILE-021/",
@@ -5888,9 +5888,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-ENTRYPROFILE-022/",
-    "title": "OTL-ENTRYPROFILE-022 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL ENTRYPROFILE 022 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-ENTRYPROFILE-022/",
@@ -5906,9 +5906,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-ENTRYPROFILE-023/",
-    "title": "OTL-ENTRYPROFILE-023 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL ENTRYPROFILE 023 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-ENTRYPROFILE-023/",
@@ -5924,9 +5924,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-ENTRYPROFILE-024/",
-    "title": "OTL-ENTRYPROFILE-024 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL ENTRYPROFILE 024 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-ENTRYPROFILE-024/",
@@ -5942,9 +5942,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-PERIOD-040/",
-    "title": "OTL-PERIOD-040 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL PERIOD 040 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-PERIOD-040/",
@@ -5960,9 +5960,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-PERIOD-041/",
-    "title": "OTL-PERIOD-041 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL PERIOD 041 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-PERIOD-041/",
@@ -5978,9 +5978,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-PERIOD-042/",
-    "title": "OTL-PERIOD-042 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL PERIOD 042 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-PERIOD-042/",
@@ -5996,9 +5996,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-PERIOD-043/",
-    "title": "OTL-PERIOD-043 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL PERIOD 043 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-PERIOD-043/",
@@ -6014,9 +6014,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-PROCPROFILE-030/",
-    "title": "OTL-PROCPROFILE-030 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL PROCPROFILE 030 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-PROCPROFILE-030/",
@@ -6032,9 +6032,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-PROCPROFILE-031/",
-    "title": "OTL-PROCPROFILE-031 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL PROCPROFILE 031 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-PROCPROFILE-031/",
@@ -6050,9 +6050,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-PROCPROFILE-032/",
-    "title": "OTL-PROCPROFILE-032 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL PROCPROFILE 032 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-PROCPROFILE-032/",
@@ -6068,9 +6068,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-RULES-010/",
-    "title": "OTL-RULES-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL RULES 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-RULES-010/",
@@ -6086,9 +6086,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-RULES-011/",
-    "title": "OTL-RULES-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL RULES 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-RULES-011/",
@@ -6104,9 +6104,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-RULES-012/",
-    "title": "OTL-RULES-012 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL RULES 012 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-RULES-012/",
@@ -6122,9 +6122,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/OTL-SUBMIT-064/",
-    "title": "OTL-SUBMIT-064 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims OTL SUBMIT 064 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/OTL-SUBMIT-064/",
@@ -6140,9 +6140,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-001/",
-    "title": "PAY-CARD-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-001/",
@@ -6158,9 +6158,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-002/",
-    "title": "PAY-CARD-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-002/",
@@ -6176,9 +6176,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-003/",
-    "title": "PAY-CARD-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-003/",
@@ -6194,9 +6194,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-004/",
-    "title": "PAY-CARD-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-004/",
@@ -6212,9 +6212,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-006/",
-    "title": "PAY-CARD-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-006/",
@@ -6230,9 +6230,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-007/",
-    "title": "PAY-CARD-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-007/",
@@ -6248,9 +6248,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-008/",
-    "title": "PAY-CARD-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-008/",
@@ -6266,9 +6266,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-009/",
-    "title": "PAY-CARD-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-009/",
@@ -6284,9 +6284,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-010/",
-    "title": "PAY-CARD-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-010/",
@@ -6302,9 +6302,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-011/",
-    "title": "PAY-CARD-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-011/",
@@ -6320,9 +6320,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-012/",
-    "title": "PAY-CARD-012 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 012 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-012/",
@@ -6338,9 +6338,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-013/",
-    "title": "PAY-CARD-013 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 013 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-013/",
@@ -6356,9 +6356,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-014/",
-    "title": "PAY-CARD-014 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 014 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-014/",
@@ -6374,9 +6374,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-015/",
-    "title": "PAY-CARD-015 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 015 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-015/",
@@ -6392,9 +6392,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-016/",
-    "title": "PAY-CARD-016 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 016 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-016/",
@@ -6410,9 +6410,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-018/",
-    "title": "PAY-CARD-018 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 018 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-018/",
@@ -6428,9 +6428,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-019/",
-    "title": "PAY-CARD-019 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 019 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-019/",
@@ -6446,9 +6446,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-020/",
-    "title": "PAY-CARD-020 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 020 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-020/",
@@ -6464,9 +6464,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CARD-022/",
-    "title": "PAY-CARD-022 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CARD 022 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CARD-022/",
@@ -6482,9 +6482,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CYCLE-001/",
-    "title": "PAY-CYCLE-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CYCLE 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CYCLE-001/",
@@ -6500,9 +6500,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CYCLE-002/",
-    "title": "PAY-CYCLE-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CYCLE 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CYCLE-002/",
@@ -6518,9 +6518,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CYCLE-003/",
-    "title": "PAY-CYCLE-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CYCLE 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CYCLE-003/",
@@ -6536,9 +6536,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-CYCLE-005/",
-    "title": "PAY-CYCLE-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY CYCLE 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-CYCLE-005/",
@@ -6554,9 +6554,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ELEM-001/",
-    "title": "PAY-ELEM-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ELEM 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ELEM-001/",
@@ -6572,9 +6572,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ELEM-002/",
-    "title": "PAY-ELEM-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ELEM 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ELEM-002/",
@@ -6590,9 +6590,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ELEM-003/",
-    "title": "PAY-ELEM-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ELEM 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ELEM-003/",
@@ -6608,9 +6608,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ELEM-004/",
-    "title": "PAY-ELEM-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ELEM 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ELEM-004/",
@@ -6626,9 +6626,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ELEM-005/",
-    "title": "PAY-ELEM-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ELEM 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ELEM-005/",
@@ -6644,9 +6644,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ELEM-006/",
-    "title": "PAY-ELEM-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ELEM 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ELEM-006/",
@@ -6662,9 +6662,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ELEM-007/",
-    "title": "PAY-ELEM-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ELEM 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ELEM-007/",
@@ -6680,9 +6680,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ELEM-008/",
-    "title": "PAY-ELEM-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ELEM 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ELEM-008/",
@@ -6698,9 +6698,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ELEM-010/",
-    "title": "PAY-ELEM-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ELEM 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ELEM-010/",
@@ -6716,9 +6716,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ELEM-011/",
-    "title": "PAY-ELEM-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ELEM 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ELEM-011/",
@@ -6734,9 +6734,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ELEM-012/",
-    "title": "PAY-ELEM-012 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ELEM 012 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ELEM-012/",
@@ -6752,9 +6752,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ELEM-013/",
-    "title": "PAY-ELEM-013 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ELEM 013 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ELEM-013/",
@@ -6770,9 +6770,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ELEM-014/",
-    "title": "PAY-ELEM-014 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ELEM 014 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ELEM-014/",
@@ -6788,9 +6788,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ELEM-015/",
-    "title": "PAY-ELEM-015 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ELEM 015 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ELEM-015/",
@@ -6806,9 +6806,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ENTRY-001/",
-    "title": "PAY-ENTRY-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ENTRY 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ENTRY-001/",
@@ -6824,9 +6824,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ENTRY-002/",
-    "title": "PAY-ENTRY-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ENTRY 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ENTRY-002/",
@@ -6842,9 +6842,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ENTRY-003/",
-    "title": "PAY-ENTRY-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ENTRY 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ENTRY-003/",
@@ -6860,9 +6860,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ENTRY-004/",
-    "title": "PAY-ENTRY-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ENTRY 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ENTRY-004/",
@@ -6878,9 +6878,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ENTRY-005/",
-    "title": "PAY-ENTRY-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ENTRY 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ENTRY-005/",
@@ -6896,9 +6896,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ENTRY-006/",
-    "title": "PAY-ENTRY-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ENTRY 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ENTRY-006/",
@@ -6914,9 +6914,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ENTRY-007/",
-    "title": "PAY-ENTRY-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ENTRY 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ENTRY-007/",
@@ -6932,9 +6932,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ENTRY-008/",
-    "title": "PAY-ENTRY-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ENTRY 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ENTRY-008/",
@@ -6950,9 +6950,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ENTRY-009/",
-    "title": "PAY-ENTRY-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ENTRY 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ENTRY-009/",
@@ -6968,9 +6968,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ENTRY-010/",
-    "title": "PAY-ENTRY-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ENTRY 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ENTRY-010/",
@@ -6986,9 +6986,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-ENTRY-011/",
-    "title": "PAY-ENTRY-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY ENTRY 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-ENTRY-011/",
@@ -7004,9 +7004,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-FLOW-001/",
-    "title": "PAY-FLOW-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY FLOW 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-FLOW-001/",
@@ -7022,9 +7022,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-FLOW-002/",
-    "title": "PAY-FLOW-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY FLOW 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-FLOW-002/",
@@ -7040,9 +7040,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-FLOW-003/",
-    "title": "PAY-FLOW-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY FLOW 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-FLOW-003/",
@@ -7058,9 +7058,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-FLOW-004/",
-    "title": "PAY-FLOW-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY FLOW 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-FLOW-004/",
@@ -7076,9 +7076,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-PPM-001/",
-    "title": "PAY-PPM-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY PPM 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-PPM-001/",
@@ -7094,9 +7094,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-PPM-002/",
-    "title": "PAY-PPM-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY PPM 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-PPM-002/",
@@ -7112,9 +7112,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-PPM-003/",
-    "title": "PAY-PPM-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY PPM 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-PPM-003/",
@@ -7130,9 +7130,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-PPM-004/",
-    "title": "PAY-PPM-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY PPM 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-PPM-004/",
@@ -7148,9 +7148,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-PPM-008/",
-    "title": "PAY-PPM-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY PPM 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-PPM-008/",
@@ -7166,9 +7166,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-PPM-010/",
-    "title": "PAY-PPM-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY PPM 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-PPM-010/",
@@ -7184,9 +7184,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-PPM-011/",
-    "title": "PAY-PPM-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY PPM 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-PPM-011/",
@@ -7202,9 +7202,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-PPM-013/",
-    "title": "PAY-PPM-013 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY PPM 013 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-PPM-013/",
@@ -7220,9 +7220,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-PPM-014/",
-    "title": "PAY-PPM-014 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY PPM 014 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-PPM-014/",
@@ -7238,9 +7238,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-PPM-015/",
-    "title": "PAY-PPM-015 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY PPM 015 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-PPM-015/",
@@ -7256,9 +7256,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-REL-001/",
-    "title": "PAY-REL-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY REL 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-REL-001/",
@@ -7274,9 +7274,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-REL-004/",
-    "title": "PAY-REL-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY REL 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-REL-004/",
@@ -7292,9 +7292,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-REL-007/",
-    "title": "PAY-REL-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY REL 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-REL-007/",
@@ -7310,9 +7310,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-REL-008/",
-    "title": "PAY-REL-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY REL 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-REL-008/",
@@ -7328,9 +7328,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-REL-009/",
-    "title": "PAY-REL-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY REL 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-REL-009/",
@@ -7346,9 +7346,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-REL-010/",
-    "title": "PAY-REL-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY REL 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-REL-010/",
@@ -7364,9 +7364,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-REL-011/",
-    "title": "PAY-REL-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY REL 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-REL-011/",
@@ -7382,9 +7382,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-REL-012/",
-    "title": "PAY-REL-012 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY REL 012 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-REL-012/",
@@ -7400,9 +7400,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-REL-013/",
-    "title": "PAY-REL-013 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY REL 013 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-REL-013/",
@@ -7418,9 +7418,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-REL-014/",
-    "title": "PAY-REL-014 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY REL 014 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-REL-014/",
@@ -7436,9 +7436,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-REL-016/",
-    "title": "PAY-REL-016 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY REL 016 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-REL-016/",
@@ -7454,9 +7454,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-REL-018/",
-    "title": "PAY-REL-018 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY REL 018 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-REL-018/",
@@ -7472,9 +7472,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-TRU-001/",
-    "title": "PAY-TRU-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY TRU 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-TRU-001/",
@@ -7490,9 +7490,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-TRU-002/",
-    "title": "PAY-TRU-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY TRU 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-TRU-002/",
@@ -7508,9 +7508,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-TRU-003/",
-    "title": "PAY-TRU-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY TRU 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-TRU-003/",
@@ -7526,9 +7526,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-TRU-004/",
-    "title": "PAY-TRU-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY TRU 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-TRU-004/",
@@ -7544,9 +7544,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-TRU-005/",
-    "title": "PAY-TRU-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY TRU 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-TRU-005/",
@@ -7562,9 +7562,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-TRU-006/",
-    "title": "PAY-TRU-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY TRU 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-TRU-006/",
@@ -7580,9 +7580,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-TRU-007/",
-    "title": "PAY-TRU-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY TRU 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-TRU-007/",
@@ -7598,9 +7598,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-TRU-008/",
-    "title": "PAY-TRU-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY TRU 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-TRU-008/",
@@ -7616,9 +7616,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-TRU-009/",
-    "title": "PAY-TRU-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY TRU 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-TRU-009/",
@@ -7634,9 +7634,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-TRU-010/",
-    "title": "PAY-TRU-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY TRU 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-TRU-010/",
@@ -7652,9 +7652,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-TRU-011/",
-    "title": "PAY-TRU-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY TRU 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-TRU-011/",
@@ -7670,9 +7670,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-XFER-001/",
-    "title": "PAY-XFER-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY XFER 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-XFER-001/",
@@ -7688,9 +7688,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-XFER-002/",
-    "title": "PAY-XFER-002 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY XFER 002 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-XFER-002/",
@@ -7706,9 +7706,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-XFER-003/",
-    "title": "PAY-XFER-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY XFER 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-XFER-003/",
@@ -7724,9 +7724,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-XFER-004/",
-    "title": "PAY-XFER-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY XFER 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-XFER-004/",
@@ -7742,9 +7742,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-XFER-005/",
-    "title": "PAY-XFER-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY XFER 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-XFER-005/",
@@ -7760,9 +7760,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-XFER-006/",
-    "title": "PAY-XFER-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY XFER 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-XFER-006/",
@@ -7778,9 +7778,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-XFER-007/",
-    "title": "PAY-XFER-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY XFER 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-XFER-007/",
@@ -7796,9 +7796,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-XFER-008/",
-    "title": "PAY-XFER-008 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY XFER 008 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-XFER-008/",
@@ -7814,9 +7814,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-XFER-009/",
-    "title": "PAY-XFER-009 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY XFER 009 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-XFER-009/",
@@ -7832,9 +7832,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-XFER-010/",
-    "title": "PAY-XFER-010 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY XFER 010 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-XFER-010/",
@@ -7850,9 +7850,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-XFER-011/",
-    "title": "PAY-XFER-011 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY XFER 011 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-XFER-011/",
@@ -7868,9 +7868,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-XFER-012/",
-    "title": "PAY-XFER-012 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY XFER 012 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-XFER-012/",
@@ -7886,9 +7886,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/PAY-XFER-015/",
-    "title": "PAY-XFER-015 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims PAY XFER 015 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/PAY-XFER-015/",
@@ -7904,9 +7904,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/SEC-HCM-001/",
-    "title": "SEC-HCM-001 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims SEC HCM 001 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/SEC-HCM-001/",
@@ -7922,9 +7922,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/SEC-HCM-003/",
-    "title": "SEC-HCM-003 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims SEC HCM 003 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/SEC-HCM-003/",
@@ -7940,9 +7940,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/SEC-HCM-004/",
-    "title": "SEC-HCM-004 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims SEC HCM 004 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/SEC-HCM-004/",
@@ -7958,9 +7958,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/SEC-HCM-005/",
-    "title": "SEC-HCM-005 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims SEC HCM 005 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/SEC-HCM-005/",
@@ -7976,9 +7976,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/SEC-HCM-006/",
-    "title": "SEC-HCM-006 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims SEC HCM 006 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/SEC-HCM-006/",
@@ -7994,9 +7994,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/evidence/claims/SEC-HCM-007/",
-    "title": "SEC-HCM-007 — evidence · HCM Fusion",
+    "title": "HCM Fusion Evidence Claims SEC HCM 007 | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/evidence/claims/SEC-HCM-007/",
@@ -8012,9 +8012,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/absence.html/",
-    "title": "Absence Management — Module Case",
+    "title": "HCM Fusion Export Module Absence.Html | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/absence.html/",
@@ -8030,9 +8030,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/absence.md/",
-    "title": "Absence.Md | Digi Tracks",
+    "title": "HCM Fusion Export Module Absence.Md | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/absence.md/",
@@ -8048,9 +8048,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/absence.txt/",
-    "title": "Absence.Txt | Digi Tracks",
+    "title": "HCM Fusion Export Module Absence.Txt | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/absence.txt/",
@@ -8066,9 +8066,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/compensation.html/",
-    "title": "Compensation — Module Case",
+    "title": "HCM Fusion Export Module Compensation.Html | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/compensation.html/",
@@ -8084,9 +8084,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/compensation.md/",
-    "title": "Compensation.Md | Digi Tracks",
+    "title": "HCM Fusion Export Module Compensation.Md | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/compensation.md/",
@@ -8102,9 +8102,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/compensation.txt/",
-    "title": "Compensation.Txt | Digi Tracks",
+    "title": "HCM Fusion Export Module Compensation.Txt | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/compensation.txt/",
@@ -8120,9 +8120,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/core-hr.html/",
-    "title": "Core HR — Module Case",
+    "title": "HCM Fusion Export Module Core Hr.Html | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/core-hr.html/",
@@ -8138,9 +8138,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/core-hr.md/",
-    "title": "Core Hr.Md | Digi Tracks",
+    "title": "HCM Fusion Export Module Core Hr.Md | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/core-hr.md/",
@@ -8156,9 +8156,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/core-hr.txt/",
-    "title": "Core Hr.Txt | Digi Tracks",
+    "title": "HCM Fusion Export Module Core Hr.Txt | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/core-hr.txt/",
@@ -8174,9 +8174,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/learning.html/",
-    "title": "Learning Management — Module Case",
+    "title": "HCM Fusion Export Module Learning.Html | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/learning.html/",
@@ -8192,9 +8192,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/learning.md/",
-    "title": "Learning.Md | Digi Tracks",
+    "title": "HCM Fusion Export Module Learning.Md | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/learning.md/",
@@ -8210,9 +8210,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/learning.txt/",
-    "title": "Learning.Txt | Digi Tracks",
+    "title": "HCM Fusion Export Module Learning.Txt | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/learning.txt/",
@@ -8228,9 +8228,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/otl.html/",
-    "title": "Time and Labor — Module Case",
+    "title": "HCM Fusion Export Module Otl.Html | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/otl.html/",
@@ -8246,9 +8246,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/otl.md/",
-    "title": "Otl.Md | Digi Tracks",
+    "title": "HCM Fusion Export Module Otl.Md | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/otl.md/",
@@ -8264,9 +8264,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/otl.txt/",
-    "title": "Otl.Txt | Digi Tracks",
+    "title": "HCM Fusion Export Module Otl.Txt | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/otl.txt/",
@@ -8282,9 +8282,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/payroll.html/",
-    "title": "Payroll — Module Case",
+    "title": "HCM Fusion Export Module Payroll.Html | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/payroll.html/",
@@ -8300,9 +8300,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/payroll.md/",
-    "title": "Payroll.Md | Digi Tracks",
+    "title": "HCM Fusion Export Module Payroll.Md | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/payroll.md/",
@@ -8318,9 +8318,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/payroll.txt/",
-    "title": "Payroll.Txt | Digi Tracks",
+    "title": "HCM Fusion Export Module Payroll.Txt | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/payroll.txt/",
@@ -8336,9 +8336,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/recruiting.html/",
-    "title": "Oracle Recruiting — Module Case",
+    "title": "HCM Fusion Export Module Recruiting.Html | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/recruiting.html/",
@@ -8354,9 +8354,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/recruiting.md/",
-    "title": "Recruiting.Md | Digi Tracks",
+    "title": "HCM Fusion Export Module Recruiting.Md | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/recruiting.md/",
@@ -8372,9 +8372,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/recruiting.txt/",
-    "title": "Recruiting.Txt | Digi Tracks",
+    "title": "HCM Fusion Export Module Recruiting.Txt | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/recruiting.txt/",
@@ -8390,9 +8390,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/talent.html/",
-    "title": "Talent Management — Module Case",
+    "title": "HCM Fusion Export Module Talent.Html | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/talent.html/",
@@ -8408,9 +8408,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/talent.md/",
-    "title": "Talent.Md | Digi Tracks",
+    "title": "HCM Fusion Export Module Talent.Md | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/talent.md/",
@@ -8426,9 +8426,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/talent.txt/",
-    "title": "Talent.Txt | Digi Tracks",
+    "title": "HCM Fusion Export Module Talent.Txt | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/talent.txt/",
@@ -8444,9 +8444,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/workforce-monitoring.html/",
-    "title": "Workforce Monitoring — Module Case",
+    "title": "HCM Fusion Export Module Workforce Monitoring.Html | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/workforce-monitoring.html/",
@@ -8462,9 +8462,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/workforce-monitoring.md/",
-    "title": "Workforce Monitoring.Md | Digi Tracks",
+    "title": "HCM Fusion Export Module Workforce Monitoring.Md | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/workforce-monitoring.md/",
@@ -8480,9 +8480,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/export/module/workforce-monitoring.txt/",
-    "title": "Workforce Monitoring.Txt | Digi Tracks",
+    "title": "HCM Fusion Export Module Workforce Monitoring.Txt | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/export/module/workforce-monitoring.txt/",
@@ -8498,9 +8498,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/absence-plan/",
-    "title": "Absence Plan — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Absence Plan | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/absence-plan/",
@@ -8516,9 +8516,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/accrual-vs-entitlement/",
-    "title": "Accrual and Entitlement — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Accrual Vs Entitlement | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/accrual-vs-entitlement/",
@@ -8534,9 +8534,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/business-unit/",
-    "title": "Business Unit — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Business Unit | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/business-unit/",
@@ -8552,9 +8552,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/career-site-contextualization/",
-    "title": "Career Site Contextualization — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Career Site Contextualization | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/career-site-contextualization/",
@@ -8570,9 +8570,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/career-site/",
-    "title": "Career Site — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Career Site | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/career-site/",
@@ -8588,9 +8588,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/core-hr-payroll-boundary/",
-    "title": "Recruiting to Core HR Handoff — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Core Hr Payroll Boundary | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/core-hr-payroll-boundary/",
@@ -8606,9 +8606,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/effort-vs-result/",
-    "title": "Effort and Result — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Effort Vs Result | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/effort-vs-result/",
@@ -8624,9 +8624,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/hcm-group/",
-    "title": "HCM Group — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Hcm Group | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/hcm-group/",
@@ -8642,9 +8642,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/job-requisition/",
-    "title": "Job Requisition — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Job Requisition | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/job-requisition/",
@@ -8660,9 +8660,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/job-vs-position/",
-    "title": "Job — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Job Vs Position | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/job-vs-position/",
@@ -8678,9 +8678,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/learning-record/",
-    "title": "Learning Record — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Learning Record | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/learning-record/",
@@ -8696,9 +8696,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/legal-entity/",
-    "title": "Legal Entity — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Legal Entity | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/legal-entity/",
@@ -8714,9 +8714,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/pay-element/",
-    "title": "Pay Element — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Pay Element | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/pay-element/",
@@ -8732,9 +8732,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/payroll-relationship/",
-    "title": "Payroll Relationship — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Payroll Relationship | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/payroll-relationship/",
@@ -8750,9 +8750,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/person-id-constraint/",
-    "title": "Person ID Constraint — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Person Id Constraint | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/person-id-constraint/",
@@ -8768,9 +8768,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/position/",
-    "title": "Position — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Position | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/position/",
@@ -8786,9 +8786,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/repeating-time-period/",
-    "title": "Repeating Time Period — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Repeating Time Period | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/repeating-time-period/",
@@ -8804,9 +8804,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/retroactive-payroll/",
-    "title": "Retroactive Processing — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Retroactive Payroll | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/retroactive-payroll/",
@@ -8822,9 +8822,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/time-calculation-rule/",
-    "title": "Time Calculation Rule — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Time Calculation Rule | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/time-calculation-rule/",
@@ -8840,9 +8840,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/time-consumer-set/",
-    "title": "Time Consumer Set — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Time Consumer Set | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/time-consumer-set/",
@@ -8858,9 +8858,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/time-consumer-validation/",
-    "title": "Time Consumer Validation — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Time Consumer Validation | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/time-consumer-validation/",
@@ -8876,9 +8876,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/time-consumer/",
-    "title": "Time Consumer — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Time Consumer | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/time-consumer/",
@@ -8894,9 +8894,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/time-entry-exception/",
-    "title": "Time Entry Exception — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Time Entry Exception | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/time-entry-exception/",
@@ -8912,9 +8912,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/time-entry-rule/",
-    "title": "Time Entry Rule — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Time Entry Rule | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/time-entry-rule/",
@@ -8930,9 +8930,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/worker-time-entry-profile/",
-    "title": "Worker Time Entry Profile — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Worker Time Entry Profile | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/worker-time-entry-profile/",
@@ -8948,9 +8948,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/glossary/worker-time-processing-profile/",
-    "title": "Worker Time Processing Profile — Terminology · HCM Fusion",
+    "title": "HCM Fusion Glossary Worker Time Processing Profile | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/glossary/worker-time-processing-profile/",
@@ -8966,9 +8966,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/courses/absence/",
-    "title": "Absence Management course · HCM Fusion",
+    "title": "HCM Fusion Learn Courses Absence | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/courses/absence/",
@@ -8984,9 +8984,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/courses/benefits/",
-    "title": "Benefits course · HCM Fusion",
+    "title": "HCM Fusion Learn Courses Benefits | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/courses/benefits/",
@@ -9002,9 +9002,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/courses/compensation/",
-    "title": "Compensation course · HCM Fusion",
+    "title": "HCM Fusion Learn Courses Compensation | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/courses/compensation/",
@@ -9020,9 +9020,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/courses/core-hr/",
-    "title": "Core HR course · HCM Fusion",
+    "title": "HCM Fusion Learn Courses Core Hr | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/courses/core-hr/",
@@ -9038,9 +9038,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/courses/global-payroll/",
-    "title": "Global Payroll course · HCM Fusion",
+    "title": "HCM Fusion Learn Courses Global Payroll | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/courses/global-payroll/",
@@ -9056,9 +9056,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/courses/learning/",
-    "title": "Learning Management course · HCM Fusion",
+    "title": "HCM Fusion Learn Courses Learning | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/courses/learning/",
@@ -9074,9 +9074,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/courses/otl/",
-    "title": "Time and Labor course · HCM Fusion",
+    "title": "HCM Fusion Learn Courses Otl | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/courses/otl/",
@@ -9092,9 +9092,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/courses/payroll/",
-    "title": "Payroll course · HCM Fusion",
+    "title": "HCM Fusion Learn Courses Payroll | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/courses/payroll/",
@@ -9110,9 +9110,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/courses/procurement/",
-    "title": "Procurement course · HCM Fusion",
+    "title": "HCM Fusion Learn Courses Procurement | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/courses/procurement/",
@@ -9128,9 +9128,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/courses/recruiting/",
-    "title": "Oracle Recruiting course · HCM Fusion",
+    "title": "HCM Fusion Learn Courses Recruiting | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/courses/recruiting/",
@@ -9146,9 +9146,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/courses/talent/",
-    "title": "Talent Management course · HCM Fusion",
+    "title": "HCM Fusion Learn Courses Talent | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/courses/talent/",
@@ -9164,9 +9164,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/courses/workforce-monitoring/",
-    "title": "Workforce Monitoring course · HCM Fusion",
+    "title": "HCM Fusion Learn Courses Workforce Monitoring | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/courses/workforce-monitoring/",
@@ -9182,9 +9182,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-accrual-plan-config/",
-    "title": "Configuring an accrual plan: term, frequency, limits and carryover · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Accrual Plan Config | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-accrual-plan-config/",
@@ -9200,9 +9200,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-certifications/",
-    "title": "Certifications: the action items that gate continued pay · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Certifications | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-certifications/",
@@ -9218,9 +9218,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-compensatory-plans/",
-    "title": "Compensatory time plans: earned time off instead of overtime pay · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Compensatory Plans | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-compensatory-plans/",
@@ -9236,9 +9236,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-concurrency/",
-    "title": "Concurrency vs concurrent entitlement vs plan priority · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Concurrency | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-concurrency/",
@@ -9254,9 +9254,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-data-loading/",
-    "title": "Loading absence data: integrated workbooks vs the HCM Spreadsheet Data Loader · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Data Loading | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-data-loading/",
@@ -9272,9 +9272,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-date-effectivity/",
-    "title": "Date effectivity — update vs correct vs end-date · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Date Effectivity | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-date-effectivity/",
@@ -9290,9 +9290,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-deep-links/",
-    "title": "Deep links — straight to the page · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Deep Links | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-deep-links/",
@@ -9308,9 +9308,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-donation-plans/",
-    "title": "Donation plans: time a worker receives from coworkers · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Donation Plans | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-donation-plans/",
@@ -9326,9 +9326,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-eligibility-profiles/",
-    "title": "Who may enroll: eligibility profiles and derived factors · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Eligibility Profiles | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-eligibility-profiles/",
@@ -9344,9 +9344,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-extracts/",
-    "title": "HCM Extracts — getting absence data out and reconciling it with Payroll · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Extracts | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-extracts/",
@@ -9362,9 +9362,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-fast-formulas/",
-    "title": "Fast formulas: the rules you write yourself · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Fast Formulas | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-fast-formulas/",
@@ -9380,9 +9380,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-lookups-flexfields/",
-    "title": "Lookups, value sets, and flexfields — where lists and extra fields come from · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Lookups Flexfields | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-lookups-flexfields/",
@@ -9398,9 +9398,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-mental-model/",
-    "title": "Absence Management: six components and a setup order · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Mental Model | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-mental-model/",
@@ -9416,9 +9416,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-payroll-elements/",
-    "title": "Payroll elements — carrying absences and balances to Payroll · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Payroll Elements | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-payroll-elements/",
@@ -9434,9 +9434,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-plan-types/",
-    "title": "The six absence plan types, and when each one is the right one · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Plan Types | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-plan-types/",
@@ -9452,9 +9452,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-processes/",
-    "title": "Absence processes: the six scheduled runs that turn absences into entitlements · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Processes | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-processes/",
@@ -9470,9 +9470,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-processing-rules/",
-    "title": "From a submitted absence to an entitlement · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Processing Rules | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-processing-rules/",
@@ -9488,9 +9488,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-qualification-plans/",
-    "title": "Qualification plans: paying an absence with no balance · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Qualification Plans | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-qualification-plans/",
@@ -9506,9 +9506,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-rate-definitions/",
-    "title": "Rate definitions: what one unit of absence costs · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Rate Definitions | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-rate-definitions/",
@@ -9524,9 +9524,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-schedule-identification/",
-    "title": "How an absence becomes a number of hours · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Schedule Identification | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-schedule-identification/",
@@ -9542,9 +9542,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-type-display-rules/",
-    "title": "Display Features: what the recording pages show and enforce · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Type Display Rules | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-type-display-rules/",
@@ -9560,9 +9560,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/absence-type-record/",
-    "title": "Absence types, reasons, and categories — the record workers touch · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Absence Type Record | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/absence-type-record/",
@@ -9578,9 +9578,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/core-hr-configuration-order/",
-    "title": "Configuration order, and the failures it prevents · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Core Hr Configuration Order | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/core-hr-configuration-order/",
@@ -9596,9 +9596,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/core-hr-enterprise-structures/",
-    "title": "Three Structures, Three Functional Areas, and Where Each Setting Lives · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Core Hr Enterprise Structures | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/core-hr-enterprise-structures/",
@@ -9614,9 +9614,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/core-hr-jobs-and-positions/",
-    "title": "Jobs, positions and the assignment that joins them · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Core Hr Jobs And Positions | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/core-hr-jobs-and-positions/",
@@ -9632,9 +9632,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/core-hr-security-model/",
-    "title": "The Security Model: What You Can Do, What You Can See, and Where It Is Configured · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Core Hr Security Model | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/core-hr-security-model/",
@@ -9650,9 +9650,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/core-hr-worker-assignment/",
-    "title": "Worker, Assignment, Work Relationship: The Three Records and Their Rules · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Core Hr Worker Assignment | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/core-hr-worker-assignment/",
@@ -9668,9 +9668,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/core-hr-worker-lifecycle/",
-    "title": "The Worker Lifecycle: What a Work Relationship Can and Cannot Survive · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Core Hr Worker Lifecycle | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/core-hr-worker-lifecycle/",
@@ -9686,9 +9686,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/orc-career-sites/",
-    "title": "Career sites and how they decide which jobs appear · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Orc Career Sites | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/orc-career-sites/",
@@ -9704,9 +9704,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/orc-mental-model/",
-    "title": "The Oracle Recruiting mental model · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Orc Mental Model | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/orc-mental-model/",
@@ -9722,9 +9722,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/orc-requisition-rest-access/",
-    "title": "Job Requisitions Over REST: Grants, Roles and What the Page Will Not Tell You · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Orc Requisition Rest Access | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/orc-requisition-rest-access/",
@@ -9740,9 +9740,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/otl-consumer-sets/",
-    "title": "Time Consumer Sets · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Otl Consumer Sets | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/otl-consumer-sets/",
@@ -9758,9 +9758,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/otl-mental-model/",
-    "title": "The Time and Labor mental model · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Otl Mental Model | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/otl-mental-model/",
@@ -9776,9 +9776,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/otl-processing-profile/",
-    "title": "The Worker Time Processing Profile · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Otl Processing Profile | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/otl-processing-profile/",
@@ -9794,9 +9794,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/otl-repeating-time-periods/",
-    "title": "Repeating Time Periods and What They Are Offered On · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Otl Repeating Time Periods | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/otl-repeating-time-periods/",
@@ -9812,9 +9812,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/otl-reporting-channels/",
-    "title": "Time Reporting Channels and Who May Act on Whose Time · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Otl Reporting Channels | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/otl-reporting-channels/",
@@ -9830,9 +9830,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/otl-rule-types/",
-    "title": "The Six Rule Types and What Each One Is For · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Otl Rule Types | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/otl-rule-types/",
@@ -9848,9 +9848,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/otl-time-card-actions/",
-    "title": "Time Card Actions and What Validates When · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Otl Time Card Actions | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/otl-time-card-actions/",
@@ -9866,9 +9866,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/otl-time-entry-profiles/",
-    "title": "The Worker Time Entry Profile · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Otl Time Entry Profiles | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/otl-time-entry-profiles/",
@@ -9884,9 +9884,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/payroll-calc-cards/",
-    "title": "Personal calculation cards: components, details and enterable values · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Payroll Calc Cards | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/payroll-calc-cards/",
@@ -9902,9 +9902,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/payroll-element-entries/",
-    "title": "Standard element entries: where pay inputs live · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Payroll Element Entries | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/payroll-element-entries/",
@@ -9920,9 +9920,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/payroll-mental-model/",
-    "title": "The payroll cycle and payroll flows · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Payroll Mental Model | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/payroll-mental-model/",
@@ -9938,9 +9938,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/payroll-payment-methods/",
-    "title": "Personal payment methods: how a person is paid · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Payroll Payment Methods | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/payroll-payment-methods/",
@@ -9956,9 +9956,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/payroll-personal-entries/",
-    "title": "Personal payroll entries: the person-level payroll surface · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Payroll Personal Entries | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/payroll-personal-entries/",
@@ -9974,9 +9974,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/payroll-relationships/",
-    "title": "The payroll relationship, and the dates termination sets · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Payroll Relationships | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/payroll-relationships/",
@@ -9992,9 +9992,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/payroll-transfers/",
-    "title": "Adding and transferring payrolls · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Payroll Transfers | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/payroll-transfers/",
@@ -10010,9 +10010,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/lessons/payroll-tru/",
-    "title": "Tax reporting units and moving between them · HCM Fusion",
+    "title": "HCM Fusion Learn Lessons Payroll Tru | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/lessons/payroll-tru/",
@@ -10028,9 +10028,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/sops/create-career-site/",
-    "title": "Create a career site · HCM Fusion",
+    "title": "HCM Fusion Learn Sops Create Career Site | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/sops/create-career-site/",
@@ -10046,9 +10046,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/sops/create-worker-time-processing-profile/",
-    "title": "Create a Worker Time Processing Profile · HCM Fusion",
+    "title": "HCM Fusion Learn Sops Create Worker Time Processing Profile | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/sops/create-worker-time-processing-profile/",
@@ -10064,9 +10064,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/learn/sops/diagnose-missing-time-in-consumer/",
-    "title": "Diagnose missing time in a consumer · HCM Fusion",
+    "title": "HCM Fusion Learn Sops Diagnose Missing Time In Consumer | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/learn/sops/diagnose-missing-time-in-consumer/",
@@ -10082,9 +10082,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-accrual-plan/",
-    "title": "Self-check: configuring an accrual plan · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Accrual Plan | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-accrual-plan/",
@@ -10100,9 +10100,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-certifications/",
-    "title": "Self-check: absence certifications · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Certifications | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-certifications/",
@@ -10118,9 +10118,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-compensatory-plans/",
-    "title": "Self-check: compensatory time plans · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Compensatory Plans | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-compensatory-plans/",
@@ -10136,9 +10136,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-concurrency/",
-    "title": "Self-check: concurrency vs concurrent entitlement vs plan priority · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Concurrency | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-concurrency/",
@@ -10154,9 +10154,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-data-loading/",
-    "title": "Self-check: loading absence data in bulk · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Data Loading | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-data-loading/",
@@ -10172,9 +10172,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-date-effectivity/",
-    "title": "Self-check: date effectivity — update vs correct vs end-date · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Date Effectivity | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-date-effectivity/",
@@ -10190,9 +10190,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-deep-links/",
-    "title": "Self-check: deep links · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Deep Links | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-deep-links/",
@@ -10208,9 +10208,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-donation-plans/",
-    "title": "Self-check: donation plans · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Donation Plans | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-donation-plans/",
@@ -10226,9 +10226,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-eligibility/",
-    "title": "Self-check: eligibility profiles and derived factors · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Eligibility | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-eligibility/",
@@ -10244,9 +10244,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-extracts/",
-    "title": "Self-check: HCM Extracts and payroll reconciliation · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Extracts | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-extracts/",
@@ -10262,9 +10262,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-formulas/",
-    "title": "Self-check: fast formulas for absence rules · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Formulas | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-formulas/",
@@ -10280,9 +10280,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-lookups-flexfields/",
-    "title": "Self-check: lookups, value sets, and flexfields · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Lookups Flexfields | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-lookups-flexfields/",
@@ -10298,9 +10298,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-mental-model/",
-    "title": "Self-check: the Absence Management components · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Mental Model | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-mental-model/",
@@ -10316,9 +10316,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-payroll-elements/",
-    "title": "Self-check: payroll elements for absences · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Payroll Elements | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-payroll-elements/",
@@ -10334,9 +10334,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-plan-types/",
-    "title": "Self-check: the six absence plan types · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Plan Types | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-plan-types/",
@@ -10352,9 +10352,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-processes/",
-    "title": "Self-check: absence processes · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Processes | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-processes/",
@@ -10370,9 +10370,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-processing-rules/",
-    "title": "Self-check: from a submitted absence to an entitlement · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Processing Rules | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-processing-rules/",
@@ -10388,9 +10388,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-qualification-plans/",
-    "title": "Self-check: qualification plans and entitlement bands · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Qualification Plans | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-qualification-plans/",
@@ -10406,9 +10406,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-rate-definitions/",
-    "title": "Self-check: rate definitions for absence payments · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Rate Definitions | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-rate-definitions/",
@@ -10424,9 +10424,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-schedule-identification/",
-    "title": "Self-check: how an absence becomes a number of hours · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Schedule Identification | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-schedule-identification/",
@@ -10442,9 +10442,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-type-display-rules/",
-    "title": "Self-check: display features of an absence type · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Type Display Rules | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-type-display-rules/",
@@ -10460,9 +10460,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-absence-type-record/",
-    "title": "Self-check: absence types, reasons, and categories · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Absence Type Record | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-absence-type-record/",
@@ -10478,9 +10478,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-core-hr-configuration-order/",
-    "title": "Self-check: Core HR configuration order · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Core Hr Configuration Order | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-core-hr-configuration-order/",
@@ -10496,9 +10496,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-core-hr-enterprise-structures/",
-    "title": "Self-check: the three enterprise structures · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Core Hr Enterprise Structures | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-core-hr-enterprise-structures/",
@@ -10514,9 +10514,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-core-hr-jobs-and-positions/",
-    "title": "Self-check: jobs, positions and assignments · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Core Hr Jobs And Positions | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-core-hr-jobs-and-positions/",
@@ -10532,9 +10532,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-core-hr-security-model/",
-    "title": "Self-check: the security model · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Core Hr Security Model | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-core-hr-security-model/",
@@ -10550,9 +10550,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-core-hr-worker-assignment/",
-    "title": "Self-check: worker, assignment, work relationship · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Core Hr Worker Assignment | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-core-hr-worker-assignment/",
@@ -10568,9 +10568,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-core-hr-worker-lifecycle/",
-    "title": "Self-check: the worker lifecycle · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Core Hr Worker Lifecycle | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-core-hr-worker-lifecycle/",
@@ -10586,9 +10586,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-orc-career-sites/",
-    "title": "Self-check: career sites and contextualization · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Orc Career Sites | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-orc-career-sites/",
@@ -10604,9 +10604,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-orc-mental-model/",
-    "title": "Self-check: the Oracle Recruiting mental model · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Orc Mental Model | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-orc-mental-model/",
@@ -10622,9 +10622,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-orc-requisition-rest-access/",
-    "title": "Self-check: job requisitions over REST · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Orc Requisition Rest Access | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-orc-requisition-rest-access/",
@@ -10640,9 +10640,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-otl-consumer-sets/",
-    "title": "Self-check: time consumer sets · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Otl Consumer Sets | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-otl-consumer-sets/",
@@ -10658,9 +10658,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-otl-mental-model/",
-    "title": "Self-check: the Time and Labor mental model · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Otl Mental Model | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-otl-mental-model/",
@@ -10676,9 +10676,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-otl-processing-profile/",
-    "title": "Self-check: the Worker Time Processing Profile · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Otl Processing Profile | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-otl-processing-profile/",
@@ -10694,9 +10694,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-otl-repeating-time-periods/",
-    "title": "Self-check: Repeating Time Periods · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Otl Repeating Time Periods | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-otl-repeating-time-periods/",
@@ -10712,9 +10712,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-otl-reporting-channels/",
-    "title": "Self-check: time reporting channels · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Otl Reporting Channels | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-otl-reporting-channels/",
@@ -10730,9 +10730,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-otl-rule-types/",
-    "title": "Self-check: the rule taxonomy · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Otl Rule Types | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-otl-rule-types/",
@@ -10748,9 +10748,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-otl-time-card-actions/",
-    "title": "Self-check: Time Card Actions · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Otl Time Card Actions | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-otl-time-card-actions/",
@@ -10766,9 +10766,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-otl-time-entry-profiles/",
-    "title": "Self-check: the Worker Time Entry Profile · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Otl Time Entry Profiles | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-otl-time-entry-profiles/",
@@ -10784,9 +10784,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-payroll-calc-cards/",
-    "title": "Self-check: personal calculation cards · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Payroll Calc Cards | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-payroll-calc-cards/",
@@ -10802,9 +10802,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-payroll-element-entries/",
-    "title": "Self-check: standard element entries · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Payroll Element Entries | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-payroll-element-entries/",
@@ -10820,9 +10820,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-payroll-mental-model/",
-    "title": "Self-check: the payroll cycle and payroll flows · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Payroll Mental Model | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-payroll-mental-model/",
@@ -10838,9 +10838,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-payroll-payment-methods/",
-    "title": "Self-check: personal payment methods · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Payroll Payment Methods | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-payroll-payment-methods/",
@@ -10856,9 +10856,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-payroll-personal-entries/",
-    "title": "Self-check: personal payroll entries · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Payroll Personal Entries | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-payroll-personal-entries/",
@@ -10874,9 +10874,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-payroll-relationships/",
-    "title": "Self-check: the payroll relationship and termination dates · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Payroll Relationships | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-payroll-relationships/",
@@ -10892,9 +10892,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-payroll-transfers/",
-    "title": "Self-check: adding and transferring payrolls · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Payroll Transfers | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-payroll-transfers/",
@@ -10910,9 +10910,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/quizzes/assessment-payroll-tru/",
-    "title": "Self-check: tax reporting units and moving between them · HCM Fusion",
+    "title": "HCM Fusion Practice Quizzes Assessment Payroll Tru | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/quizzes/assessment-payroll-tru/",
@@ -10928,9 +10928,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/scenarios/orc-career-site-wrong-jobs/",
-    "title": "A UK-only career site is showing a US job · HCM Fusion",
+    "title": "HCM Fusion Practice Scenarios Orc Career Site Wrong Jobs | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/scenarios/orc-career-site-wrong-jobs/",
@@ -10946,9 +10946,9 @@ export const governedContent = [
   },
   {
     "id": "hcmfusion:/practice/scenarios/otl-missing-time-in-payroll/",
-    "title": "A project manager worked a full week and was paid nothing · HCM Fusion",
+    "title": "HCM Fusion Practice Scenarios Otl Missing Time In Payroll | HCM Fusion",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:hcmfusion:/practice/scenarios/otl-missing-time-in-payroll/",
@@ -20091,7 +20091,7 @@ export const governedContent = [
     "id": "sourcecraft:/regions/GB-ENG/",
     "title": "England regional pack | Source Craft",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:sourcecraft:/regions/GB-ENG/",
@@ -20108,7 +20108,7 @@ export const governedContent = [
     "id": "sourcecraft:/regions/GB-NIR/",
     "title": "Northern Ireland regional pack | Source Craft",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:sourcecraft:/regions/GB-NIR/",
@@ -20125,7 +20125,7 @@ export const governedContent = [
     "id": "sourcecraft:/regions/GB-SCT/",
     "title": "Scotland regional pack | Source Craft",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:sourcecraft:/regions/GB-SCT/",
@@ -20142,7 +20142,7 @@ export const governedContent = [
     "id": "sourcecraft:/regions/GB-WLS/",
     "title": "Wales regional pack | Source Craft",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:sourcecraft:/regions/GB-WLS/",
@@ -20159,7 +20159,7 @@ export const governedContent = [
     "id": "sourcecraft:/regions/GB/",
     "title": "United Kingdom: locale and umbrella selector regional pack | Source Craft",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:sourcecraft:/regions/GB/",
@@ -20176,7 +20176,7 @@ export const governedContent = [
     "id": "sourcecraft:/regions/GLOBAL/",
     "title": "Global baseline regional pack | Source Craft",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:sourcecraft:/regions/GLOBAL/",
@@ -20193,7 +20193,7 @@ export const governedContent = [
     "id": "sourcecraft:/regions/IN/",
     "title": "India regional pack | Source Craft",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:sourcecraft:/regions/IN/",
@@ -20210,7 +20210,7 @@ export const governedContent = [
     "id": "sourcecraft:/regions/US-CA/",
     "title": "California, United States regional pack | Source Craft",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:sourcecraft:/regions/US-CA/",
@@ -20227,7 +20227,7 @@ export const governedContent = [
     "id": "sourcecraft:/regions/US/",
     "title": "United States regional pack | Source Craft",
     "body": "Route identifier preserved. The underlying editorial content is not republished until owner permission and editorial approval are recorded.",
-    "editorialStatus": "blocked",
+    "editorialStatus": "in_review",
     "rightsStatus": "permission-required",
     "provenance": {
       "source": "inventories/routes.json:sourcecraft:/regions/US/",

@@ -1,3 +1,4 @@
+import fs from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
 
 const viewports = [
@@ -30,32 +31,27 @@ async function expectReadableLayout(page: Page, width: number) {
   expect(metrics.brokenImages, `${width}px broken images`).toEqual([]);
 }
 
-test("MIND ONE editions stay request-only and the comparison publishes verified Complete scope", async ({ page }) => {
+test("MIND ONE stays request-only with a single product scope and retired URLs keep permanent redirects", async ({ page }) => {
+  const redirects = fs.readFileSync("apps/portal/public/_redirects", "utf8");
+  expect(redirects).toContain("/products/mindone-pro/ https://digitracks.net/products/mindone/ 301");
+  expect(redirects).toContain("/products/mindone/compare/ https://digitracks.net/products/mindone/ 301");
+
   for (const viewport of viewports) {
     await page.setViewportSize(viewport);
     const errors = watchHealth(page);
     await page.goto("http://127.0.0.1:4321/products/mindone/");
     await expect(page.locator("h1")).toContainText("MIND ONE");
+    await expect(page.locator("body")).not.toContainText("MIND ONE Basic");
+    await expect(page.locator("body")).not.toContainText("MIND ONE Complete");
     await expect(page.locator(".site-header__actions [data-cta='request-product-interest']")).not.toContainText(/demo/i);
     await expect(page.locator(".site-header__actions [data-cta='request-product-interest']")).toHaveAttribute("href", /intent=product-enquiry(?:&|$)/);
     await expect(page.locator("[data-cta='request-mindone-access']").first()).toHaveAttribute("href", /product=mindone(?:&|$)/);
     await expect(page.locator("body")).toContainText("An enquiry does not grant product access");
+    const retiredLinks = await page.locator("a[href]").evaluateAll((links) => links.map((link) => link.getAttribute("href")).filter((href) => href?.includes("mindone-pro") || href?.includes("/products/mindone/compare")));
+    expect(retiredLinks, `retired MIND ONE links at ${viewport.width}`).toEqual([]);
     await expectReadableLayout(page, viewport.width);
     expect(errors, `MIND ONE ${viewport.width}`).toEqual([]);
   }
-
-  await page.goto("http://127.0.0.1:4321/products/mindone-pro/");
-  await expect(page.locator("h1")).toContainText("MIND ONE Complete");
-  await expect(page.locator("body")).toContainText("Full feature access does not mean unmetered hosted AI");
-  await expect(page.locator(".site-header__actions [data-cta='request-product-interest']")).toHaveAttribute("href", /product=mindone-pro(?:&|$)/);
-  await expectReadableLayout(page, 390);
-
-  await page.goto("http://127.0.0.1:4321/products/mindone/compare/");
-  await expect(page.getByRole("table", { name: /MIND ONE Basic and MIND ONE Complete compared/ })).toBeVisible();
-  await expect(page.locator(".edition-table-wrap")).toHaveAttribute("tabindex", "0");
-  await expect(page.locator(".edition-table tbody tr")).toHaveCount(13);
-  await expect(page.locator("body")).toContainText("No ATS, MCP or other integration has been verified");
-  await expectReadableLayout(page, 390);
 });
 
 test("procurement distinguishes its instruments and preserves the Vantor and integration evidence boundaries", async ({ page }) => {
@@ -86,8 +82,8 @@ test("industry paths render distinct workflows, verified products and consultati
       expect(await page.locator(".industry-product-card").count()).toBeGreaterThan(0);
       await expect(page.locator(".industry-questions li")).toHaveCount(3);
       if (industry === "education") {
-        await expect(page.locator(".industry-questions")).toContainText("MIND ONE Basic or MIND ONE Complete");
-        await expect(page.locator(".industry-questions")).not.toContainText(/Pro edition/i);
+        await expect(page.locator(".industry-questions")).toContainText("Is the candidate preparing for interviews with MIND ONE?");
+        await expect(page.locator(".industry-questions")).not.toContainText(/Basic|Complete|Pro edition/i);
       }
       await expect(page.locator(".industry-close a")).toHaveAttribute("href", /intent=consultation(?:&|$)/);
       await expectReadableLayout(page, viewport.width);
@@ -137,9 +133,10 @@ test("homepage follows the flagship-first portfolio hierarchy at every breakpoin
     await page.goto("http://127.0.0.1:4321/");
     await expect(page.locator("h1")).toContainText("Complex work.");
     await expect(page.locator(".hero-home__eyebrow")).toContainText("Product-led technology");
-    await expect(page.locator(".mindone-family__editions > a")).toHaveCount(2);
-    await expect(page.locator(".mindone-family__editions h3").nth(0)).toHaveText("MIND ONE Basic");
-    await expect(page.locator(".mindone-family__editions h3").nth(1)).toHaveText("MIND ONE Complete");
+    await expect(page.locator(".mindone-product")).toBeVisible();
+    await expect(page.locator(".mindone-product")).toContainText("MIND ONE");
+    await expect(page.locator("body")).not.toContainText("MIND ONE Basic");
+    await expect(page.locator("body")).not.toContainText("MIND ONE Complete");
     await expect(page.locator("[data-cta='request-mindone-access']")).toHaveAttribute("href", /intent=product-enquiry(?:&|$)/);
     await expect(page.locator(".home-flagship__note")).toContainText("does not mean unmetered hosted AI");
     await expect(page.locator(".duo-product")).toHaveCount(2);
@@ -235,7 +232,7 @@ test("flagship catalogue includes MIND ONE and keeps request-only CTAs out of th
   await search.scrollIntoViewIfNeeded();
   await expect(search).toBeEnabled();
   await expect(page.getByLabel("Show")).toHaveValue("flagships");
-  await expect(page.locator("#inspector-title")).toHaveText("MIND ONE Basic");
+  await expect(page.locator("#inspector-title")).toHaveText("MIND ONE");
   await expect(page.locator(".catalogue-record").filter({ hasText: "MIND ONE" }).first()).toBeVisible();
   const request = page.locator("[data-cta='request-product-interest']");
   await expect(request).toContainText("Register product interest");
@@ -243,10 +240,5 @@ test("flagship catalogue includes MIND ONE and keeps request-only CTAs out of th
   await expect(request).toHaveAttribute("href", /product=mindone(?:&|$)/);
   await expect(page.locator(".catalogue-inspector__note")).toContainText("product access is issued separately");
 
-  await page.getByLabel("Show").selectOption("family");
-  await expect(page.locator(".catalogue-record").filter({ hasText: "MIND ONE Complete" })).toBeVisible();
-  await page.locator(".catalogue-record").filter({ hasText: "MIND ONE Complete" }).click();
-  await expect(page.locator("#inspector-title")).toHaveText("MIND ONE Complete");
-  await expect(request).toHaveAttribute("href", /product=mindone-pro(?:&|$)/);
-  await expect(page).toHaveURL(/product=mindone-pro/);
+  await expect(page.locator(".catalogue-record").filter({ hasText: "MIND ONE Complete" })).toHaveCount(0);
 });

@@ -1,6 +1,6 @@
 {
   "format": "cloudflare-pages-redirects-v1",
-  "generatedAt": "2026-12-14T16:11:04.950Z",
+  "generatedAt": "2026-12-15T04:08:24.406Z",
   "ruleCount": 852,
   "origins": [
     {
@@ -113,14 +113,14 @@
         },
         {
           "origin": "portal",
-          "from": "/products/mindone-pro",
-          "to": "https://digitracks.net/products/mindone-pro/",
+          "from": "/products/mindone-pro/",
+          "to": "https://digitracks.net/products/mindone/",
           "permanent": true
         },
         {
           "origin": "portal",
-          "from": "/products/mindone/compare",
-          "to": "https://digitracks.net/products/mindone/compare/",
+          "from": "/products/mindone/compare/",
+          "to": "https://digitracks.net/products/mindone/",
           "permanent": true
         },
         {

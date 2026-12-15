@@ -9,11 +9,11 @@ Independent static-first replacement for the six public Digi Tracks origins. The
 - Six independently buildable Astro shells with selective React islands.
 - One typed catalogue and route registry driving navigation, metadata, schema, redirects, CTAs and tests.
 - Official Digi Tracks lockups, icons and 33 unique product marks copied from the read-only reference repository with SHA-256 provenance.
-- A product-led portal home with one unified MIND ONE family block, a registry-driven three-tier orbit containing all 37 catalogue entries at regular angular intervals within each tier, and a static featured product-deck fallback that does not itself contain all 37 products.
+- A product-led portal home with a MIND ONE product block, a registry-driven three-tier orbit containing all 36 catalogue entries at regular angular intervals within each tier, and a static featured product-deck fallback that does not itself contain all 36 products.
 - Elevated Vedik and Nipuna stories and a dedicated Procurement ecosystem.
-- Purpose-built flagship, edition comparison, procurement, industry and services compositions while preserving every established offering and URL.
+- Purpose-built flagship, procurement, industry and services compositions while preserving every established offering and URL.
 - Hierarchical desktop/mobile Products navigation, a four-column footer and visible “Network” terminology instead of website-facing “Estate” labels.
-- MIND ONE Basic and MIND ONE Complete, both request-only and pre-launch. Their internal IDs and URLs remain `mindone` and `mindone-pro`, including `/products/mindone-pro/`.
+- MIND ONE, request-only and pre-launch, with its internal ID and URL remaining `mindone` at `/products/mindone/`.
 - One shared demo-eligibility rule across catalogue CTAs, contact-form URL/manual state, client validation, Worker validation and operator issuance: only public, requestable products marked `available` can enter `demo`. Other products use an evaluation or product-enquiry path.
 - Registry-derived product atlas, product detail instruments and shared enquiry journeys.
 - SourceCraft search, region filters, favourites, recents, export and offline shell.
@@ -28,30 +28,29 @@ Application parity, rights-reserved editorial migration, live email/CRM delivery
 
 ## Current generated baseline
 
-`inventories/generated-registry-summary.json` records the following as generated on 2026-11-30:
+`inventories/generated-registry-summary.json` records the following as generated on 2026-12-15:
 
 | Measure | Count |
 |---|---:|
-| Catalogue entries | 37 |
+| Catalogue entries | 36 |
 | Source products | 27 |
 | Source flagships | 13 |
-| Request-only routes | 10 |
-| Pre-launch routes | 2 |
-| Nested products | 20 |
-| Route records | 2,318 |
+| Request-only routes | 9 |
+| Pre-launch routes | 1 |
+| Nested products | 19 |
+| Route records | 2,316 |
 | Baseline sitemap mappings | 384 |
-| Indexable pages | 90 |
+| Indexable pages | 88 |
 | Governed content records | 1,247 |
 
 These measures are intentionally different. Route records include utility/private boundaries, aliases, redirects and hash routes; they are not emitted pages. The 1,247 governed content records are distinct from the 880 social-card asset records retained in the inventory for provenance. `available` is a registry availability label, not independent proof of production readiness or commercial entitlement.
 
 ## Product and portfolio boundaries
 
-- **MIND ONE Basic** (`mindone`) is the focused free-access-by-request position. **MIND ONE Complete** (`mindone-pro`) has reviewed implementation for durable local profiles/sessions, saved practice history, résumé/JD comparison, learning goals, progress tracking, role-development maps, source-attributed remote opportunity listings, app lock and diagnostics. Final commercial terms, quotas, provider terms, billing, integrations, production deployment and release timing remain `UNKNOWN` for both editions.
-- **UNIFY** was rejected as the Complete-edition name because it collides with **Unify**, the separate nine-app ERP. The catalogue keeps the stable `mindone-pro` ID and URL.
+- **MIND ONE** (`mindone`) is the interview-practice product, request-only and pre-launch. Its reviewed implementation covers résumé/JD-grounded practice, spoken or typed answers, answer-specific coaching, a structured debrief and a durable local workspace with saved profiles and history, résumé/JD comparison, learning goals, progress tracking, role-development maps, source-attributed opportunity listings, app lock and diagnostics. Final commercial terms, quotas, provider terms, billing, integrations, production deployment and release timing remain `UNKNOWN`.
 - **Vedik** is an education ecosystem containing Vedik School, Unnati College, Vedik University, Vedik Social Community and Campus Grid. Campus Grid does not replace Vertex. Shared identity, SSO, deployment, schema or integration across the ecosystem has not been verified.
 - **Orion, Orion Hunter, Recon and OpsPilot** are four distinct prime developer/security products. Orion Hunter is not an Orion edition, and no shared runtime or verified integration is implied.
-- No official marks were supplied for MIND ONE Basic or MIND ONE Complete. Neutral catalogue identifiers are not presented as official logos.
+- No official mark was supplied for MIND ONE. Its neutral catalogue identifier is not presented as an official logo.
 
 ## Prerequisites
 
@@ -156,7 +155,7 @@ pnpm test:analytics     # SourceCraft and ProcureSherpa export-event browser jou
 
 The local audit server intentionally serves uncompressed responses. Budget gzip figures are offline gzip-level-9 measurements, not confirmed deployment compression; production response compression remains unconfigured and unverified. Automated checks are evidence, not proof of WCAG conformance, field Core Web Vitals, measured INP, production behavior, customer outcomes, commercial entitlement, inbox delivery, CRM receipt or search-engine acceptance.
 
-Local verification passed on 30 November 2026: 2,318 route records, 384 preserved baseline mappings, 90 indexable pages, 834 redirects, 845 HTML files, 37 catalogue entries and 880 governed assets. The responsive crawl covered 90 routes and 360 viewport states with no broken links, fragments or stylesheet failures; 40 accessibility/browser-health checks recorded zero axe violations; the general browser suite passed 37/37; configured lead delivery passed 19 tests plus the separate production-endpoint refusal guard; analytics passed 2/2. The last recorded Lighthouse matrix remains the earlier six-origin run at 98–100, with LCP from 1,004.8ms to 2,026.7ms and CLS from 0 to 0.004510; INP remains unmeasured. Exact values, commands and limitations are in [QA_REPORT.md](QA_REPORT.md).
+The last full local verification was recorded on 30 November 2026, before the MIND ONE consolidation; its 2,318-route matrix, 90-route crawl and 37/37 browser suite are documented in [QA_REPORT.md](QA_REPORT.md). The current generated baseline is 2,316 route records, 384 preserved baseline mappings, 88 indexable pages and 36 catalogue entries. Re-run the full matrix before release. The current browser checks are recorded in the same report.
 
 ## Regeneration
 
@@ -175,8 +174,8 @@ No deployment, DNS change, secret change, CI workflow or cutover is included. Be
 - Provision and route the API-only Worker, D1, Queues and Analytics Engine.
 - Supply and test Resend, CRM and Turnstile configuration.
 - Supply real demo destinations and qualification/issuance policy.
-- Resolve MIND ONE Basic/Complete commercial entitlement, quotas, provider terms, billing, deployment and launch policy; implemented scope is not released entitlement.
-- Supply approved MIND ONE Basic/MIND ONE Complete marks if official product identity assets are required; the current neutral identifiers are not presented as official logos.
+- Resolve MIND ONE commercial entitlement, quotas, provider terms, billing, deployment and launch policy; implemented scope is not released entitlement.
+- Supply an approved MIND ONE mark if official product identity assets are required; the current neutral identifier is not presented as an official logo.
 - Grant editorial permission for SourceCraft and HCM Fusion or keep those records noindex/inaccessible.
 - Supply authorised application source/data for ProcureSherpa, LearnPMO and HCM Fusion parity.
 - Approve each origin's hosting, redirects, monitoring, backups and rollback.

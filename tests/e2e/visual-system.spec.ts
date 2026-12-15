@@ -4,8 +4,7 @@ import { expect, test, type Page } from "@playwright/test";
 
 const routes = [
   { name: "portal-home", url: "http://127.0.0.1:4321/" },
-  { name: "mindone-basic", url: "http://127.0.0.1:4321/products/mindone/" },
-  { name: "mindone-complete", url: "http://127.0.0.1:4321/products/mindone-pro/" },
+  { name: "mindone", url: "http://127.0.0.1:4321/products/mindone/" },
   { name: "orion-product", url: "http://127.0.0.1:4321/products/orion/" },
   { name: "procurement-ecosystem", url: "http://127.0.0.1:4321/procurement-software/" },
   { name: "services", url: "http://127.0.0.1:4321/services/" },

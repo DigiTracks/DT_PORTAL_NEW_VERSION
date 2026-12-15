@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useState, type MouseEvent } from "react";
 import { salesAvailability, type PublicProductRecord } from "@digitracks/catalog";
+import { matchesCatalogueQuery } from "../lib/catalogue-search";
 import Icon, { type IconName } from "./Icon";
 import ProductMark from "./ProductMark";
 import ProductSignal from "./ProductSignal";
@@ -36,7 +37,7 @@ const disciplines: readonly Discipline[] = [
     id: "education",
     label: "Education & learning",
     note: "Campus life, academics, placement and practice",
-    productIds: ["vedik", "vedik-school-erp", "vedik-social", "unnati", "vedik-university", "campus-grid", "mindone", "mindone-pro"],
+    productIds: ["vedik", "vedik-school-erp", "vedik-social", "unnati", "vedik-university", "campus-grid", "mindone"],
   },
   {
     id: "people",
@@ -72,7 +73,7 @@ const viewLabels: Record<CatalogueView, string> = {
   flagships: "Flagship products",
   family: "Products within a family",
   free: "Free to use",
-  prelaunch: "Enterprise deployment",
+  prelaunch: "Request access",
 };
 
 const buyingLabels: Record<PublicProductRecord["buyingModel"], string> = {
@@ -107,7 +108,6 @@ interface CatalogueState {
 }
 
 function filterCatalogueProducts(products: readonly PublicProductRecord[], state: CatalogueState) {
-  const normalizedQuery = state.query.trim().toLowerCase();
   return products.filter((product) => {
     const inDiscipline = state.disciplineId === "all" || disciplines.find((discipline) => discipline.id === state.disciplineId)?.productIds.includes(product.id);
     const inView = state.view === "all"
@@ -115,10 +115,22 @@ function filterCatalogueProducts(products: readonly PublicProductRecord[], state
       || (state.view === "family" && Boolean(product.parentId))
       || (state.view === "free" && product.buyingModel === "free")
       || (state.view === "prelaunch" && product.availability === "request-only");
-    const searchable = [product.name, product.summary, product.description, product.category, product.deployment, product.status, ...product.capabilities]
-      .join(" ")
-      .toLowerCase();
-    return inDiscipline && inView && (!normalizedQuery || searchable.includes(normalizedQuery));
+    const searchable = [
+      product.id,
+      product.name,
+      product.summary,
+      product.description,
+      product.category,
+      product.deployment,
+      product.status,
+      product.licenseModel,
+      product.buyingModel,
+      product.availability,
+      product.route,
+      ...(product.platforms ?? []),
+      ...product.capabilities
+    ].join(" ");
+    return inDiscipline && inView && matchesCatalogueQuery(state.query, searchable);
   });
 }
 
@@ -209,9 +221,13 @@ export default function ProductCatalogue({ products, demoEligibleProductIds, con
   }, [orderedProducts]);
 
   useLayoutEffect(() => {
-    const next = applyUrlState(new URLSearchParams(window.location.search));
+    const params = new URLSearchParams(window.location.search);
+    const next = applyUrlState(params);
     writeCatalogueUrl(next, orderedProducts, "replace");
     setUrlStateReady(true);
+    if (["q", "discipline", "view", "product"].some((key) => params.has(key))) {
+      window.requestAnimationFrame(() => document.getElementById("catalogue")?.scrollIntoView({ block: "start" }));
+    }
   }, [applyUrlState, orderedProducts]);
 
   useEffect(() => {
@@ -300,7 +316,7 @@ export default function ProductCatalogue({ products, demoEligibleProductIds, con
         <div className="shell catalogue-hero__foot">
           <div><strong>{String(flagshipCount).padStart(2, "0")}</strong><span>Flagship products</span></div>
           <div><strong>{String(familyCount).padStart(2, "0")}</strong><span>Products within families</span></div>
-          <div><strong>{String(requestOnlyCount).padStart(2, "0")}</strong><span>Enterprise deployments</span></div>
+          <div><strong>{String(requestOnlyCount).padStart(2, "0")}</strong><span>Request-only products</span></div>
           <p>Full product access is qualified and issued separately.</p>
         </div>
       </section>

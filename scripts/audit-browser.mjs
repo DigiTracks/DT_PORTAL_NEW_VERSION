@@ -26,8 +26,6 @@ const routes = [
   { app: "portal", path: "/products/", name: "portal-products" },
   { app: "portal", path: "/products/unify/", name: "portal-product" },
   { app: "portal", path: "/products/mindone/", name: "portal-flagship" },
-  { app: "portal", path: "/products/mindone-pro/", name: "portal-flagship-pro" },
-  { app: "portal", path: "/products/mindone/compare/", name: "portal-edition-comparison" },
   { app: "portal", path: "/procurement-software/", name: "portal-procurement" },
   { app: "portal", path: "/products/vedik/", name: "portal-elevated-product" },
   { app: "portal", path: "/solutions/education/", name: "portal-industry" },

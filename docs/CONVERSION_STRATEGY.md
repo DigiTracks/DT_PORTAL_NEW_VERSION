@@ -28,8 +28,7 @@ Each page has one primary action. Secondary actions are quieter and must not com
 | Route class | Primary action | Secondary action | Prohibited public action |
 |---|---|---|---|
 | Portal home | Explore all products | Start a conversation or find a product | Open unrestricted full demo |
-| MIND ONE Basic / MIND ONE Complete | Request the relevant edition access | Compare Basic and Complete or discuss data handling | Implied release, instant access or invented edition features |
-| Edition comparison | Ask about edition access | Review each product page | Fabricated entitlement, quota, price, provider or launch comparison |
+| MIND ONE | Request product access | Discuss data handling | Implied release, instant access or invented capabilities |
 | Product page | Request a product demo or evaluation | Discuss a buying or migration need | Public checkout or invented price |
 | Procurement ecosystem | Explore the right procurement system | Ask for guidance or learning access | Implied shared backend, MCP or unverified integration |
 | Solution/industry page | Discuss the workflow | Explore related products | Unsupported outcome or customer proof |
@@ -43,19 +42,17 @@ Each page has one primary action. Secondary actions are quieter and must not com
 | LearnPMO | Start an available local/public path | Request team access | Fake progress or simulated scoring |
 | HCM Fusion | Explore the approved library | Request course/team access | Exposing assessment answers or private progress |
 
-Button labels use a verb and an object: **Explore all products**, **Request Basic access**, **Request Complete access**, **Request a product demo**, **Discuss your workflow**, **Start a learning path**. Avoid “Submit”, “Click here”, “Learn more” and ambiguous edition shorthand as primary labels.
+Button labels use a verb and an object: **Explore all products**, **Request MIND ONE access**, **Request a product demo**, **Discuss your workflow**, **Start a learning path**. Avoid “Submit”, “Click here”, “Learn more” and ambiguous edition shorthand as primary labels.
 
-For MIND ONE, the enquiry is an access request only. It does not take payment, issue a demo link, activate billing, grant commercial entitlement or confirm launch availability. Implemented Complete-edition scope is not a released entitlement table.
+For MIND ONE, the enquiry is an access request only. It does not take payment, issue a demo link, activate billing, grant commercial entitlement or confirm launch availability. Implemented workspace scope is not a released entitlement table.
 
 ## 3. Page-level CTA map
 
 ### Portal
 
 - Hero: `Explore all products` → catalogue; `Start a conversation` → consultation.
-- Homepage family block: `Request MIND ONE access` → `product-enquiry` with `product=mindone`, plus `Compare Basic and Complete`.
-- MIND ONE Basic: `Request Basic access` → `product-enquiry` with `product=mindone`.
-- MIND ONE Complete: `Request Complete access` → `product-enquiry` with `product=mindone-pro`; the stable route remains `/products/mindone-pro/`.
-- Edition comparison: edition-access CTAs and direct routes back to each product; reviewed implementation is separated from unknown commercial terms.
+- Homepage product block: `Request MIND ONE access` → `product-enquiry` with `product=mindone`.
+- MIND ONE: `Request MIND ONE access` → `product-enquiry` with `product=mindone`; the retired edition routes permanently redirect to `/products/mindone/`.
 - Procurement ecosystem: product-specific demo/evaluation CTAs plus `learning` with `product=sherpa` for ProcureSherpa Learning.
 - Product index: contextual demo/evaluation controls preserve the selected product; `demo` is offered only when the catalogue marks the product requestable and `available`.
 - Product page: product-specific demo or evaluation plus buying/migration discussion.
@@ -407,7 +404,7 @@ The shared UI, validation, Worker, D1/outbox flow and signed demo-grant flow are
 - CRM HTTPS receiver, authentication/signing contract and field mapping.
 - Turnstile keys and final privacy/retention wording.
 - Demo destination inventory, qualification policy and operator credentials.
-- MIND ONE Basic/Complete commercial entitlement, quotas, provider terms, billing, integrations, deployment and launch policy.
+- MIND ONE commercial entitlement, quotas, provider terms, billing, integrations, deployment and launch policy.
 - Operator authentication configuration and retention policy.
 
 Until these exist, local test doubles must be labelled as tests and the handoff must report the affected production behavior as blocked or `UNKNOWN`.

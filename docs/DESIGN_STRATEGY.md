@@ -19,13 +19,13 @@ The current visual system has a dedicated 33-case Playwright review across 11 re
 ## 2. Non-negotiable constraints
 
 1. Do not invent products, integrations, prices, customers, testimonials, certifications, ratings, outcomes or company identity.
-2. Use only assets with recorded provenance and permission. MIND ONE Basic and MIND ONE Complete use neutral catalogue identifiers because no official edition marks were supplied.
-3. Preserve internal IDs and URLs when public labels change. `mindone-pro` and `/products/mindone-pro/` remain stable for MIND ONE Complete.
+2. Use only assets with recorded provenance and permission. MIND ONE uses a neutral catalogue identifier because no official product mark was supplied.
+3. Preserve internal IDs when public labels change. The retired `mindone-pro` and comparison URLs permanently redirect to the single `/products/mindone/` route.
 4. Keep all MIND ONE access request-only and pre-launch. An enquiry does not issue access, billing, a demo grant or commercial entitlement.
 5. Separate reviewed implementation from released entitlement, provider terms, quotas, deployment and launch policy.
 6. Do not imply shared identity, SSO, deployment, schema or integration across the Vedik products. Campus Grid does not replace Vertex.
 7. Keep Orion, Orion Hunter, Recon and OpsPilot visually and structurally distinct as four prime developer/security products.
-8. Use Unify for the separate nine-app ERP. UNIFY is not an edition name.
+8. Use Unify for the separate nine-app ERP. UNIFY is not a product or edition name.
 9. Share components and contracts, never cookies, localStorage, IndexedDB, authentication, service-worker caches or runtime state across origins.
 10. Preserve the 384 baseline sitemap mappings without treating reachability as indexing approval.
 11. Treat WCAG 2.2 AA as an implementation and manual-review target. Automated checks are evidence, not a conformance claim.
@@ -39,7 +39,7 @@ The current visual system has a dedicated 33-case Playwright review across 11 re
 - **Instrument Serif** — italic editorial emphasis in selected display headlines and functional display labels, including MIND ONE résumé sequence labels, self-hosted under its OFL licence.
 - **System monospace** — route labels, metadata, status codes and compact technical annotations.
 
-Headlines use tight tracking and shorter leading than body text. Product names wrap rather than ellipsise. Prose uses a separate readable measure instead of inheriting the full shell width. Public edition names are **MIND ONE Basic** and **MIND ONE Complete**; lowercase internal identifiers remain unchanged.
+Headlines use tight tracking and shorter leading than body text. Product names wrap rather than ellipsise. Prose uses a separate readable measure instead of inheriting the full shell width. The public product name is **MIND ONE**; lowercase internal identifier `mindone` remains unchanged.
 
 ### Shared shell
 
@@ -52,7 +52,7 @@ The desktop shell is `min(100% - 2rem, 120rem)`, with 2.5rem tablet and 1.5rem m
 - The official ICO is the favicon. Official 192px and 512px icons are declared by the SourceCraft and LearnPMO install manifests.
 - The approved source set contains 40 owner-supplied assets: seven master identity/icon assets and 33 unique product marks.
 - Two documented 320px lockup derivatives bring the approved identity inventory to 42 records.
-- MIND ONE Basic and MIND ONE Complete have no supplied official marks and retain neutral identifiers.
+- MIND ONE has no supplied official mark and retains a neutral identifier.
 - Phosphor icons provide interface and discipline iconography.
 - ProductSignal renders catalogue-derived architecture views. These are original diagrams, not fabricated application screenshots or customer data.
 - Sharp corners and one-pixel rules provide structure.
@@ -78,7 +78,7 @@ Social cards use separate themes for Portal, Learn, SourceCraft, ProcureSherpa, 
 
 ### Narrative structure
 
-The homepage leads with the product portfolio and one unified **MIND ONE family** block. Basic and Complete appear as two paths inside that block rather than as disconnected decorative sections. Awkward decorative section numbering is omitted; numerals remain where they carry real process or readout meaning.
+The homepage leads with the product portfolio and one **MIND ONE** product block rather than two disconnected edition paths. Awkward decorative section numbering is omitted; numerals remain where they carry real process or readout meaning.
 
 Supporting sections cover Vedik and Nipuna, the Procurement ecosystem, the distinct developer/security products, industry solutions, the registry-derived product atlas, learning origins, services and the evidence/conversion close. Customer proof is omitted because none was supplied.
 
@@ -86,7 +86,7 @@ Supporting sections cover Vedik and Nipuna, the Procurement ecosystem, the disti
 
 The hero uses `EcosystemSculpture.tsx` and the real product registry:
 
-- All 37 catalogue entries are assigned across three tiers.
+- All 36 catalogue entries are assigned across three tiers.
 - Each product is placed at regular angular intervals within its tier.
 - Tiers have distinct vertical positions and a small angular offset.
 - Official marks or neutral identifiers provide product context without becoming fabricated screenshots.
@@ -95,17 +95,17 @@ The hero uses `EcosystemSculpture.tsx` and the real product registry:
 - The loop pauses when the tab is hidden or the section is offscreen.
 - Context loss is handled, and geometries, materials, listeners, observers and renderer resources are disposed on unmount.
 
-WebGL initializes only for hover-capable fine-pointer sessions without a reduced-motion preference. Touch/mobile and reduced-motion sessions do not initialize WebGL. They retain a static **featured product-deck fallback**. The fallback does not contain all 37 products; the full catalogue remains available through the registry-driven product index.
+WebGL initializes only for hover-capable fine-pointer sessions without a reduced-motion preference. Touch/mobile and reduced-motion sessions do not initialize WebGL. They retain a static **featured product-deck fallback**. The fallback does not contain all 36 products; the full catalogue remains available through the registry-driven product index.
 
 ### Product atlas and detail pages
 
 The products page is an interactive catalogue rather than a flat list. Search, discipline filters, availability views, a desktop inspector and editorial records all consume the generated catalogue. Counts are derived from the registry, and empty states explain how to reset filters.
 
-The current catalogue language is: **37 entries, 27 source products, 13 source flagships, 10 request-only routes, two pre-launch routes and 20 nested products.** The categories overlap. Entries are not all described as generally available products.
+The current catalogue language is: **36 entries, 27 source products, 13 source flagships, 9 request-only routes, one pre-launch route and 19 nested products.** The categories overlap. Entries are not all described as generally available products.
 
 Product pages combine a display name, verified summary, deployment/platform facts, licence boundary, capability register, related products and an original product instrument. Capability glyphs follow semantic meaning rather than list position. The instrument visualizes real family/nested-product relationships; it does not simulate outcomes or application behavior.
 
-Purpose-built compositions remain for the MIND ONE family, edition comparison, Procurement ecosystem, industry paths and Services. The comparison shows reviewed implementation separately from `UNKNOWN` commercial terms, quotas, integrations, provider terms, deployment and release timing.
+Purpose-built compositions remain for MIND ONE, the Procurement ecosystem, industry paths and Services. Product scope is separated from `UNKNOWN` commercial terms, quotas, integrations, provider terms, deployment and release timing.
 
 ## 6. Navigation and footer
 
@@ -196,7 +196,7 @@ The final local build passes the responsive crawl of 86 routes across 344 viewpo
 Remaining owner and release dependencies include:
 
 - Additional manual assistive-technology, zoom/reflow and real-device usability review of the six current origin systems.
-- Approved official MIND ONE Basic/Complete marks.
+- Approved official MIND ONE product mark.
 - Authorised application source/data for ProcureSherpa, LearnPMO and HCM Fusion.
 - Editorial permission for rights-reserved SourceCraft and HCM Fusion content.
 - Approved real product captures where the owner wants application UI rather than architecture views.

@@ -1,4 +1,4 @@
-// Generated from the approved audit baseline on 2026-11-30.
+// Generated from the approved audit baseline on 2026-12-15.
 export const catalogData = {
   "products": [
     {
@@ -1609,63 +1609,16 @@ export const catalogData = {
     },
     {
       "id": "mindone",
-      "name": "MIND ONE Basic",
+      "name": "MIND ONE",
       "summary": "Free, focused interview practice with answer-specific coaching",
-      "description": "MIND ONE Basic is the free, focused entry position in the MIND ONE family. It covers résumé- and job-description-grounded practice, spoken or typed answers, answer-specific coaching and a structured debrief. MIND ONE Complete expands the experience with durable history and progress tools. Access remains request-only during pre-launch while released quotas and entitlement rules are confirmed.",
+      "description": "MIND ONE is the interview-practice product in the Digi Tracks catalogue. It covers résumé- and job-description-grounded practice, spoken or typed answers, answer-specific coaching and a structured debrief, with a durable local workspace that adds saved profiles and history, résumé/JD comparison, learning goals, progress tracking, role-development maps, source-attributed opportunity research, app lock and diagnostics. Access remains request-only during pre-launch while released quotas and entitlement rules are confirmed; durable history does not imply released billing, unmetered hosted AI or a confirmed launch date.",
       "audience": "Interview candidates, career changers and people practising competency-based interviews",
       "category": "Education",
       "licenseModel": "proprietary",
       "buyingModel": "free",
       "availability": "request-only",
       "requestable": true,
-      "edition": "Basic edition",
-      "claims": [
-        {
-          "id": "CLM-004",
-          "status": "site-stated"
-        },
-        {
-          "id": "CLM-037",
-          "status": "site-stated"
-        },
-        {
-          "id": "CLM-042",
-          "status": "site-stated"
-        }
-      ],
-      "assetIds": [],
-      "capabilities": [
-        "Résumé and job-description-grounded practice questions",
-        "Browser speech input with typed fallback",
-        "Answer-specific coaching and model-answer rewriting",
-        "Prioritised debrief tips and a drill sheet",
-        "Local-only default with optional hosted AI by explicit consent",
-        "Focused in-memory practice sessions"
-      ],
-      "platforms": [],
-      "deployment": "Pre-launch; deployment and provider details require confirmation",
-      "status": "Pre-launch / free access by request",
-      "route": "/products/mindone",
-      "evidenceStatus": "mixed",
-      "evidenceNote": "The practice workflow is documented for evaluation. Free-tier positioning is owner-stated; released quotas, access controls and launch availability remain unconfirmed.",
-      "industryIds": [
-        "education",
-        "recruitment"
-      ]
-    },
-    {
-      "id": "mindone-pro",
-      "name": "MIND ONE Complete",
-      "summary": "Full MIND ONE feature access with durable practice history and progress tools",
-      "description": "MIND ONE Complete is the full-feature position in the MIND ONE family. Its implemented scope adds durable local profiles and sessions, saved history, résumé/JD comparison, learning goals, progress tracking, role-development maps, source-attributed opportunity research, app lock and diagnostics. Access remains request-only during pre-launch; full feature access does not mean unmetered hosted AI, released billing or a confirmed launch date.",
-      "audience": "Candidates and organisations seeking the complete MIND ONE experience",
-      "category": "Education",
-      "licenseModel": "proprietary",
-      "buyingModel": "unknown",
-      "availability": "request-only",
-      "requestable": true,
-      "parentId": "mindone",
-      "edition": "Complete edition",
+      "edition": "Single edition",
       "claims": [
         {
           "id": "CLM-004",
@@ -1686,7 +1639,11 @@ export const catalogData = {
       ],
       "assetIds": [],
       "capabilities": [
-        "The complete MIND ONE practice and coaching workflow",
+        "Résumé and job-description-grounded practice questions",
+        "Browser speech input with typed fallback",
+        "Answer-specific coaching and model-answer rewriting",
+        "Prioritised debrief tips and a drill sheet",
+        "Local-only default with optional hosted AI by explicit consent",
         "Durable local profiles and saved practice history",
         "Résumé and job-description comparison",
         "Learning goals and progress tracking",
@@ -1696,11 +1653,11 @@ export const catalogData = {
         "Provider and fair-use limits remain explicit"
       ],
       "platforms": [],
-      "deployment": "Pre-launch; deployment details require confirmation",
+      "deployment": "Pre-launch; deployment and provider details require confirmation",
       "status": "Pre-launch / request only",
-      "route": "/products/mindone-pro",
+      "route": "/products/mindone",
       "evidenceStatus": "code-backed",
-      "evidenceNote": "The documented Complete scope includes durable local history and progress tools. It does not prove released commercial entitlement, billing, integration, provider terms, unmetered usage or public launch availability.",
+      "evidenceNote": "The practice workflow and durable workspace scope are documented for evaluation. Free-tier positioning is owner-stated; released quotas, access controls, billing, integration, provider terms and launch availability remain unconfirmed.",
       "industryIds": [
         "education",
         "recruitment"
@@ -1725,7 +1682,7 @@ export const catalogData = {
         },
         {
           "title": "Choose the next conversation",
-          "description": "Request an institution or placement evaluation, or review MIND ONE Basic and Complete for candidate practice."
+          "description": "Request an institution or placement evaluation, or review MIND ONE for candidate practice."
         }
       ],
       "outcomes": [
@@ -1736,8 +1693,7 @@ export const catalogData = {
       "productIds": [
         "vedik",
         "campus-grid",
-        "mindone",
-        "mindone-pro"
+        "mindone"
       ],
       "industryIds": [
         "education"

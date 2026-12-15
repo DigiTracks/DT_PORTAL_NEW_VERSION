@@ -188,7 +188,7 @@ test("a manipulated request-only demo URL becomes a product enquiry and submits 
   await expect(page.getByLabel("Product", { exact: false })).toHaveValue("mindone");
   await expect(page.getByRole("button", { name: "Send enquiry" })).toBeEnabled();
   await fillValidEnquiry(page);
-  await page.getByLabel("How can we help?").fill("We want to register interest in MIND ONE Basic.");
+  await page.getByLabel("How can we help?").fill("We want to register interest in MIND ONE.");
   await page.getByRole("button", { name: "Send enquiry" }).click();
   await expect(page.getByRole("status")).toContainText("Request received; email/CRM delivery is pending");
   expect(getCaptured()?.body).toMatchObject({ intent: "product-enquiry", productId: "mindone" });

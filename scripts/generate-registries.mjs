@@ -5,7 +5,11 @@ import { stripTypeScriptTypes } from "node:module";
 import { socialCardPath } from "../packages/seo/src/social.ts";
 
 const root = path.resolve(import.meta.dirname, "..");
-const referenceRoot = process.argv[2] ?? "/data/HomeWorks/DT-Portal-main";
+const referenceRoot = process.argv[2];
+if (!referenceRoot) {
+  console.error("Usage: node scripts/generate-registries.mjs <reference-root>");
+  process.exit(1);
+}
 const generatedAt = new Date().toISOString().slice(0, 10);
 const hash = (value) => crypto.createHash("sha256").update(value).digest("hex");
 const shortHash = (value) => crypto.createHash("sha1").update(value).digest("hex").slice(0, 12);
@@ -374,38 +378,18 @@ for (const product of products) {
 }
 
 const mindOneRecord = {
-  id: "mindone", name: "MIND ONE Basic", summary: "Free, focused interview practice with answer-specific coaching",
-  description: "MIND ONE Basic is the free, focused entry position in the MIND ONE family. It covers résumé- and job-description-grounded practice, spoken or typed answers, answer-specific coaching and a structured debrief. MIND ONE Complete expands the experience with durable history and progress tools. Access remains request-only during pre-launch while released quotas and entitlement rules are confirmed.",
+  id: "mindone", name: "MIND ONE", summary: "Free, focused interview practice with answer-specific coaching",
+  description: "MIND ONE is the interview-practice product in the Digi Tracks catalogue. It covers résumé- and job-description-grounded practice, spoken or typed answers, answer-specific coaching and a structured debrief, with a durable local workspace that adds saved profiles and history, résumé/JD comparison, learning goals, progress tracking, role-development maps, source-attributed opportunity research, app lock and diagnostics. Access remains request-only during pre-launch while released quotas and entitlement rules are confirmed; durable history does not imply released billing, unmetered hosted AI or a confirmed launch date.",
   audience: "Interview candidates, career changers and people practising competency-based interviews",
   category: "Education", licenseModel: "proprietary", buyingModel: "free",
-  availability: "request-only", requestable: true, edition: "Basic edition",
-  claims: [{ id: "CLM-004", status: "site-stated" }, { id: "CLM-037", status: "site-stated" }, { id: "CLM-042", status: "site-stated" }],
+  availability: "request-only", requestable: true, edition: "Single edition",
+  claims: [{ id: "CLM-004", status: "site-stated" }, { id: "CLM-037", status: "site-stated" }, { id: "CLM-042", status: "site-stated" }, { id: "CLM-043", status: "verified" }],
   assetIds: [], capabilities: [
     "Résumé and job-description-grounded practice questions",
     "Browser speech input with typed fallback",
     "Answer-specific coaching and model-answer rewriting",
     "Prioritised debrief tips and a drill sheet",
     "Local-only default with optional hosted AI by explicit consent",
-    "Focused in-memory practice sessions"
-  ],
-  platforms: [], deployment: "Pre-launch; deployment and provider details require confirmation",
-  status: "Pre-launch / free access by request", route: "/products/mindone", evidenceStatus: "mixed",
-  evidenceNote: "The practice workflow is documented for evaluation. Free-tier positioning is owner-stated; released quotas, access controls and launch availability remain unconfirmed.",
-  industryIds: ["education", "recruitment"]
-};
-const mindOneIndex = products.findIndex((product) => product.id === mindOneRecord.id);
-if (mindOneIndex >= 0) products[mindOneIndex] = mindOneRecord;
-else products.push(mindOneRecord);
-
-const mindOneCompleteRecord = {
-  id: "mindone-pro", name: "MIND ONE Complete", summary: "Full MIND ONE feature access with durable practice history and progress tools",
-  description: "MIND ONE Complete is the full-feature position in the MIND ONE family. Its implemented scope adds durable local profiles and sessions, saved history, résumé/JD comparison, learning goals, progress tracking, role-development maps, source-attributed opportunity research, app lock and diagnostics. Access remains request-only during pre-launch; full feature access does not mean unmetered hosted AI, released billing or a confirmed launch date.",
-  audience: "Candidates and organisations seeking the complete MIND ONE experience",
-  category: "Education", licenseModel: "proprietary", buyingModel: "unknown",
-  availability: "request-only", requestable: true, parentId: "mindone", edition: "Complete edition",
-  claims: [{ id: "CLM-004", status: "site-stated" }, { id: "CLM-037", status: "site-stated" }, { id: "CLM-042", status: "site-stated" }, { id: "CLM-043", status: "verified" }],
-  assetIds: [], capabilities: [
-    "The complete MIND ONE practice and coaching workflow",
     "Durable local profiles and saved practice history",
     "Résumé and job-description comparison",
     "Learning goals and progress tracking",
@@ -414,14 +398,17 @@ const mindOneCompleteRecord = {
     "App lock and diagnostics",
     "Provider and fair-use limits remain explicit"
   ],
-  platforms: [], deployment: "Pre-launch; deployment details require confirmation",
-  status: "Pre-launch / request only", route: "/products/mindone-pro", evidenceStatus: "code-backed",
-  evidenceNote: "The documented Complete scope includes durable local history and progress tools. It does not prove released commercial entitlement, billing, integration, provider terms, unmetered usage or public launch availability.",
+  platforms: [], deployment: "Pre-launch; deployment and provider details require confirmation",
+  status: "Pre-launch / request only", route: "/products/mindone", evidenceStatus: "code-backed",
+  evidenceNote: "The practice workflow and durable workspace scope are documented for evaluation. Free-tier positioning is owner-stated; released quotas, access controls, billing, integration, provider terms and launch availability remain unconfirmed.",
   industryIds: ["education", "recruitment"]
 };
-const mindOneCompleteIndex = products.findIndex((product) => product.id === mindOneCompleteRecord.id);
-if (mindOneCompleteIndex >= 0) products[mindOneCompleteIndex] = mindOneCompleteRecord;
-else products.push(mindOneCompleteRecord);
+const mindOneIndex = products.findIndex((product) => product.id === mindOneRecord.id);
+if (mindOneIndex >= 0) products[mindOneIndex] = mindOneRecord;
+else products.push(mindOneRecord);
+for (let index = products.length - 1; index >= 0; index -= 1) {
+  if (products[index].id === "mindone-pro") products.splice(index, 1);
+}
 
 const solutions = [
   {
@@ -433,10 +420,10 @@ const solutions = [
     workflow: [
       { title: "Map the education journey", description: "Identify the School, Unnati, University, Community or Campus Grid workflow that needs evaluation." },
       { title: "Review the product boundary", description: "Compare product-level deployment, readiness, identity and integration requirements rather than assuming one shared platform." },
-      { title: "Choose the next conversation", description: "Request an institution or placement evaluation, or review MIND ONE Basic and Complete for candidate practice." }
+      { title: "Choose the next conversation", description: "Request an institution or placement evaluation, or review MIND ONE for candidate practice." }
     ],
     outcomes: ["A product-level education portfolio map", "A qualified institution or placement evaluation", "A separate candidate-practice access request"],
-    productIds: ["vedik", "campus-grid", "mindone", "mindone-pro"],
+    productIds: ["vedik", "campus-grid", "mindone"],
     industryIds: ["education"]
   },
   {
@@ -752,31 +739,31 @@ const supplementalRoutes = [
   {
     origin: "portal",
     routePath: "/products/mindone-pro/",
-    template: "product-detail",
-    title: "MIND ONE Complete | Full interview-practice experience | Digi Tracks",
-    description: "Review MIND ONE Complete's implemented history, progress and role-development scope, then request pre-launch access while commercial terms and provider limits remain unconfirmed.",
-    contentKey: "mindone-pro",
-    ctaIds: ["request-mindone-access"],
+    template: "redirect",
+    title: "Redirecting | Digi Tracks",
+    description: "This URL redirects to the MIND ONE product page.",
+    contentKey: "mindone",
+    ctaIds: [],
+    redirectTo: "/products/mindone/",
+    indexable: false,
     breadcrumbs: [
       { label: "Home", path: "/" },
-      { label: "Products", path: "/products/" },
-      { label: "MIND ONE", path: "/products/mindone/" },
-      { label: "MIND ONE Complete", path: "/products/mindone-pro/" }
+      { label: "Products", path: "/products/" }
     ]
   },
   {
     origin: "portal",
     routePath: "/products/mindone/compare/",
-    template: "edition-comparison",
-    title: "Compare MIND ONE Basic and Complete | Digi Tracks",
-    description: "Compare MIND ONE Basic's free focused workflow with Complete's implemented history, progress and role-development scope, with pricing, quotas and release status kept explicit.",
-    contentKey: "mindone-editions",
-    ctaIds: ["compare-mindone-editions", "request-mindone-access"],
+    template: "redirect",
+    title: "Redirecting | Digi Tracks",
+    description: "This URL redirects to the MIND ONE product page.",
+    contentKey: "mindone",
+    ctaIds: [],
+    redirectTo: "/products/mindone/",
+    indexable: false,
     breadcrumbs: [
       { label: "Home", path: "/" },
-      { label: "Products", path: "/products/" },
-      { label: "MIND ONE", path: "/products/mindone/" },
-      { label: "Compare Basic and Complete", path: "/products/mindone/compare/" }
+      { label: "Products", path: "/products/" }
     ]
   },
   {
@@ -834,17 +821,9 @@ const supplementalRoutes = [
 ];
 const routeOverrides = {
   "portal:/products/mindone/": {
-    title: "MIND ONE Basic | Free interview practice | Digi Tracks",
-    description: "MIND ONE Basic is the free entry edition for résumé-grounded interview questions, spoken answers, coaching and debriefs. Request pre-launch access.",
-    ctaIds: ["request-mindone-access", "compare-mindone-editions"]
-  },
-  "portal:/products/mindone-pro/": {
-    title: "MIND ONE Complete | Interview practice suite | Digi Tracks",
-    description: "Review MIND ONE Complete's history, progress and role-development scope, then request pre-launch access while commercial terms remain unconfirmed.",
-    ctaIds: ["request-mindone-access", "compare-mindone-editions"]
-  },
-  "portal:/products/mindone/compare/": {
-    description: "Compare MIND ONE Basic's free interview workflow with Complete's history, progress and role-development scope. Pricing and release status stay explicit."
+    title: "MIND ONE | Free interview practice | Digi Tracks",
+    description: "MIND ONE is interview practice with résumé/JD-grounded questions and answer-specific coaching. Request pre-launch access.",
+    ctaIds: ["request-mindone-access"]
   },
   "portal:/procurement-software/": {
     template: "procurement-ecosystem",
@@ -882,7 +861,7 @@ for (const supplemental of supplementalRoutes) {
   canonicalByKey.set(key, {
     raw: {
       path: supplemental.routePath,
-      routeClass: "public-seo",
+      routeClass: supplemental.redirectTo ? "retired" : "public-seo",
       template: supplemental.template,
       sitemapMember: false,
       evidenceStatus: "addendum-authored"
@@ -901,7 +880,9 @@ for (const { raw, origin, routePath, key, supplemental } of canonicalByKey.value
   const title = override?.title ?? supplemental?.title ?? routeTitle(origin, raw, routePath, product);
   const description = override?.description ?? supplemental?.description ?? routeDescription(origin, raw, title, product);
   const policy = supplemental
-    ? { indexable: true, contentStatus: "approved" }
+    ? supplemental.redirectTo
+      ? { indexable: false, contentStatus: "retired" }
+      : { indexable: true, contentStatus: "approved" }
     : policyFor(origin, raw, routePath);
   const { indexable, contentStatus } = policy;
   const template = override?.template ?? raw.template;
@@ -918,6 +899,7 @@ for (const { raw, origin, routePath, key, supplemental } of canonicalByKey.value
     baselineSitemap: Boolean(raw.sitemapMember), hashRoute, contentStatus,
     socialImage: indexable && !hashRoute ? socialCardPath(originHost[origin], routePath) : undefined,
     sourceStatus: raw.evidenceStatus,
+    ...(supplemental?.redirectTo ? { redirectTo: absoluteUrl(origin, supplemental.redirectTo) } : {}),
     ...(origin === "learnpmo" && routePath === "/" ? { redirectTo: absoluteUrl(origin, "/dashboard/") } : {})
   });
 }

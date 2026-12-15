@@ -23,7 +23,7 @@ The estate uses shared navigation contracts and components, but each origin has 
 
 | Origin | Role | Preserved sitemap mappings | Currently indexable | Additional surface |
 |---|---|---:|---:|---|
-| `https://digitracks.net` | Product-led front door, flagship, procurement, solutions, industries, services and contact | 58 | 59 | MIND ONE Complete, edition comparison and Services added beyond the baseline |
+| `https://digitracks.net` | Product-led front door, flagship, procurement, solutions, industries, services and contact | 58 | 60 | Single MIND ONE product and Services added beyond the baseline |
 | `https://learn.digitracks.net` | Learning hub and product-learning entry points | 6 | 6 | Learning application routes when authorised |
 | `https://sourcecraft.digitracks.net` | Procurement/supply-chain term study and reference tools | 139 | 5 | Favourites, offline/PWA endpoints and public library JSON |
 | `https://procuresherpa.digitracks.net` | Local-first procurement tool and deterministic content routes | 1 | 1 | Governed hash-routed detail routes and local workspace controls |
@@ -33,7 +33,7 @@ The estate uses shared navigation contracts and components, but each origin has 
 
 `stats.digitracks.net` is non-indexable, was unavailable during research and is not a public replacement target.
 
-The current generated summary records 37 catalogue entries, 27 source products, 13 source flagships, 10 request-only routes, two pre-launch routes, 20 nested products, 2,318 route records, 384 baseline sitemap mappings, 90 indexable pages and 1,247 governed content records. These categories overlap. Governed content records are not emitted pages and are distinct from the 880 governed asset records.
+The current generated summary records 36 catalogue entries, 27 source products, 13 source flagships, 9 request-only routes, one pre-launch route, 19 nested products, 2,316 route records, 384 baseline sitemap mappings, 88 indexable pages and 1,247 governed content records. These categories overlap. Governed content records are not emitted pages and are distinct from the 880 governed asset records.
 
 The network preserves all **384 baseline sitemap mappings** as reachable URLs, but only **86 routes are currently indexable**. A preserved mapping is not an indexing commitment: a route must be `public-seo` and have `contentStatus: "approved"`. Rights-blocked and in-review content remains reachable with `noindex, follow`; it omits canonical, `og:url` and social images but retains basic social title, description, site-name and card-type metadata. Additional routes are classified before indexing; they are not automatically added to sitemaps.
 
@@ -68,7 +68,7 @@ The Network switcher lists Portal, Learn, SourceCraft, ProcureSherpa, LearnPMO a
 ### Portal primary navigation
 
 - **Products** opens a grouped mega menu:
-  - Flagship & core: MIND ONE Basic, MIND ONE Complete, Vedik, Nipuna and the edition comparison.
+  - Flagship & core: MIND ONE, Vedik, Nipuna and the product catalogue.
   - Procurement: ecosystem, Vertex, Vantor, Procure5, Procure Sherpa and ProcureSherpa Learning.
   - Developer/security products remain distinct: Orion, Orion Hunter, Recon and OpsPilot.
   - Browse all products.
@@ -94,15 +94,15 @@ Mobile navigation mirrors the same hierarchy with grouped labels rather than fla
 
 ## 5. Portal IA
 
-The portal preserves all 58 baseline mappings and has 59 indexable portal routes. The overall catalogue contains 37 entries, including 10 request-only routes and two pre-launch routes. MIND ONE Basic and MIND ONE Complete are request-only, so the 37 entries are not 37 generally available products. `available` remains a registry label, not independent production-readiness evidence.
+The portal preserves all 58 baseline mappings and has 60 indexable portal routes. The overall catalogue contains 36 entries, including 9 request-only routes and one pre-launch route. MIND ONE is request-only, so the 36 entries are not 36 generally available products. `available` remains a registry label, not independent production-readiness evidence.
 
 ### Route groups
 
 | Group | Purpose | Content model |
 |---|---|---|
-| Home | Lead with product-led positioning, one unified MIND ONE family block and the flagship portfolio hierarchy | Editorial sections, registry-derived three-tier product orbit and product index |
-| Flagship products | Explain the MIND ONE family, Basic/Complete practice scope, access boundary and evidence status | Dedicated flagship composition plus approved evidence |
-| Edition guidance | Differentiate MIND ONE Basic and MIND ONE Complete without inventing entitlements | Product registry, comparison contract and explicit unknowns |
+| Home | Lead with product-led positioning, one MIND ONE product block and the flagship portfolio hierarchy | Editorial sections, registry-derived three-tier product orbit and product index |
+| Flagship products | Explain the MIND ONE practice scope, access boundary and evidence status | Dedicated flagship composition plus approved evidence |
+| Product guidance | Explain MIND ONE scope without inventing entitlements | Product registry and explicit unknowns |
 | Procurement ecosystem | Explain Vertex, Vantor, Procure5, Procure Sherpa and ProcureSherpa Learning relationships | Procurement role registry and verified product boundaries |
 | Nested products/modules | Explain a product-specific capability or module | Parent/child product relationship |
 | Solutions | Connect verified products to industry challenges and workflows | Solution registry, workflow stages and related-product links |
@@ -130,13 +130,13 @@ The exact baseline paths and approved addendum routes are generated from the aud
 9. Related products or solution.
 10. Request CTA and clear demo-access boundary.
 
-A product page must not repeat the same screenshot in the hero and immediately below. If no approved capture exists, use registry-driven structure or a clearly non-fabricated technical diagram. The MIND ONE family, Basic/Complete routes, edition comparison and Procurement ecosystem use dedicated compositions while preserving the same breadcrumb, metadata, CTA and evidence contracts.
+A product page must not repeat the same screenshot in the hero and immediately below. If no approved capture exists, use registry-driven structure or a clearly non-fabricated technical diagram. MIND ONE and the Procurement ecosystem use dedicated compositions while preserving the same breadcrumb, metadata, CTA and evidence contracts.
 
 ### Portfolio boundaries
 
-- **MIND ONE Basic** (`mindone`, `/products/mindone/`) and **MIND ONE Complete** (`mindone-pro`, `/products/mindone-pro/`) are public display names; the internal identifiers and URLs do not change. Both are request-only and pre-launch.
-- Complete's reviewed implementation scope does not establish released commercial entitlement, quotas, provider terms, billing, integrations, deployment or launch timing.
-- **UNIFY** was rejected as the Complete-edition name because **Unify** is a separate nine-app ERP: Nexora, Arventa, Monexa, Planora, Logistra, Procura, Orbitra, Workzen and Connexa.
+- **MIND ONE** (`mindone`, `/products/mindone/`) is the single public product. It is request-only and pre-launch. The former `mindone-pro` and comparison URLs are retired and permanently redirect to the product page.
+- The reviewed durable-workspace scope does not establish released commercial entitlement, quotas, provider terms, billing, integrations, deployment or launch timing.
+- **Unify** is the separate nine-app ERP: Nexora, Arventa, Monexa, Planora, Logistra, Procura, Orbitra, Workzen and Connexa. UNIFY is not an edition name.
 - **Vedik** contains Vedik School, Unnati College, Vedik University, Vedik Social Community and Campus Grid. Campus Grid does not replace Vertex. No shared identity, SSO, deployment, schema or integration is implied.
 - **Orion, Orion Hunter, Recon and OpsPilot** are four distinct prime developer/security products. Orion Hunter is not an Orion edition, and no shared runtime or integration is implied.
 

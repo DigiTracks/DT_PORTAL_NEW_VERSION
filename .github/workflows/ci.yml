@@ -1,9 +1,8 @@
 name: CI
 
-# Fast gates on every push and PR. The browser suites (e2e, lead-form, analytics,
-# a11y, route crawl) stay in the local 13-gate verify pipeline for now: they need
-# Playwright browsers and a preview server per app; promote them here when a
-# hosted runner budget is approved.
+# Fast gates on every push and PR. The full browser suites (estate e2e, lead-form,
+# analytics, a11y, route crawl) stay in the local 13-gate verify pipeline: they need
+# a preview server per app. A portal browser smoke job runs here on every push.
 
 on:
   push:
@@ -19,9 +18,6 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-        with:
-          # verify:preservation compares against the baseline commit.
-          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
@@ -32,9 +28,6 @@ jobs:
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
-
-      - name: Preservation
-        run: pnpm verify:preservation
 
       - name: Typecheck
         run: pnpm typecheck
@@ -53,3 +46,25 @@ jobs:
 
       - name: Estate verification
         run: pnpm verify:estate
+
+  browser-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+
+      - name: Enable corepack (pnpm)
+        run: corepack enable
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build portal
+        run: pnpm --filter @digitracks/portal build
+
+      - name: Portal browser smoke
+        run: pnpm exec playwright test --config playwright.ci.config.ts

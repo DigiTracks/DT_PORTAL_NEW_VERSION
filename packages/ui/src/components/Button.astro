@@ -5,15 +5,30 @@ interface Props {
   size?: "normal" | "small";
   ctaId?: string;
   external?: boolean;
+  arrow?: boolean;
+  class?: string;
 }
 
-const { href, variant = "primary", size = "normal", ctaId, external = false } = Astro.props;
+const {
+  href,
+  variant = "primary",
+  size = "normal",
+  ctaId,
+  external = false,
+  arrow = true,
+  class: className
+} = Astro.props;
 const externalProps = external ? { target: "_blank", rel: "noreferrer" } : {};
+const classes = ["button", `button--${variant}`, `button--${size}`, className]
+  .filter(Boolean)
+  .join(" ");
 ---
 
-<a class={`button button--${variant} button--${size}`} href={href} data-cta={ctaId} {...externalProps}>
-  <slot />
-  <svg class="button__arrow" viewBox="0 0 16 16" aria-hidden="true">
-    <path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
-  </svg>
+<a class={classes} href={href} data-cta={ctaId} {...externalProps}>
+  <span class="button__label"><slot /></span>
+  {arrow && (
+    <svg class="button__arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+      <path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  )}
 </a>

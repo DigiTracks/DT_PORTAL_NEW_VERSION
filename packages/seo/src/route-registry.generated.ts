@@ -1,4 +1,4 @@
-// Generated from the approved audit baseline on 2026-11-30.
+// Generated from the approved audit baseline on 2026-12-15.
 export const routeRegistry = [
   {
     "id": "hcmfusion:/",
@@ -42868,40 +42868,15 @@ export const routeRegistry = [
     "sourceStatus": "generated-trailing-slash-policy"
   },
   {
-    "id": "portal:redirect:/products/mindone-pro",
-    "origin": "portal",
-    "path": "/products/mindone-pro",
-    "routeClass": "retired",
-    "indexable": false,
-    "title": "Redirecting",
-    "description": "This URL redirects to its canonical Digi Tracks route.",
-    "template": "redirect",
-    "breadcrumbs": [
-      {
-        "label": "Home",
-        "path": "/"
-      }
-    ],
-    "schema": [],
-    "ctaIds": [],
-    "analyticsId": "redirect:portal:14defd64ed1c",
-    "canonicalOrigin": "https://digitracks.net",
-    "redirectTo": "https://digitracks.net/products/mindone-pro/",
-    "baselineSitemap": false,
-    "hashRoute": false,
-    "contentStatus": "retired",
-    "sourceStatus": "generated-trailing-slash-policy"
-  },
-  {
-    "id": "portal:mindone-pro",
+    "id": "portal:/products/mindone-pro/",
     "origin": "portal",
     "path": "/products/mindone-pro/",
-    "routeClass": "public-seo",
-    "indexable": true,
-    "title": "MIND ONE Complete | Interview practice suite | Digi Tracks",
-    "description": "Review MIND ONE Complete's history, progress and role-development scope, then request pre-launch access while commercial terms remain unconfirmed.",
-    "template": "product-detail",
-    "contentKey": "mindone-pro",
+    "routeClass": "retired",
+    "indexable": false,
+    "title": "Redirecting | Digi Tracks",
+    "description": "This URL redirects to the MIND ONE product page.",
+    "template": "redirect",
+    "contentKey": "mindone",
     "breadcrumbs": [
       {
         "label": "Home",
@@ -42910,31 +42885,17 @@ export const routeRegistry = [
       {
         "label": "Products",
         "path": "/products/"
-      },
-      {
-        "label": "MIND ONE",
-        "path": "/products/mindone/"
-      },
-      {
-        "label": "MIND ONE Complete",
-        "path": "/products/mindone-pro/"
       }
     ],
-    "schema": [
-      "BreadcrumbList",
-      "SoftwareApplication"
-    ],
-    "ctaIds": [
-      "request-mindone-access",
-      "compare-mindone-editions"
-    ],
+    "schema": [],
+    "ctaIds": [],
     "analyticsId": "route:portal:f43de6c813ab",
     "canonicalOrigin": "https://digitracks.net",
     "baselineSitemap": false,
     "hashRoute": false,
-    "contentStatus": "approved",
-    "socialImage": "/social/products-mindone-pro-96bddb5af6e1cb23.png",
-    "sourceStatus": "addendum-authored"
+    "contentStatus": "retired",
+    "sourceStatus": "addendum-authored",
+    "redirectTo": "https://digitracks.net/products/mindone/"
   },
   {
     "id": "portal:mindone",
@@ -42942,8 +42903,8 @@ export const routeRegistry = [
     "path": "/products/mindone/",
     "routeClass": "public-seo",
     "indexable": true,
-    "title": "MIND ONE Basic | Free interview practice | Digi Tracks",
-    "description": "MIND ONE Basic is the free entry edition for résumé-grounded interview questions, spoken answers, coaching and debriefs. Request pre-launch access.",
+    "title": "MIND ONE | Free interview practice | Digi Tracks",
+    "description": "MIND ONE is interview practice with résumé/JD-grounded questions and answer-specific coaching. Request pre-launch access.",
     "template": "product-detail",
     "contentKey": "mindone",
     "breadcrumbs": [
@@ -42956,7 +42917,7 @@ export const routeRegistry = [
         "path": "/products/"
       },
       {
-        "label": "MIND ONE Basic",
+        "label": "MIND ONE",
         "path": "/products/mindone/"
       }
     ],
@@ -42965,8 +42926,7 @@ export const routeRegistry = [
       "SoftwareApplication"
     ],
     "ctaIds": [
-      "request-mindone-access",
-      "compare-mindone-editions"
+      "request-mindone-access"
     ],
     "analyticsId": "route:portal:cd6c20fe80df",
     "canonicalOrigin": "https://digitracks.net",
@@ -42977,40 +42937,15 @@ export const routeRegistry = [
     "sourceStatus": "fresh_measured"
   },
   {
-    "id": "portal:redirect:/products/mindone/compare",
-    "origin": "portal",
-    "path": "/products/mindone/compare",
-    "routeClass": "retired",
-    "indexable": false,
-    "title": "Redirecting",
-    "description": "This URL redirects to its canonical Digi Tracks route.",
-    "template": "redirect",
-    "breadcrumbs": [
-      {
-        "label": "Home",
-        "path": "/"
-      }
-    ],
-    "schema": [],
-    "ctaIds": [],
-    "analyticsId": "redirect:portal:668f7bcdf0ff",
-    "canonicalOrigin": "https://digitracks.net",
-    "redirectTo": "https://digitracks.net/products/mindone/compare/",
-    "baselineSitemap": false,
-    "hashRoute": false,
-    "contentStatus": "retired",
-    "sourceStatus": "generated-trailing-slash-policy"
-  },
-  {
     "id": "portal:/products/mindone/compare/",
     "origin": "portal",
     "path": "/products/mindone/compare/",
-    "routeClass": "public-seo",
-    "indexable": true,
-    "title": "Compare MIND ONE Basic and Complete | Digi Tracks",
-    "description": "Compare MIND ONE Basic's free interview workflow with Complete's history, progress and role-development scope. Pricing and release status stay explicit.",
-    "template": "edition-comparison",
-    "contentKey": "mindone-editions",
+    "routeClass": "retired",
+    "indexable": false,
+    "title": "Redirecting | Digi Tracks",
+    "description": "This URL redirects to the MIND ONE product page.",
+    "template": "redirect",
+    "contentKey": "mindone",
     "breadcrumbs": [
       {
         "label": "Home",
@@ -43019,30 +42954,17 @@ export const routeRegistry = [
       {
         "label": "Products",
         "path": "/products/"
-      },
-      {
-        "label": "MIND ONE",
-        "path": "/products/mindone/"
-      },
-      {
-        "label": "Compare Basic and Complete",
-        "path": "/products/mindone/compare/"
       }
     ],
-    "schema": [
-      "BreadcrumbList"
-    ],
-    "ctaIds": [
-      "compare-mindone-editions",
-      "request-mindone-access"
-    ],
+    "schema": [],
+    "ctaIds": [],
     "analyticsId": "route:portal:8e7799e58725",
     "canonicalOrigin": "https://digitracks.net",
     "baselineSitemap": false,
     "hashRoute": false,
-    "contentStatus": "approved",
-    "socialImage": "/social/products-mindone-compare-095879c44f97740f.png",
-    "sourceStatus": "addendum-authored"
+    "contentStatus": "retired",
+    "sourceStatus": "addendum-authored",
+    "redirectTo": "https://digitracks.net/products/mindone/"
   },
   {
     "id": "portal:redirect:/products/nipuna",

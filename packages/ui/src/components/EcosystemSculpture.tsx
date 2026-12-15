@@ -57,7 +57,7 @@ const CARD_HEIGHT = 1.6;
 const ORBIT_RADIUS = 3.65;
 const TIER_HEIGHT = 1.82;
 const BASE_ROTATION = { x: 0.075, y: -0.18, z: -0.025 } as const;
-const FALLBACK_PRODUCT_IDS = ["mindone-pro", "vedik", "vertex", "orion", "vantor", "nipuna", "campus-grid"];
+const FALLBACK_PRODUCT_IDS = ["mindone", "vedik", "vertex", "orion", "vantor", "nipuna", "campus-grid"];
 
 interface EcosystemSculptureProps {
   products: readonly SculptureProduct[];

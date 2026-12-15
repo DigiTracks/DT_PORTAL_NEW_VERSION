@@ -94,7 +94,7 @@ const estateLinks = [
   { label: "HCM Fusion", href: "https://hcmfusion.digitracks.net/" }
 ];
 const flagshipLinks = [
-  { label: "MIND ONE", href: "https://digitracks.net/products/mindone/", note: "Interview practice - Basic and Complete editions" },
+  { label: "MIND ONE", href: "https://digitracks.net/products/mindone/", note: "Interview practice" },
   { label: "Vedik", href: "https://digitracks.net/products/vedik/", note: "Education ecosystem" },
   { label: "Campus Grid", href: "https://digitracks.net/products/campus-grid/", note: "Placement within the Vedik portfolio" },
   { label: "Nipuna", href: "https://digitracks.net/products/nipuna/", note: "Local-first recruiting" }
@@ -285,7 +285,6 @@ const previewOrigins = origins.map((item, index) => ({ production: item.origin, 
                 <div class="nav-menu__group">
                   <p class="t-label">Flagship & core</p>
                   {flagshipLinks.map((item) => <a href={item.href}><strong>{item.label}</strong><small>{item.note}</small></a>)}
-                  <a href="https://digitracks.net/products/mindone/compare/">Compare MIND ONE editions</a>
                 </div>
                 <div class="nav-menu__group">
                   <p class="t-label">Procurement</p>
@@ -340,7 +339,6 @@ const previewOrigins = origins.map((item, index) => ({ production: item.origin, 
               <>
                 <p class="t-label">Flagship & core</p>
                 {flagshipLinks.map((item) => <a href={item.href}><strong>{item.label}</strong><small>{item.note}</small></a>)}
-                <a href="https://digitracks.net/products/mindone/compare/">Compare MIND ONE editions</a>
                 <p class="t-label">Procurement</p>
                 {procurementLinks.map((item) => <a href={item.href}>{item.label}</a>)}
                 <p class="t-label">Developer & security</p>

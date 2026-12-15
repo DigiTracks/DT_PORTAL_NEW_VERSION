@@ -44,7 +44,7 @@ const groups: readonly AtlasGroup[] = [
     note: "Campus life, academics and placement",
     productIds: [
       "vedik", "vedik-school-erp", "unnati", "vedik-university", "vedik-social",
-      "campus-grid", "mindone", "mindone-pro"
+      "campus-grid", "mindone"
     ]
   },
   {

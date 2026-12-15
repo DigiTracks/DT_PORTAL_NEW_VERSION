@@ -3,7 +3,6 @@ import type { ProductRecord } from "@digitracks/catalog";
 import { hubRegistry, isDemoProduct, productRegistry, salesAvailability, salesStatus, solutionRegistry, toPublicProducts } from "@digitracks/catalog";
 import { breadcrumbSchema, routeUrl, type RouteRecord } from "@digitracks/seo";
 import Button from "./Button.astro";
-import EditionComparison from "./EditionComparison.astro";
 import FlagshipProduct from "./FlagshipProduct.astro";
 import HomeExperience from "./HomeExperience.astro";
 import IndustryPath from "./IndustryPath.astro";
@@ -134,14 +133,11 @@ const demoEligibleProductIds = products.filter(isDemoProduct).map((item) => item
 const leadProductOptions = publicProducts
   .filter((item) => item.availability !== "internal" && item.availability !== "retired")
   .map(({ id, name }) => ({ id, name, demoEligible: demoEligibleProductIds.includes(id) }));
-const mindoneComplete = products.find((item) => item.id === "mindone-pro");
 const productSupportsDemo = product ? isDemoProduct(product) : false;
-const isFlagship = product?.id === "mindone" || product?.id === "mindone-pro";
+const isFlagship = product?.id === "mindone";
 const contactHref = product
   ? `/contact/?intent=${productSupportsDemo ? "demo" : "product-enquiry"}&product=${encodeURIComponent(product.id)}`
-  : route.template === "edition-comparison"
-    ? "/contact/?intent=product-enquiry&product=mindone"
-    : route.template === "services" || route.template === "procurement-ecosystem"
+  : route.template === "services" || route.template === "procurement-ecosystem"
       ? "/contact/?intent=consultation"
       : "/contact/?intent=consultation";
 const requestLabel = product && !productSupportsDemo
@@ -207,17 +203,10 @@ const productCtaCopy = product
   : "";
 const productContextNotes: Record<string, { title: string; body: string[] }> = {
   mindone: {
-    title: "Where the Basic edition stops.",
+    title: "Where MIND ONE stops.",
     body: [
-      "Basic is the entry edition, and its boundary is deliberate. Practice runs in memory: a candidate works through résumé-grounded questions, speaks or types an answer, reads the answer-specific coaching and leaves with a debrief and a drill sheet. There is no durable profile, saved history or progress tracking in this edition.",
-      "Access is request-only while released quotas and entitlement rules are confirmed, so the page describes the documented workflow rather than a general-availability promise. The useful evaluation is whether the coaching changes the next answer: test one competency question, review the rewrite, then run the drill again."
-    ]
-  },
-  "mindone-pro": {
-    title: "What Complete adds, and what it does not.",
-    body: [
-      "Complete adds the durable layer: local profiles, saved sessions, résumé and job-description comparison, learning goals, progress tracking, role-development maps, opportunity research, app lock and diagnostics. The edition is still request-only and still pre-launch.",
-      "Durable local history does not establish billing, released entitlement, unmetered hosted AI or a launch date. Evaluate it by returning to a saved session a week later: the history, goals and comparison should make the next practice block more specific, not merely longer."
+      "Practice runs from the candidate’s own evidence: résumé-grounded questions, spoken or typed answers, answer-specific coaching, a structured debrief and a drill sheet. The durable workspace keeps local profiles and saved sessions, compares résumé against job description, tracks learning goals and progress, and maps the next role.",
+      "Access is request-only while released quotas and entitlement rules are confirmed, so the page describes the documented workflow rather than a general-availability promise. Evaluate the product by returning to a saved session a week later: the history, goals and comparison should make the next practice block more specific, not merely longer."
     ]
   },
   orbitra: {
@@ -263,9 +252,8 @@ const solutions = solutionRegistry;
 const hubs = hubRegistry;
 const isHome = route.template === "home";
 const isContact = route.path === "/contact/";
-const isFlagshipPage = isFlagship && Boolean(mindoneComplete);
+const isFlagshipPage = isFlagship;
 const isVedikEcosystem = product?.id === "vedik";
-const isEditionComparison = route.template === "edition-comparison";
 const isProcurementEcosystem = route.template === "procurement-ecosystem";
 const isServices = route.template === "services";
 const isProductIndex = route.template === "product-index";
@@ -277,7 +265,7 @@ const hub = hubs.find((item) => `/${item.id}/` === route.path);
 const solution = solutions.find((item) => `/solutions/${item.id}/` === route.path);
 const pageStyleKey = isHome
   ? "home"
-  : isFlagshipPage || isEditionComparison
+  : isFlagshipPage
     ? "flagship"
     : isProcurementEcosystem
       ? "procurement"
@@ -334,12 +322,10 @@ const pageStyles = [
 
   {isHome ? (
     <HomeExperience contactHref={contactHref} />
-  ) : isFlagshipPage && product && mindoneComplete ? (
+  ) : isFlagshipPage && product ? (
     <FlagshipProduct product={product} />
   ) : isVedikEcosystem && product ? (
     <VedikEcosystem product={product} />
-  ) : isEditionComparison ? (
-    <EditionComparison route={route} />
   ) : isProcurementEcosystem ? (
     <ProcurementEcosystem route={route} />
   ) : isServices ? (
@@ -416,7 +402,7 @@ const pageStyles = [
       </section>
     </>
   ) : isProductIndex ? (
-    <ProductCatalogue products={publicProducts} demoEligibleProductIds={demoEligibleProductIds} contactHref={contactHref} client:visible />
+    <ProductCatalogue products={publicProducts} demoEligibleProductIds={demoEligibleProductIds} contactHref={contactHref} client:idle />
   ) : isSolutionIndex ? (
     <SolutionsIndex route={route} solutions={solutions} products={publicProducts} variant={route.template === "industry-index" ? "industries" : "solutions"} />
   ) : isHub && hub ? (

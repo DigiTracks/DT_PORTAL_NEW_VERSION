@@ -45,15 +45,15 @@
     {
       "id": "CLM-002",
       "subject": "Replacement catalogue",
-      "claim": "The replacement catalogue contains 37 entries: 17 top-level products and 20 products nested within families.",
+      "claim": "The replacement catalogue contains 36 entries: 17 top-level products and 19 products nested within families.",
       "status": "verified",
       "verifiedAt": "2026-11-26T10:32:26Z",
       "owner": "Digi Tracks owner (individual UNKNOWN)",
       "evidence": [
-        {"type": "local-source", "source": "packages/catalog/src/catalog.generated.ts", "detail": "37 product records: 17 without parentId and 20 with parentId."},
-        {"type": "local-source", "source": "inventories/generated-registry-summary.json", "detail": "Catalogue summary records 37 entries and 20 nested products."}
+        {"type": "local-source", "source": "packages/catalog/src/catalog.generated.ts", "detail": "36 product records: 17 without parentId and 19 with parentId."},
+        {"type": "local-source", "source": "inventories/generated-registry-summary.json", "detail": "Catalogue summary records 36 entries and 19 nested products."}
       ],
-      "safePublicationWording": "The replacement catalogue contains 37 entries: 17 top-level products and 20 products nested within families.",
+      "safePublicationWording": "The replacement catalogue contains 36 entries: 17 top-level products and 19 products nested within families.",
       "doNotSay": "Do not imply that all 37 are generally available, production-ready or open source, or that overlapping catalogue categories are mutually exclusive product lines."
     },
     {

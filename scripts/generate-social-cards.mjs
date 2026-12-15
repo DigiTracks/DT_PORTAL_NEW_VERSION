@@ -115,7 +115,8 @@ if (registryErrors.length) throw new Error(`Invalid route registry:\n${registryE
 const routes = routeRegistry.filter((route) => route.indexable && !route.redirectTo && !route.hashRoute);
 
 // Pages built outside the route registry still need a card, because the layout
-// derives their og:image from the same path.
+// derives their og:image from the same path. Only add if not already in registry.
+const registryPaths = new Set(routes.map((r) => `${r.origin}:${r.path}`));
 const staticRoutes = [
   {
     id: "portal:static:/resources/",
@@ -171,7 +172,7 @@ const staticRoutes = [
     hashRoute: false,
     contentStatus: "approved"
   }
-];
+].filter((sr) => !registryPaths.has(`${sr.origin}:${sr.path}`));
 routes.push(...staticRoutes);
 if (routes.length === 0) throw new Error("The route registry contains no indexable public pages.");
 

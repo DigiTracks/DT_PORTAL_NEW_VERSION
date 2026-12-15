@@ -233,6 +233,7 @@ body.page-hcmfusion {
   border-right: 1px solid var(--p-border-strong);
   border-bottom: 1px solid var(--p-border-strong);
   text-decoration: none;
+  transition: background-color 200ms ease;
 }
 
 .hcm-evidence-grid > a:last-child {
@@ -242,6 +243,22 @@ body.page-hcmfusion {
 .hcm-evidence-grid > a:nth-child(1) { background: #fff1c9; }
 .hcm-evidence-grid > a:nth-child(2) { background: #f5dce2; }
 .hcm-evidence-grid > a:nth-child(3) { background: #fff7f2; }
+
+/* Pointer-gated warm wash lifts the evidence cards without moving layout. */
+@media (hover: hover) and (pointer: fine) {
+  .hcm-evidence-grid > a:nth-child(1):hover { background: #ffe9a8; }
+  .hcm-evidence-grid > a:nth-child(2):hover { background: #efc7d0; }
+  .hcm-evidence-grid > a:nth-child(3):hover { background: #fdeee6; }
+
+  .hcm-evidence-grid > a:hover small {
+    color: var(--signal-deep);
+  }
+}
+
+.hcm-evidence-grid > a:focus-visible {
+  outline: 3px solid var(--signal-deep);
+  outline-offset: -3px;
+}
 
 .hcm-evidence-grid > a > span {
   color: var(--signal-deep);

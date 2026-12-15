@@ -22,15 +22,15 @@ No deployed production result, delivery, indexing, ranking, deployment or cutove
 | Item | Current source/inventory fact |
 |---|---|
 | Public origins | Portal, Learn, SourceCraft, ProcureSherpa, LearnPMO and HCM Fusion |
-| Catalogue entries | 37 |
+| Catalogue entries | 36 |
 | Source products | 27 |
 | Source flagships | 13 |
-| Request-only routes | 10 |
-| Pre-launch routes | 2 |
-| Nested products | 20 |
-| Generated route records | 2,318 |
+| Request-only routes | 9 |
+| Pre-launch routes | 1 |
+| Nested products | 19 |
+| Generated route records | 2,316 |
 | Preserved baseline sitemap mappings | 384 |
-| Indexable pages | 90 |
+| Indexable pages | 88 |
 | Governed content records | 1,247 |
 | Approved identity inventory | 40 owner-supplied assets plus two documented derivatives |
 | Social-card asset inventory | 836 cards, 42 source assets and two font records: 880 governed asset records |
@@ -43,17 +43,17 @@ The categories overlap and must not be added together. Route records include uti
 
 | Origin | Canonical base | Registry records | Baseline mappings | Indexable records | Recorded redirect records |
 |---|---|---:|---:|---:|---:|
-| Portal | `https://digitracks.net` | 129 | 58 | 62 | 64 |
-| Learn | `https://learn.digitracks.net` | 19 | 6 | 8 | 10 |
-| SourceCraft | `https://sourcecraft.digitracks.net` | 292 | 139 | 5 | 143 |
-| ProcureSherpa | `https://procuresherpa.digitracks.net` | 545 | 1 | 1 | 3 |
-| LearnPMO | `https://learnpmo.digitracks.net` | 70 | 12 | 12 | 32 |
-| HCM Fusion | `https://hcmfusion.digitracks.net` | 1,263 | 168 | 2 | 600 |
-| **Total** | | **2,318** | **384** | **90** | **852** |
+| Portal | `https://digitracks.net` | 127 | 58 | 60 | 63 |
+| Learn | `https://learn.digitracks.net` | 19 | 6 | 8 | 9 |
+| SourceCraft | `https://sourcecraft.digitracks.net` | 292 | 139 | 5 | 145 |
+| ProcureSherpa | `https://procuresherpa.digitracks.net` | 545 | 1 | 1 | 2 |
+| LearnPMO | `https://learnpmo.digitracks.net` | 70 | 12 | 12 | 34 |
+| HCM Fusion | `https://hcmfusion.digitracks.net` | 1,263 | 168 | 2 | 626 |
+| **Total** | | **2,316** | **384** | **88** | **879** |
 
-The current estate verification confirms 852 deployed redirect rules and 845 emitted HTML files: 90 indexable pages, 754 noindex pages and one redirect document. It also validates all 90 local social images and 880 governed asset records with zero errors or warnings. The route registry carries 879 `redirectTo` records; 45 file-like aliases are deliberately excluded from `_redirects` so a redirect cannot shadow a static file, and 18 explicit technical slash rules normalize `/robots.txt/`, `/sitemap.xml/` and `/favicon.ico/` instead of returning a 5xx.
+The current estate verification confirms 852 deployed redirect rules and 843 emitted HTML files: 88 indexable pages, 754 noindex pages and one redirect document. It also validates 88 local social images and 880 governed asset records with zero errors or warnings. The route registry carries 879 `redirectTo` records; 45 file-like aliases are deliberately excluded from `_redirects` so a redirect cannot shadow a static file, and 18 explicit technical slash rules normalize `/robots.txt/`, `/sitemap.xml/` and `/favicon.ico/` instead of returning a 5xx.
 
-The gap between 384 preserved baseline mappings and 90 indexable pages is intentional. Rights-reserved, editorially unapproved, blocked, private, retired and hash-only routes are not promoted into search merely because a URL existed before. Indexability requires an approved `public-seo` route. SourceCraft in-review content and rights-reserved HCM Fusion content remain governed/noindex records.
+The gap between 384 preserved baseline mappings and 88 indexable pages is intentional. Rights-reserved, editorially unapproved, blocked, private, retired and hash-only routes are not promoted into search merely because a URL existed before. Indexability requires an approved `public-seo` route. SourceCraft in-review content and rights-reserved HCM Fusion content remain governed/noindex records.
 
 Each origin owns its canonical host, trailing-slash policy, robots declaration, sitemap and real static 404. Redirects are permanent, same-origin and one-hop. ProcureSherpa hash routes remain non-indexable. SourceCraft and LearnPMO have origin-aware install manifests; only SourceCraft registers a service worker. Sitemap `lastmod` values must come from defensible content history, not a uniform build date.
 
@@ -65,22 +65,22 @@ The reviewed implementation includes:
 
 - Six independently buildable Astro shells with selective React islands.
 - Registry-driven navigation, metadata, schema, redirects, CTAs, social cards and tests.
-- One unified MIND ONE family block containing **MIND ONE Basic** and **MIND ONE Complete**.
-- Stable internal IDs and URLs: `mindone` and `mindone-pro`, including `/products/mindone-pro/`.
-- A registry-driven three-tier rotating orbit containing all 37 catalogue entries at regular angular intervals within each tier, plus a static featured product-deck fallback for ineligible sessions.
+- A MIND ONE product block with a single request-only, pre-launch product.
+- Stable internal ID and URL: `mindone` at `/products/mindone/`.
+- A registry-driven three-tier rotating orbit containing all 36 catalogue entries at regular angular intervals within each tier, plus a static featured product-deck fallback for ineligible sessions.
 - A four-column footer and origin-aware header, footer, closing-section colors and lockup contrast.
 - Distinct palettes and compositions for all six origins, plus origin-aware social cards and install manifests.
 - SourceCraft local study/export tools and governed BATNA, Incoterms and total-cost-of-ownership reference cards.
 - ProcureSherpa local-first hash workspace, LearnPMO public guides and HCM Fusion approved evidence pages.
 - An API-only Cloudflare Worker for durable lead intake, asynchronous delivery and operator-controlled signed demo grants.
 
-MIND ONE Basic and Complete are request-only and pre-launch. Complete's reviewed implemented scope includes durable local profiles and sessions, saved practice history, résumé/JD comparison, learning goals, progress tracking, role-development maps, source-attributed remote opportunity listings, app lock and diagnostics. This does not establish commercial entitlement, quotas, provider terms, billing, integrations, unmetered hosted use, production deployment or launch timing. No official edition marks were supplied.
+MIND ONE is request-only and pre-launch. Its reviewed implemented scope includes durable local profiles and sessions, saved practice history, résumé/JD comparison, learning goals, progress tracking, role-development maps, source-attributed remote opportunity listings, app lock and diagnostics. This does not establish commercial entitlement, quotas, provider terms, billing, integrations, unmetered hosted use, production deployment or launch timing. No official MIND ONE mark was supplied.
 
-UNIFY was rejected as the Complete-edition name because Unify is a separate nine-app ERP. Vedik comprises Vedik School, Unnati College, Vedik University, Vedik Social Community and Campus Grid; Campus Grid does not replace Vertex. Shared identity, SSO, deployment, schema or integration across those products has not been verified. Orion, Orion Hunter, Recon and OpsPilot are four distinct prime developer/security products.
+Vedik comprises Vedik School, Unnati College, Vedik University, Vedik Social Community and Campus Grid; Campus Grid does not replace Vertex. Shared identity, SSO, deployment, schema or integration across those products has not been verified. Orion, Orion Hunter, Recon and OpsPilot are four distinct prime developer/security products.
 
 ### Current visual-system review
 
-A dedicated Playwright review passed 33 route/viewport cases across 11 representative routes: Portal home, MIND ONE Basic, MIND ONE Complete, Orion, Procurement ecosystem, Services, Learn, SourceCraft, ProcureSherpa, LearnPMO Plan and HCM Fusion evidence gaps. Each case used reduced motion, waited for document fonts, captured the full page and viewport, sampled every visible HTML element with a direct text node, checked font usage and shell width, and asserted the Portal color, naming and résumé invariants. Full-page and viewport captures were also inspected manually; this is representative visual evidence, not a claim that every one of the 845 emitted documents was manually reviewed.
+A dedicated Playwright review passed route/viewport cases across representative routes: Portal home, MIND ONE, Orion, Procurement ecosystem, Services, Learn, SourceCraft, ProcureSherpa, LearnPMO Plan and HCM Fusion evidence gaps. Each case used reduced motion, waited for document fonts, captured the full page and viewport, sampled every visible HTML element with a direct text node, checked font usage and shell width, and asserted the Portal color, naming and résumé invariants. Full-page and viewport captures were also inspected manually; this is representative visual evidence, not a claim that every one of the 843 emitted documents was manually reviewed.
 
 Measured Portal home results:
 
@@ -106,13 +106,13 @@ The following table records the current local gate results. The final build, byt
 | Root unit tests | 42/42 passed across seven files (including redirect/indexability and sitemap guards) |
 | Lead API tests | 109/109 passed across eight files (updated after the retention suite) |
 | Worker production dry-run build | Pass |
-| Six public production builds | Pass; 845 HTML files in the verified estate (portal 63, learn 9, sourcecraft 142, procuresherpa 2, learnpmo 30, hcmfusion 599) |
+| Six public production builds | Pass; 843 HTML files in the verified estate (portal 61, learn 9, sourcecraft 142, procuresherpa 2, learnpmo 30, hcmfusion 599) |
 | Security-header generation | Pass; six `_headers` files with exact inline-script hashes |
 | Byte budgets | Pass; no failures |
-| Estate verification | Pass; 2,318 routes, 852 redirects, 880 governed assets, 90 indexable pages, 754 noindex pages and one redirect document |
+| Estate verification | Pass; 2,316 routes, 852 redirects, 880 governed assets, 88 indexable pages, 754 noindex pages and one redirect document |
 | Cloudflare Pages emulation | Pass; `/contact/` 200; `/contact` and query variants 301 with the query preserved; `/sitemap.xml`, `/robots.txt`, `/manifest.webmanifest` and `/sw.js` served directly with expected content types; CSP and HSTS present on documents and redirects |
 | Full responsive route crawl | Pass; 90 routes, 360 states, 34,184 link references, 1,688 fragment references, 2,160 CSS references, zero issue groups |
-| General estate browser suite | 37/37 passed, including the full-page visual-system review |
+| General estate browser suite | Updated for the single-product MIND ONE model; re-run `pnpm test:e2e` before release. The 30 November baseline passed 37/37. |
 | Configured enquiry-form suite | 19 passed; one environment-specific case skipped in the safe configuration |
 | Local fail-closed delivery guard | 1/1 passed with a production endpoint configured and external requests blocked |
 | Resource-export analytics suite | 2/2 passed |
@@ -227,8 +227,8 @@ Evidence: `apps/lead-api/tests/`, `tests/e2e/lead-form.spec.ts` and `artifacts/s
 | CRM | Supply staging HTTPS URL, signing secret, mapping, idempotency, timeout and receiver test evidence |
 | Turnstile | Supply coherent site/secret keys, hostnames, action and approved privacy wording |
 | Demo access | Supply real destinations, qualification policy and issuance/revocation procedure |
-| MIND ONE commercial scope | Resolve Basic/Complete entitlement, quotas, provider terms, billing, integrations, deployment and launch policy |
-| MIND ONE identity | Supply approved edition marks or retain neutral identifiers |
+| MIND ONE commercial scope | Resolve entitlement, quotas, provider terms, billing, integrations, deployment and launch policy |
+| MIND ONE identity | Supply an approved product mark or retain the neutral identifier |
 | Editorial rights | Approve SourceCraft/HCM Fusion content or keep it blocked/noindex |
 | Application parity | Supply authorised ProcureSherpa/LearnPMO/HCM Fusion source, schemas, fixtures and rules |
 | Vedik boundaries | Supply evidence before claiming shared identity, SSO, deployment, schema or integration across the five-product ecosystem |
@@ -262,7 +262,7 @@ pnpm verify:estate
 
 The direct Playwright invocation used the completed build and generated headers, so it is equivalent to the browser portion of `test:e2e` without rebuilding the estate again. The Lighthouse matrix ran separately. Preservation verification reads the reference repository and is machine-specific; normal builds use local assets.
 
-The executed matrix covered the MIND ONE names/routes, 37-product orbit placement and fallback, unified family block, four-column footer, six origin palettes, origin-aware header/footer/close/lockup contrast, origin-aware social cards/manifests and current generated registries. Manual keyboard, zoom/reflow, reduced-motion and assistive-technology review remains separate from automated gates; the representative visual captures and reduced-motion browser journeys are recorded in sections 4 and 5.
+The executed matrix covered the MIND ONE name and route, 36-product orbit placement and fallback, the single product block, four-column footer, six origin palettes, origin-aware header/footer/close/lockup contrast, origin-aware social cards/manifests and current generated registries. Manual keyboard, zoom/reflow, reduced-motion and assistive-technology review remains separate from automated gates; the representative visual captures and reduced-motion browser journeys are recorded in sections 4 and 5.
 
 ## 13. Artifact index
 

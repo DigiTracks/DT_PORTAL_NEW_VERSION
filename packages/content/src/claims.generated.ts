@@ -1,4 +1,4 @@
-// Generated from the approved audit baseline on 2026-11-30.
+// Generated from the approved audit baseline on 2026-12-15.
 export const auditedClaims = [
   {
     "id": "CLM-001",
@@ -10,7 +10,7 @@ export const auditedClaims = [
   },
   {
     "id": "CLM-002",
-    "statement": "The replacement catalogue contains 37 entries: 17 top-level products and 20 products nested within families.",
+    "statement": "The replacement catalogue contains 36 entries: 17 top-level products and 19 products nested within families.",
     "status": "verified",
     "source": "inventories/claims.json#CLM-002",
     "verifiedAt": "2026-11-26T10:32:26Z",

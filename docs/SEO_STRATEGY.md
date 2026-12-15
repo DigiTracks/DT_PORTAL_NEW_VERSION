@@ -34,7 +34,7 @@
 
 All 384 advertised URLs were observed returning 200 with self-canonical HTML during the research baseline. That observation does not prove current or future indexing. The generated registry currently marks **90 pages indexable**.
 
-The current generated summary records 37 catalogue entries, 27 source products, 13 source flagships, 10 request-only routes, two pre-launch routes, 20 nested products, 2,318 route records, 1,247 governed content records and 834 generated redirect rules. The built estate contains 845 HTML files and 880 governed assets; content records are not indexable-page counts.
+The current generated summary records 36 catalogue entries, 27 source products, 13 source flagships, 9 request-only routes, one pre-launch route, 19 nested products, 2,316 route records, 1,247 governed content records and 852 generated redirect rules. The built estate contains 843 HTML files and 880 governed assets; content records are not indexable-page counts.
 
 A route is indexable only when it is `public-seo` and `contentStatus: "approved"`. Rights-blocked HCM content and in-review SourceCraft content remain reachable but emit `noindex, follow`; they are omitted from sitemaps and omit canonical, `og:url` and social images while retaining basic social metadata. Additional routes are classified as `public-seo`, `public-utility`, `private`, `administrative` or `retired` and do not enter a sitemap automatically.
 
@@ -101,7 +101,7 @@ Utility/noindex pages still receive accurate titles and descriptions where usefu
 - Provide meaningful alt text describing the card's actual content.
 - No external image dependency is required at crawl time.
 
-The generated estate has **836 local 1200×630 social cards across 845 HTML pages**, including cards for preserved noindex routes. Cards are deterministic, use owner-supplied lockups, local fonts, verified labels and origin-specific themes, and are generated without external network requests. Portal, Learn, SourceCraft, ProcureSherpa, LearnPMO and HCM Fusion have distinct card compositions. The social-card inventory records per-card hashes and generator/registry hashes; its 880 governed asset records comprise 836 cards, 42 source assets and two font records.
+The generated estate has **836 local 1200×630 social cards across 843 HTML pages**, including cards for preserved noindex routes. Cards are deterministic, use owner-supplied lockups, local fonts, verified labels and origin-specific themes, and are generated without external network requests. Portal, Learn, SourceCraft, ProcureSherpa, LearnPMO and HCM Fusion have distinct card compositions. The social-card inventory records per-card hashes and generator/registry hashes; its 880 governed asset records comprise 836 cards, 42 source assets and two font records.
 
 ## 7. Structured data
 
@@ -132,11 +132,10 @@ Structured data is generated in shared Astro components from route and product r
 
 ### Addendum routes and naming
 
-- `/products/mindone/`, `/products/mindone-pro/` and `/products/mindone/compare/` use the visible names **MIND ONE Basic**, **MIND ONE Complete** and **Compare MIND ONE editions** in titles, descriptions, breadcrumbs and social cards.
-- Internal IDs and URLs remain `mindone` and `mindone-pro`; public renaming does not change `/products/mindone-pro/`.
-- The comparison describes reviewed implementation and unresolved commercial entitlements; it does not create offers, prices, ratings, quotas, billing, provider terms or unsupported edition capabilities.
-- Both editions are described as request-only and pre-launch. No official edition mark is presented because none was supplied.
-- Unify has its own nine-app ERP metadata and hierarchy. UNIFY is not used as an edition name because that would collide with the separate ERP.
+- `/products/mindone/` uses the visible name **MIND ONE** in titles, descriptions, breadcrumbs and social cards.
+- The internal ID and URL remain `mindone` at `/products/mindone/`; the former `mindone-pro` and comparison URLs are retired 301s.
+- MIND ONE is described as request-only and pre-launch. No official product mark is presented because none was supplied.
+- Unify has its own nine-app ERP metadata and hierarchy. UNIFY is not used as a product or edition name because that would collide with the separate ERP.
 - Vedik metadata covers the five-product education ecosystem without implying shared identity, SSO, deployment, schema or integration. Campus Grid does not replace Vertex.
 - Orion, Orion Hunter, Recon and OpsPilot retain distinct titles, descriptions and schema records as four prime developer/security products.
 - `/procurement-software/` uses a dedicated ecosystem title/description and breadcrumb while preserving its established URL.
@@ -298,7 +297,7 @@ No local script may claim that a host is accepted, indexed or ranking without ev
 | Performance | Template budgets and Lighthouse target investigated/met |
 | Privacy | No PII/secrets in analytics or logs |
 
-The current generated summary covers 2,318 route records, 384 baseline mappings, 90 indexable pages and 1,247 governed content records. The social-card inventory covers 836 origin-aware cards and 880 governed asset records. Final local estate verification passed with 834 redirects and 845 HTML files. The responsive route crawl exercises all 90 indexable routes across four viewport states; the general browser, lead-form and analytics suites are run by `pnpm test:e2e`, `pnpm test:lead-form` and `pnpm test:analytics`. Lighthouse timings are recorded by `pnpm audit:performance` rather than asserted from an earlier run.
+The current generated summary covers 2,316 route records, 384 baseline mappings, 88 indexable pages and 1,247 governed content records. The social-card inventory covers 88 origin-aware cards and 880 governed asset records. Final local estate verification passed with 852 redirects and 843 HTML files. The responsive route crawl exercises all 88 indexable routes across four viewport states; the general browser, lead-form and analytics suites are run by `pnpm test:e2e`, `pnpm test:lead-form` and `pnpm test:analytics`. Lighthouse timings are recorded by `pnpm audit:performance` rather than asserted from an earlier run.
 
 These are current local automated results, not proof of search-engine acceptance, indexing, rankings, content quality, deployed production behavior, field Core Web Vitals or measured INP. The local audit server intentionally serves uncompressed responses; gzip budget values are offline measurements rather than confirmed production compression. Search Console verification, sitemap submission, indexing decisions and field-performance validation remain owner actions.
 

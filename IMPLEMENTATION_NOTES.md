@@ -54,19 +54,19 @@ No dependency or configuration in the old repository was changed.
 
 ## 3. Registry and URL model
 
-One generated route registry contains 2,336 records across six origins. Records include public pages, utility/private boundaries, deterministic hash routes, aliases and redirects; they are not all emitted HTML pages.
+One generated route registry contains 2,316 records across six origins. Records include public pages, utility/private boundaries, deterministic hash routes, aliases and redirects; they are not all emitted HTML pages.
 
 | Origin | Canonical base | Registry records | Baseline sitemap mappings | Indexable records | Redirect records |
 |---|---|---:|---:|---:|---:|
-| Portal | `https://digitracks.net` | 131 | 58 | 62 | 61 |
-| Learn | `https://learn.digitracks.net` | 19 | 6 | 8 | 7 |
-| SourceCraft | `https://sourcecraft.digitracks.net` | 293 | 139 | 7 | 140 |
-| ProcureSherpa | `https://procuresherpa.digitracks.net` | 545 | 1 | 1 | 0 |
-| LearnPMO | `https://learnpmo.digitracks.net` | 75 | 12 | 12 | 32 |
-| HCM Fusion | `https://hcmfusion.digitracks.net` | 1,273 | 168 | 2 | 606 |
-| **Total** |  | **2,336** | **384** | **92** | **846** |
+| Portal | `https://digitracks.net` | 127 | 58 | 60 | 63 |
+| Learn | `https://learn.digitracks.net` | 19 | 6 | 8 | 9 |
+| SourceCraft | `https://sourcecraft.digitracks.net` | 292 | 139 | 5 | 145 |
+| ProcureSherpa | `https://procuresherpa.digitracks.net` | 545 | 1 | 1 | 2 |
+| LearnPMO | `https://learnpmo.digitracks.net` | 70 | 12 | 12 | 34 |
+| HCM Fusion | `https://hcmfusion.digitracks.net` | 1,263 | 168 | 2 | 626 |
+| **Total** |  | **2,316** | **384** | **88** | **879** |
 
-The current estate verification records 845 HTML files: 92 indexable pages, 752 noindex pages and one redirect document, plus 846 redirects and 880 governed assets. The generated summary also records 1,247 governed content records; these include in-review/blocked templates and records and are distinct from emitted pages and governed assets. The difference between preserved baseline mappings and current indexable records is intentional: rights-reserved, blocked, retired or unapproved content is not promoted into search simply because its URL existed before.
+The current estate verification records 843 HTML files: 88 indexable pages, 754 noindex pages and one redirect document, plus 852 redirects and 880 governed assets. The generated summary also records 1,247 governed content records; these include in-review/blocked templates and records and are distinct from emitted pages and governed assets. The difference between preserved baseline mappings and current indexable records is intentional: rights-reserved, blocked, retired or unapproved content is not promoted into search simply because its URL existed before.
 
 Each origin owns one trailing-slash policy, sitemap, robots declaration, canonical host and 404. SourceCraft and LearnPMO have install manifests; only SourceCraft registers a service worker. Redirects are permanent, same-origin and one-hop. ProcureSherpa hash routes remain non-indexable. Stats is outside the replacement scope and remains non-indexable/unavailable in the baseline evidence.
 
@@ -74,7 +74,7 @@ Current generated sitemaps omit `lastmod` because every sitemap endpoint calls `
 
 ## 4. Product inventory
 
-The generated catalogue contains 37 entries: 27 source products, 13 source flagships, 10 request-only routes, two pre-launch routes and 20 nested products. These categories overlap; they are not additive. `available` is a registry label and does not independently establish production readiness or commercial entitlement.
+The generated catalogue contains 36 entries: 27 source products, 13 source flagships, 9 request-only routes, one pre-launch route and 19 nested products. These categories overlap; they are not additive. `available` is a registry label and does not independently establish production readiness or commercial entitlement.
 
 | ID | Name | Route | Registered availability |
 |---|---|---|---|
@@ -113,12 +113,11 @@ The generated catalogue contains 37 entries: 27 source products, 13 source flags
 | contractleak | ContractLeak | `/products/procure5/contractleak` | available |
 | procuredecision | ProcureDecision | `/products/procure5/procuredecision` | available |
 | procureoutcomes | ProcureOutcomes | `/products/procure5/procureoutcomes` | available |
-| mindone | MIND ONE Basic | `/products/mindone` | request-only / pre-launch |
-| mindone-pro | MIND ONE Complete | `/products/mindone-pro` | request-only / pre-launch |
+| mindone | MIND ONE | `/products/mindone` | request-only / pre-launch |
 
-Unify is a separate modular ERP with nine nested apps: Nexora, Arventa, Monexa, Planora, Logistra, Procura, Orbitra, Workzen and Connexa. **UNIFY** was rejected as the Complete-edition name because of that collision. Campus Grid is a Vedik portfolio sibling and does not replace Vertex. Orion, Orion Hunter, Recon and OpsPilot are four distinct prime developer/security products, not editions of one product.
+Unify is a separate modular ERP with nine nested apps: Nexora, Arventa, Monexa, Planora, Logistra, Procura, Orbitra, Workzen and Connexa. Campus Grid is a Vedik portfolio sibling and does not replace Vertex. Orion, Orion Hunter, Recon and OpsPilot are four distinct prime developer/security products, not editions of one product.
 
-MIND ONE Complete's reviewed implementation covers durable local profiles and sessions, saved practice history, résumé/JD comparison, learning goals, progress tracking, role-development maps, source-attributed remote opportunity listings, app lock and diagnostics. It does not establish commercial entitlement, quotas, provider terms, billing, integrations, unmetered hosted use, production deployment or launch timing. Both MIND ONE editions remain request-only and pre-launch.
+MIND ONE's reviewed implementation covers durable local profiles and sessions, saved practice history, résumé/JD comparison, learning goals, progress tracking, role-development maps, source-attributed remote opportunity listings, app lock and diagnostics. It does not establish commercial entitlement, quotas, provider terms, billing, integrations, unmetered hosted use, production deployment or launch timing. MIND ONE remains request-only and pre-launch.
 
 Pipeline-only concepts are excluded from public products, forms, navigation, schema and sitemaps. Free-to-use and open-source remain separate licence concepts.
 
@@ -131,7 +130,7 @@ The approved source set contains 40 owner-supplied assets:
 
 Two size-matched 320px lockup derivatives bring the current approved identity inventory to 42 records and 88 copied files across six origins. Derivatives are recorded with their ImageMagick operation and source SHA-256; originals in the reference repository are unchanged. The official ICO is the favicon. Official 192px and 512px icons are used by the install manifests.
 
-Some products intentionally reuse a family mark. MIND ONE Basic and MIND ONE Complete have no supplied official marks and retain neutral generated identifiers that are never described as official logos. `inventories/source-assets.json` is the current identity inventory. `inventories/assets.json` is historical audit-time evidence and is not the current approval list.
+Some products intentionally reuse a family mark. MIND ONE has no supplied official mark and retains a neutral generated identifier that is never described as an official logo. `inventories/source-assets.json` is the current identity inventory. `inventories/assets.json` is historical audit-time evidence and is not the current approval list.
 
 `pnpm generate:brand` is operator-only. It reads the approved old assets, verifies hashes and requires ImageMagick. Normal builds use local copies and need neither the old repository nor ImageMagick.
 
@@ -150,20 +149,19 @@ The Portal uses a brighter cobalt/navy technical ground with coral, yellow and m
 
 Header, footer and closing-section colors and lockup contrast respond to the active origin. Social cards and install manifests use the same origin-aware identity rather than one universal skin.
 
-The portal hero uses a registry-driven **three-tier rotating product orbit**. All 37 catalogue entries are placed at regular angular intervals within their assigned tier. The lazy-loaded Three.js island performs a 1.15-second assembly and a 54-second turntable, capped at 30fps and 1.5 million pixels. It pauses when hidden or offscreen, handles context loss and disposes resources on unmount. WebGL initializes only for hover-capable fine-pointer sessions without a reduced-motion preference. Touch/mobile and reduced-motion sessions use a static featured product-deck fallback; the fallback itself does not contain all 37 products.
+The portal hero uses a registry-driven **three-tier rotating product orbit**. All 36 catalogue entries are placed at regular angular intervals within their assigned tier. The lazy-loaded Three.js island performs a 1.15-second assembly and a 54-second turntable, capped at 30fps and 1.5 million pixels. It pauses when hidden or offscreen, handles context loss and disposes resources on unmount. WebGL initializes only for hover-capable fine-pointer sessions without a reduced-motion preference. Touch/mobile and reduced-motion sessions use a static featured product-deck fallback; the fallback itself does not contain all 36 products.
 
-The homepage presents MIND ONE Basic and MIND ONE Complete in one unified family block, avoids awkward decorative section numbering and uses a four-column footer. Product pages use catalogue-derived capability and architecture instruments rather than fabricated application screenshots. Long product names wrap, and capability icons are selected semantically from capability text.
+The homepage presents MIND ONE in a single product block, avoids awkward decorative section numbering and uses a four-column footer. Product pages use catalogue-derived capability and architecture instruments rather than fabricated application screenshots. Long product names wrap, and capability icons are selected semantically from capability text.
 
 Purpose-built compositions remain in place:
 
-- MIND ONE Basic and MIND ONE Complete use a dedicated flagship narrative, practice-sequence instrument and product-bound request path.
-- `/products/mindone/compare/` separates reviewed implemented scope from explicitly unresolved commercial entitlements.
+- MIND ONE uses a dedicated flagship narrative, practice-sequence instrument and product-bound request path.
 - `/procurement-software/` explains the Vertex, Vantor, Procure5, Procure Sherpa and ProcureSherpa Learning relationships without implying unverified integration.
 - Six solution pages contain industry-specific challenges, workflows, product applicability, qualitative outcomes and CTAs.
 - `/services/` separates evaluation, implementation, migration and support from the product catalogue.
 - Construction and Transportation remain complete catalogue records but no longer lead the homepage hierarchy.
 
-The desktop shared shell is `min(100% - 2rem, 120rem)`, with 2.5rem tablet and 1.5rem mobile gutters; readable prose keeps separate measures. Host Grotesk Variable carries display, body and interface text, while self-hosted Instrument Serif italic is used for selected editorial labels, including the MIND ONE “Résumé + role brief” sequence. Functional visible HTML text has a 12.8px (`0.8rem`) floor across active stylesheets, laptop body text is at least 17px, and decorative `aria-hidden`, SVG and screen-reader-only text is excluded from that invariant. Visible edition names are **MIND ONE Basic** and **MIND ONE Complete**; lowercase internal IDs and URLs remain stable.
+The desktop shared shell is `min(100% - 2rem, 120rem)`, with 2.5rem tablet and 1.5rem mobile gutters; readable prose keeps separate measures. Host Grotesk Variable carries display, body and interface text, while self-hosted Instrument Serif italic is used for selected editorial labels, including the MIND ONE “Résumé + role brief” sequence. Functional visible HTML text has a 12.8px (`0.8rem`) floor across active stylesheets, laptop body text is at least 17px, and decorative `aria-hidden`, SVG and screen-reader-only text is excluded from that invariant. The visible product name is **MIND ONE**; the lowercase internal ID and URL remain stable.
 
 ### Stylesheet architecture
 
@@ -201,7 +199,7 @@ No local tool implies server synchronisation. No assessment answer, score, progr
 
 ## 8. Enquiry and delivery flow
 
-The shared form carries a validated intent and catalogue product ID from route/query context. Supported intents are `product-enquiry`, `demo`, `consultation`, `migration`, `support`, `partnership` and `learning`. Demo eligibility is derived once from the shared catalogue rule: the product must be public, requestable and marked `available`. Static CTAs, the hydrated catalogue, industry paths, URL normalization, manual form changes, client validation, lead API validation and operator issuance all use that same boundary. Request-only, pre-launch, internal or retired products cannot enter `demo`; MIND ONE Basic and MIND ONE Complete therefore use `product-enquiry`. ProcureSherpa Learning uses `learning` with the `sherpa` product ID; Services routes select `consultation`, `migration` or `support` by engagement. `consultation` may carry `productId: null` in the lead body; browser analytics omit an absent product instead of sending `null`. An enquiry is not access, billing, a demo grant or commercial entitlement.
+The shared form carries a validated intent and catalogue product ID from route/query context. Supported intents are `product-enquiry`, `demo`, `consultation`, `migration`, `support`, `partnership` and `learning`. Demo eligibility is derived once from the shared catalogue rule: the product must be public, requestable and marked `available`. Static CTAs, the hydrated catalogue, industry paths, URL normalization, manual form changes, client validation, lead API validation and operator issuance all use that same boundary. Request-only, pre-launch, internal or retired products cannot enter `demo`; MIND ONE therefore uses `product-enquiry`. ProcureSherpa Learning uses `learning` with the `sherpa` product ID; Services routes select `consultation`, `migration` or `support` by engagement. `consultation` may carry `productId: null` in the lead body; browser analytics omit an absent product instead of sending `null`. An enquiry is not access, billing, a demo grant or commercial entitlement.
 
 If the endpoint or Turnstile site key is absent, the form collects no details and offers a contextual `mailto:contact@digitracks.net` fallback containing only the selected intent/product and a safe prompt. Nothing is sent from the page.
 
@@ -289,6 +287,6 @@ Current measured local results and their limitations are in [QA_REPORT.md](QA_RE
 - `inventories/source-assets.json`
 - `inventories/generated-registry-summary.json`
 
-Current local evidence covers 2,336 route records, 845 HTML files, 92 indexable pages, 846 redirects, 37 catalogue entries and 880 governed assets. The 92-route/368-state responsive crawl found no broken links, fragment failures, CSS failures, overflow or console/page errors. Forty accessibility/browser-health checks recorded zero axe violations; the general browser suite passed 37/37; configured lead delivery passed 19 tests plus the separate production-endpoint refusal guard; analytics passed 2/2. The last recorded Lighthouse matrix scored 98–100 across the six origins; LCP ranged from 1,004.8ms to 2,026.7ms and CLS from 0 to 0.004510.
+Current local evidence covers 2,316 route records, 843 HTML files, 88 indexable pages, 852 redirects, 36 catalogue entries and 880 governed assets. The last full responsive crawl covered 88 routes and 352 viewport states with no broken links, fragment failures, CSS failures, overflow or console/page errors. Forty accessibility/browser-health checks recorded zero axe violations; the general browser suite passed 37/37 on the 30 November baseline; configured lead delivery passed 19 tests plus the separate production-endpoint refusal guard; analytics passed 2/2. The last recorded Lighthouse matrix scored 98–100 across the six origins; LCP ranged from 1,004.8ms to 2,026.7ms and CLS from 0 to 0.004510.
 
-Automated checks do not prove WCAG conformance, field Core Web Vitals, measured INP, production behavior, customer outcomes, commercial entitlement, live delivery or search-engine acceptance. Lighthouse INP was not measured in the recorded runs. Production credentials, real application parity, editorial permission, official MIND ONE Basic/Complete marks, commercial/provider/deployment decisions, business proof and external dashboards remain explicit owner dependencies.
+Automated checks do not prove WCAG conformance, field Core Web Vitals, measured INP, production behavior, customer outcomes, commercial entitlement, live delivery or search-engine acceptance. Lighthouse INP was not measured in the recorded runs. Production credentials, real application parity, editorial permission, an official MIND ONE mark, commercial/provider/deployment decisions, business proof and external dashboards remain explicit owner dependencies.

@@ -1,5 +1,5 @@
 import { chromium } from "@playwright/test";
-const routes = ["/", "/products/", "/products/mindone/", "/products/mindone/compare/", "/industries/", "/solutions/", "/solutions/education/", "/services/", "/procurement-software/", "/offline-first-software/", "/engineering/", "/about/", "/trust/", "/faq/", "/contact/", "/privacy/", "/terms/", "/resources/", "/industries/education/", "/learning/", "/network/"];
+const routes = ["/", "/products/", "/products/mindone/", "/industries/", "/solutions/", "/solutions/education/", "/services/", "/procurement-software/", "/offline-first-software/", "/engineering/", "/about/", "/trust/", "/faq/", "/contact/", "/privacy/", "/terms/", "/resources/", "/industries/education/", "/learning/", "/network/"];
 const b = await chromium.launch({ channel: "chrome" });
 const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
 const errors = [];

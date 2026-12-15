@@ -1015,7 +1015,7 @@ html.m-enter .hero-home__visual {
     transform: translateY(-2px);
   }
 
-  .mindone-family__editions > a:hover {
+  .mindone-product__action a:hover {
     background: rgb(108 229 232 / 5%);
   }
 
@@ -1333,9 +1333,12 @@ html.m-enter .hero-home__visual {
   line-height: 1.5;
 }
 
-.mindone-family {
+.mindone-product {
   min-width: 0;
-  overflow: hidden;
+  display: grid;
+  gap: 1.25rem;
+  align-content: start;
+  padding: clamp(1.25rem, 2.5vw, 2rem);
   border: 1px solid rgb(252 251 248 / 20%);
   background:
     linear-gradient(rgb(252 251 248 / 3%) 1px, transparent 1px),
@@ -1348,13 +1351,13 @@ html.m-enter .hero-home__visual {
   --p-focus: var(--signal);
 }
 
-.mindone-family__head,
-.mindone-family__foot {
+.mindone-product__head {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 0.75rem 1rem;
-  padding: 1rem 1.2rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--p-border);
   color: var(--steel);
   font-family: var(--font-mono);
   font-size: 0.8rem;
@@ -1363,150 +1366,44 @@ html.m-enter .hero-home__visual {
   text-transform: uppercase;
 }
 
-.mindone-family__head {
-  border-bottom: 1px solid var(--p-border);
-}
-
-.mindone-family__head span:first-child {
+.mindone-product__head span:first-child {
   color: var(--signal);
 }
 
-.mindone-family__sequence {
-  position: relative;
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  margin: 0;
-  padding: 1.5rem 1.2rem;
-  list-style: none;
-}
-
-.mindone-family__sequence::before {
-  position: absolute;
-  top: 2.65rem;
-  right: 10%;
-  left: 10%;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--signal), transparent);
-  content: "";
-}
-
-.mindone-family__sequence li {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  justify-items: center;
-  align-content: start;
-  gap: 0.75rem;
-  min-width: 0;
-  text-align: center;
-}
-
-.mindone-family__sequence li > span {
-  display: grid;
-  width: 2.3rem;
-  height: 2.3rem;
-  place-items: center;
-  border: 1px solid rgb(108 229 232 / 45%);
-  background: var(--night);
-  color: var(--signal);
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-}
-
-.mindone-family__sequence li > div {
-  display: grid;
-  gap: 0.2rem;
-}
-
-.mindone-family__sequence li strong {
-  font-family: var(--font-display);
-  font-size: clamp(1.2rem, 1.8vw, 1.75rem);
-  font-weight: 500;
-  letter-spacing: -0.035em;
-}
-
-.mindone-family__sequence li small {
-  color: var(--steel);
-  font-family: var(--font-editorial);
-  font-size: 1.2rem;
-  font-style: italic;
-  letter-spacing: -0.015em;
-  line-height: 1.15;
-}
-
-.mindone-family__sequence li i {
-  display: none;
-}
-
-.mindone-family__editions {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  border-top: 1px solid var(--p-border);
-}
-
-.mindone-family__editions > a {
-  display: flex;
-  min-width: 0;
-  flex-direction: column;
-  align-items: flex-start;
-  padding: clamp(1.25rem, 2.5vw, 2rem);
-  color: var(--paper-bright);
-  text-decoration: none;
-  transition: background-color 180ms ease;
-}
-
-.mindone-family__editions > a + a {
-  border-left: 1px solid var(--p-border);
-}
-
-.mindone-family__edition-mark {
+.mindone-product__mark {
   display: flex;
   width: 100%;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  margin-bottom: 1.7rem;
   color: var(--signal);
 }
 
-.mindone-family__edition-mark span {
-  color: var(--steel);
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  letter-spacing: 0.06em;
-  text-align: right;
-  text-transform: uppercase;
-}
-
-.mindone-family__editions h3 {
+.mindone-product__scope h3 {
   margin-bottom: 0.65rem;
   font-size: clamp(1.8rem, 2.8vw, 2.8rem);
   letter-spacing: -0.05em;
 }
 
-.mindone-family__editions p {
-  margin-bottom: 1.3rem;
+.mindone-product__scope .index-list {
+  margin: 0;
+}
+
+.mindone-product__boundary p {
+  margin: 0;
   color: var(--steel);
   font-size: 0.82rem;
   line-height: 1.55;
 }
 
-.mindone-family__editions small {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  margin-top: auto;
-  color: var(--signal);
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+.mindone-product__boundary {
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--p-border);
 }
 
-.mindone-family__foot {
-  justify-content: flex-start;
-  border-top: 1px solid var(--p-border);
-  font-size: 0.8rem;
+.mindone-product__action a {
+  width: 100%;
+  justify-content: space-between;
 }
 
 .home-duo {
@@ -1743,7 +1640,7 @@ html.m-enter .hero-home__visual {
 .home-procurement__grid a {
   position: relative;
   display: flex;
-  min-height: 24rem;
+  min-height: clamp(19rem, 23vw, 22rem);
   height: 100%;
   flex-direction: column;
   align-items: flex-start;
@@ -1955,7 +1852,7 @@ html.m-enter .hero-home__visual {
   }
 
   .home-flagship__copy,
-.mindone-family,
+.mindone-product,
 .home-procurement__head > div,
 .home-services__intro,
 .engineering-section__copy,
@@ -1963,7 +1860,7 @@ html.m-enter .hero-home__visual {
     width: min(100%, 56rem);
   }
 
-  .mindone-family {
+  .mindone-product {
     justify-self: end;
   }
 
@@ -2021,6 +1918,15 @@ html.m-enter .hero-home__visual {
 }
 
 @media (max-width: 47.999rem) {
+  .home-procurement__grid,
+.engineering-products {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mindone-product__scope .index-list--simple {
+    grid-template-columns: 1fr;
+  }
+
   .home-flagship__copy h2,
 .home-procurement__head h2,
 .home-services__intro h2,
@@ -2029,13 +1935,8 @@ html.m-enter .hero-home__visual {
   }
 
   .home-procurement__grid > li,
-.engineering-product,
-.mindone-family__editions > a + a {
+.engineering-product {
     border-right: 0;
-  }
-
-  .mindone-family__editions > a + a {
-    border-top: 1px solid var(--p-border);
   }
 
   .home-procurement__grid > li,
@@ -2052,38 +1953,16 @@ html.m-enter .hero-home__visual {
     border-top: 0;
   }
 
-  .home-procurement__grid a,
-.engineering-product {
+  .home-procurement__grid a {
+    min-height: 0;
+  }
+
+  .engineering-product {
     min-height: 22rem;
   }
 
   .home-procurement__learning .text-link {
     grid-column: auto;
-  }
-
-  .mindone-family__head,
-.mindone-family__foot {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 0.3rem;
-  }
-
-  .mindone-family__sequence {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.5rem 1rem;
-    padding-inline: 1rem;
-  }
-
-  .mindone-family__sequence::before {
-    display: none;
-  }
-
-  .mindone-family__sequence li {
-    display: grid;
-    grid-template-columns: 2.3rem minmax(0, 1fr);
-    justify-items: start;
-    gap: 0.75rem;
-    text-align: left;
   }
 
   .duo-product > header .t-label {
@@ -2102,11 +1981,6 @@ html.m-enter .hero-home__visual {
 }
 
 @media (max-width: 39.999rem) {
-
-  .mindone-family__sequence {
-    grid-template-columns: 1fr;
-  }
-
   .home-procurement__learning {
     gap: 1.25rem;
   }
@@ -2118,7 +1992,7 @@ html.m-enter .hero-home__visual {
 .application-index a > p,
 .engineering-product dd,
 .engineering-product > p:not(.t-label),
-.mindone-family__editions p,
+.mindone-product__boundary p,
 .duo-product__map li strong,
 .duo-product__family a,
 .home-procurement__grid a > p:not(.t-label),

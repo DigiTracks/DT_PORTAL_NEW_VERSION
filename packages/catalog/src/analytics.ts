@@ -26,7 +26,6 @@ export const ANALYTICS_CTA_IDS = [
   "read-pmo-guide",
   "request-learning-access",
   "request-mindone-access",
-  "compare-mindone-editions",
   "explore-procurement",
   "request-procurement-demo",
   "request-security-pack",

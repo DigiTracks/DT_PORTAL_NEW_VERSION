@@ -11,6 +11,14 @@ const structuredData = JSON.stringify([{
     { "@type": "ListItem", position: 1, name: "Home", item: "https://digitracks.net/" },
     { "@type": "ListItem", position: 2, name: "Resources", item: "https://digitracks.net/resources/" }
   ]
+}, {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: "Resources | Digi Tracks software guides",
+  description: "Engineering notes, trust material, buyer questions and every learning platform — free to open, linked directly.",
+  url: "https://digitracks.net/resources/",
+  inLanguage: "en-GB",
+  isPartOf: { "@type": "WebSite", name: "Digi Tracks", url: "https://digitracks.net/" }
 }]).replace(/</g, "\\u003c");
 
 const groups = [

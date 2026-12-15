@@ -16,7 +16,7 @@
 
 This inventory is research provenance, not public website copy. Personal repository links must not be added to the portal interface. Public wording must use the evidence-bounded conclusions below.
 
-The 2026-11-25 public research remains a dated snapshot. Owner corrections and authorized read-only review on 2026-11-26 supply a later evidence layer for naming, Complete-edition implementation and portfolio boundaries. The earlier public search is not credited with proving those later private/authorized findings. Where the layers differ, the dated public findings remain historical and the later reviewed/current source governs current website wording.
+The 2026-11-25 public research remains a dated snapshot. Owner corrections and authorized read-only review on 2026-11-26 supply a later evidence layer for naming, the MIND ONE workspace implementation (recorded as Complete at the time) and portfolio boundaries. The earlier public search is not credited with proving those later private/authorized findings. Where the layers differ, the dated public findings remain historical and the later reviewed/current source governs current website wording.
 
 ## Evidence levels
 
@@ -31,10 +31,10 @@ The 2026-11-25 public research remains a dated snapshot. Owner corrections and a
 
 ## Executive decisions
 
-1. **MIND ONE Basic and MIND ONE Complete are the approved public edition names.** Both are request-only and pre-launch. Internal IDs and URLs remain `mindone` and `mindone-pro`, including `/products/mindone-pro/`.
-2. **Complete has reviewed implemented scope, but commercial/provider/deployment details remain unknown.** Reviewed implementation includes durable local profiles/sessions, saved practice history, résumé/JD comparison, learning goals, progress tracking, role-development maps, source-attributed remote opportunity listings, app lock and diagnostics. It does not prove released entitlement, quotas, billing, provider terms, integrations, unmetered use, deployment or launch timing.
-3. **No official marks were supplied for either edition.** Neutral catalogue identifiers must not be described as official logos.
-4. **UNIFY was rejected as the Complete-edition name.** Unify is a separate modular ERP with nine nested apps: Nexora, Arventa, Monexa, Planora, Logistra, Procura, Orbitra, Workzen and Connexa.
+1. **MIND ONE is the approved public product name.** It is request-only and pre-launch. The internal ID and route remain `mindone` at `/products/mindone/`.
+2. **The consolidated product has reviewed workspace scope, but commercial/provider/deployment details remain unknown.** Reviewed implementation includes durable local profiles/sessions, saved practice history, résumé/JD comparison, learning goals, progress tracking, role-development maps, source-attributed remote opportunity listings, app lock and diagnostics. It does not prove released entitlement, quotas, billing, provider terms, integrations, unmetered use, deployment or launch timing.
+3. **No official MIND ONE mark was supplied.** The neutral catalogue identifier must not be described as an official logo.
+4. **Unify is a separate modular ERP with nine nested apps:** Nexora, Arventa, Monexa, Planora, Logistra, Procura, Orbitra, Workzen and Connexa. UNIFY is not a product or edition name.
 5. **Vedik is a five-product education ecosystem:** Vedik School, Unnati College, Vedik University, Vedik Social Community and Campus Grid. Campus Grid does not replace Vertex. Shared identity, SSO, deployment, schema or integration has not been verified.
 6. **Orion, Orion Hunter, Recon and OpsPilot are four distinct prime developer/security products.** Orion Hunter is not an Orion edition. No shared runtime or verified integration among the four was found.
 7. **ProcureSherpa Learning is best represented as the learning component of Procure Sherpa, not a separate SKU.** No separate product, repository, edition, or commercial offering was verified.
@@ -58,13 +58,13 @@ The 2026-11-25 public research remains a dated snapshot. Owner corrections and a
 | [`DigiTracks/Sherpa_ToolKit`](https://github.com/DigiTracks/Sherpa_ToolKit) | Upstream toolkit | 2026-09-26 | Older single-file toolkit, tests and PWA shell |
 | [`DigiTracks/Vedik-Demo`](https://github.com/DigiTracks/Vedik-Demo) | Static School ERP demo | 2026-09-26 | Code-backed Vedik demo scope |
 
-No public repository was found under either account during the 2026-11-25 search for either MIND ONE edition, Nipuna, Vertex, Procure5, Procura, or a procurement MCP server. This negative public-search result does not contradict the later authorized Complete-edition implementation review. `DigiTracks/Chronos-Demo` was not treated as evidence because it has no README or verified relationship to the requested portfolio.
+No public repository was found under either account during the 2026-11-25 search for MIND ONE, Nipuna, Vertex, Procure5, Procura, or a procurement MCP server. This negative public-search result does not contradict the later authorized MIND ONE workspace implementation review. `DigiTracks/Chronos-Demo` was not treated as evidence because it has no README or verified relationship to the requested portfolio.
 
 ## Product inventory
 
 ### MIND ONE — 25 November public research snapshot
 
-**Historical evidence:** vendor-stated plus profile README listing it as “Up Next.” The implementation statements below were not verified by that public search and must not be read as the current Complete-edition behavior. The 26 November reviewed scope is recorded in the next section.
+**Historical evidence:** vendor-stated plus profile README listing it as “Up Next.” The implementation statements below were not verified by that public search and must not be read as the current MIND ONE behavior. The 26 November reviewed scope is recorded in the next section.
 
 **Purpose:** AI interview-practice coach for candidates preparing for interviews, changing roles, practising competency questions, and communicating experience more clearly.
 
@@ -92,33 +92,33 @@ No public repository was found under either account during the 2026-11-25 search
 
 **Do not claim:** released availability, launch date, verified outcomes, ATS integration, MCP, or verified multilingual speech.
 
-### MIND ONE Basic and MIND ONE Complete
+### MIND ONE
 
-**Evidence:** owner-approved names plus authorized read-only implementation review and current generated catalogue/claims on 2026-11-26.
+**Current status (15 December 2026):** one product. The earlier Basic/Complete nomenclature is superseded; `mindone-pro` and `/products/mindone/compare/` are retired 301s.
 
-| Dimension | MIND ONE Basic | MIND ONE Complete | Evidence status |
-|---|---|---|---|
-| Public name | MIND ONE Basic | MIND ONE Complete | Owner-approved |
-| Internal ID | `mindone` | `mindone-pro` | Stable |
-| Route | `/products/mindone/` | `/products/mindone-pro/` | Stable |
-| Positioning | Focused free-access-by-request edition | Broader practice and development edition | Owner-approved positioning |
-| Availability | Request-only / pre-launch | Request-only / pre-launch | Current generated registry |
-| Reviewed implementation | Focused scope; released quotas remain unconfirmed | Durable local profiles/sessions, saved practice history, résumé/JD comparison, learning goals, progress tracking, role-development maps, source-attributed remote opportunity listings, app lock and diagnostics | Reviewed implementation, not entitlement |
-| Commercial entitlement | UNKNOWN | UNKNOWN | Not established by implementation |
-| Quotas and billing | UNKNOWN | UNKNOWN | Not established |
-| Provider terms and hosted use | UNKNOWN | UNKNOWN | No unmetered hosted-AI claim |
-| Integrations | UNKNOWN by edition | UNKNOWN by edition | No released edition-specific integration claim |
-| Production deployment | UNKNOWN | UNKNOWN | Local implementation is not deployment proof |
-| Release timing | UNKNOWN | UNKNOWN | No launch date published |
-| Official edition mark | Not supplied | Not supplied | Neutral identifier only |
+| Dimension | MIND ONE | Evidence status |
+|---|---|---|
+| Public name | MIND ONE | Owner-approved consolidation |
+| Internal ID | `mindone` | Stable |
+| Route | `/products/mindone/` | Stable |
+| Positioning | Interview practice with résumé/JD-grounded questions, answer-specific coaching and a structured debrief | Owner-approved |
+| Availability | Request-only / pre-launch | Current generated registry |
+| Reviewed implementation | Durable local profiles/sessions, saved practice history, résumé/JD comparison, learning goals, progress tracking, role-development maps, source-attributed remote opportunity listings, app lock and diagnostics | Reviewed implementation, not entitlement |
+| Commercial entitlement | UNKNOWN | Not established by implementation |
+| Quotas and billing | UNKNOWN | Not established |
+| Provider terms and hosted use | UNKNOWN | No unmetered hosted-AI claim |
+| Integrations | UNKNOWN | No released integration claim |
+| Production deployment | UNKNOWN | Local implementation is not deployment proof |
+| Release timing | UNKNOWN | No launch date published |
+| Official mark | Not supplied | Neutral identifier only |
 
-**Safe public positioning:** “MIND ONE Basic and MIND ONE Complete are pre-launch editions available by request. Complete has reviewed implementation for local practice profiles, saved history, résumé/JD comparison, learning goals, progress tracking, role-development maps, source-attributed remote opportunity listings, app lock and diagnostics. Commercial terms, quotas, provider use, deployment and release timing remain unconfirmed.”
+**Safe public positioning:** “MIND ONE is a pre-launch interview-practice product available by request. Its reviewed workspace covers local practice profiles, saved history, résumé/JD comparison, learning goals, progress tracking, role-development maps, source-attributed remote opportunity listings, app lock and diagnostics. Commercial terms, quotas, provider use, deployment and release timing remain unconfirmed.”
 
-**Do not claim:** released access, a launch date, approved quotas, billing, unmetered hosted AI, verified edition-specific integrations, production deployment, customer outcomes or commercial entitlement.
+**Do not claim:** released access, a launch date, approved quotas, billing, unmetered hosted AI, verified integrations, production deployment, customer outcomes or commercial entitlement.
 
-**Naming boundary:** UNIFY was rejected as the Complete-edition name because Unify is the separate nine-app ERP. The internal `mindone-pro` ID and `/products/mindone-pro/` URL remain unchanged.
+**Naming boundary:** Unify is the separate nine-app ERP. UNIFY is not a product or edition name. The former `mindone-pro` ID and `/products/mindone-pro/` URL are retired.
 
-**Implementation consequence:** both edition pages collect a product-bound access enquiry. An enquiry does not take payment, issue a demo link, grant access or establish entitlement.
+**Implementation consequence:** the product page collects a product-bound access enquiry. An enquiry does not take payment, issue a demo link, grant access or establish entitlement.
 
 ### Vedik
 
@@ -354,7 +354,7 @@ A private or planned DigiTracks MCP server cannot be ruled in or out. Do not cla
 - Workzen;
 - Connexa.
 
-**Naming boundary:** UNIFY was rejected as the MIND ONE Complete name because it collides with this ERP. No MIND ONE/Unify integration is implied.
+**Naming boundary:** UNIFY was rejected as an edition name because it collides with this ERP. No MIND ONE/Unify integration is implied.
 
 **UNKNOWN:** commercial entitlement, shared production deployment, independently verified integration behavior and product-by-product production readiness. Registry availability labels do not resolve those questions.
 
@@ -402,17 +402,17 @@ No new public first-party implementation evidence was identified. Retain the exi
 ### Homepage hierarchy
 
 - Product-led DigiTracks positioning.
-- One unified MIND ONE family block containing Basic and Complete, explicitly request-only/pre-launch.
+- A single MIND ONE product block, explicitly request-only/pre-launch.
 - Vedik and Nipuna as distinct education and recruiting ecosystems.
 - Procurement ecosystem containing Vertex, Vantor, Procure5, Procure Sherpa and ProcureSherpa Learning.
 - Orion, Orion Hunter, Recon and OpsPilot as four distinct developer/security products.
 - Industry-specific solutions and the registry-derived product atlas.
 - Enterprise technology posture, specialised implementations/services and conversion close.
-- Registry-driven three-tier orbit containing all 37 catalogue entries, with a static featured product-deck fallback.
+- Registry-driven three-tier orbit containing all 36 catalogue entries, with a static featured product-deck fallback.
 
 ### Navigation
 
-- Products → MIND ONE Basic → MIND ONE Complete → Vedik → Nipuna → Procurement → distinct developer/security products.
+- Products → MIND ONE → Vedik → Nipuna → Procurement → distinct developer/security products.
 - Procurement → Vertex → Vantor → Procure5 → Procure Sherpa → ProcureSherpa Learning.
 - Construction and Transportation remain in the catalogue and relevant industry paths, not the primary product menu.
 - The footer has four columns; Network links remain in the footer/legal row.
@@ -425,9 +425,9 @@ No new public first-party implementation evidence was identified. Retain the exi
 - Keep Vertex demo evidence labelled fictional/showcase-only.
 - Keep Vedik module totals and shared identity/SSO/deployment/schema/integration claims out of public copy until verified.
 - Keep Campus Grid distinct from Vertex.
-- Keep MIND ONE Basic/Complete commercial entitlement, quotas, provider terms, billing, deployment and release timing `UNKNOWN`.
-- Keep `mindone-pro` and `/products/mindone-pro/` stable while displaying MIND ONE Complete.
-- Do not use UNIFY as an edition name; Unify is the separate nine-app ERP.
+- Keep MIND ONE commercial entitlement, quotas, provider terms, billing, deployment and release timing `UNKNOWN`.
+- Keep `mindone` at `/products/mindone/` stable; the retired `mindone-pro` and comparison URLs permanently redirect there.
+- Do not use UNIFY as a product or edition name; Unify is the separate nine-app ERP.
 - Keep Orion, Orion Hunter, Recon and OpsPilot as four distinct products.
 - Do not mention a DigiTracks procurement MCP server as an implemented capability.
 
@@ -438,7 +438,7 @@ No new public first-party implementation evidence was identified. Retain the exi
 - Current generated catalogue: `packages/catalog/src/catalog.generated.ts`.
 - Current generated claims: `packages/content/src/claims.generated.ts`.
 - Current generated registry summary: `inventories/generated-registry-summary.json`.
-- Current edition comparison and request boundaries: `packages/ui/src/components/EditionComparison.astro` and `packages/ui/src/components/FlagshipProduct.astro`.
+- Current MIND ONE scope and request boundaries: `packages/ui/src/components/FlagshipProduct.astro` and `packages/ui/src/components/RegistryPage.astro`.
 - Current Vedik ecosystem boundaries: `packages/ui/src/components/VedikEcosystem.astro`.
 - Owner-approved naming and portfolio distinctions recorded in the generated catalogue/claims.
 
@@ -503,5 +503,5 @@ These sources support the later evidence layer. They were not available to, and 
 - No private repository, private document, credential or customer data was accessed.
 - GitHub code search temporarily exhausted quota; core API access remained available and targeted searches completed.
 - Product-page and repository conflicts remain unresolved until the owner supplies authoritative evidence.
-- The 2026-11-25 public snapshot does not prove the 2026-11-26 reviewed Complete-edition implementation, commercial entitlement, provider terms, deployment or launch status.
+- The 2026-11-25 public snapshot does not prove the 2026-11-26 reviewed MIND ONE workspace implementation, commercial entitlement, provider terms, deployment or launch status.
 - No public search result proves customer outcomes, production behavior or measured performance.

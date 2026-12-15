@@ -15,9 +15,9 @@ const internalFields = [
 describe("public catalogue boundary", () => {
   it("keeps the complete catalogue while removing internal evidence fields", () => {
     const products = toPublicProducts(productRegistry);
-    expect(products).toHaveLength(37);
+    expect(products).toHaveLength(36);
     expect(products.filter((product) => !product.parentId)).toHaveLength(17);
-    expect(products.filter((product) => product.parentId)).toHaveLength(20);
+    expect(products.filter((product) => product.parentId)).toHaveLength(19);
     expect(validateProductRegistry(productRegistry)).toEqual([]);
 
     for (const product of products) {
@@ -49,7 +49,7 @@ describe("public catalogue boundary", () => {
     const products = toPublicProducts(productRegistry);
     expect(products.find((product) => product.id === "recon")?.licenseModel).toBe("proprietary");
     expect(auditedClaims.find((claim) => claim.id === "CLM-002")?.statement)
-      .toBe("The replacement catalogue contains 37 entries: 17 top-level products and 20 products nested within families.");
+      .toBe("The replacement catalogue contains 36 entries: 17 top-level products and 19 products nested within families.");
   });
 
   it("does not serialize private research provenance into public records or claims", () => {

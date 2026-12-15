@@ -4,7 +4,11 @@ import crypto from "node:crypto";
 import { execFileSync } from "node:child_process";
 
 const root = path.resolve(import.meta.dirname, "..");
-const referenceRoot = process.argv[2] ?? "/data/HomeWorks/DT-Portal-main";
+const referenceRoot = process.argv[2];
+if (!referenceRoot) {
+  console.error("Usage: node scripts/sync-source-assets.mjs <reference-root>");
+  process.exit(1);
+}
 const apps = ["portal", "learn", "sourcecraft", "procuresherpa", "learnpmo", "hcmfusion"];
 const approvalDate = "2026-11-25";
 const hash = (bytes) => crypto.createHash("sha256").update(bytes).digest("hex");
